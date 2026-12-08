@@ -1,0 +1,82 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "La Manchaland, Area 1",
+      "model": "단테",
+      "content": "<Hah...>"
+    },
+    {
+      "id": 1,
+      "content": "Berbeda dengan para Bloodbag di kereta tadi, mereka ini tidak bisa bangkit kembali dari kematian."
+    },
+    {
+      "id": 2,
+      "content": "Mereka semua dulunya adalah para Fixer yang mengejar kekayaan. Warga sipil yang berubah menjadi tamu, terpikat ke tempat ini oleh alunan musiknya. Masing-masing memimpikan mimpi mereka sendiri."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Entah sejak kapan, tapi aku sudah tidak merasakan apa pun lagi saat... membunuh makhluk-makhluk seperti mereka.>"
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "... Ya."
+    },
+    {
+      "id": 5,
+      "content": "Sinclair membalas, sembari menusukkan senjatanya ke dalam tengkorak seorang Bloodbag yang sedang sekarat."
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "Hei, senjata yang mereka gunakan... bukankah itu agak mengingatkanmu pada senjata yang digunakan Casse—"
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "……."
+    },
+    {
+      "id": 8,
+      "model": "그레고르",
+      "content": "—tti gunakan?"
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "content": "Dihiasi dengan darah."
+    },
+    {
+      "id": 10,
+      "model": "뫼르소",
+      "content": "Darah yang membeku. Pada hakikatnya, sama persis dengan senjatanya."
+    },
+    {
+      "id": 11,
+      "model": "싱클레어",
+      "content": "Apakah begini cara semua Bloodfiend... bertarung?"
+    },
+    {
+      "id": 12,
+      "model": "이스마엘",
+      "content": "Kalau kita pakai analogi keluarga dari Moses, mungkin mereka itu semacam kerabat dekatnya"
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Ini pasti atraksi yang dibicarakan oleh Bloodfiend tadi."
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "content": "Sepertinya yang satu ini adalah daya tarik utama di area ini."
+    },
+    {
+      "id": 15,
+      "model": "이상",
+      "content": "Karena tak lagi punya pilihan, maka kita terpaksa harus masuk..."
+    }
+  ]
+}
