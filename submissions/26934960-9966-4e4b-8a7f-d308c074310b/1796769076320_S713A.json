@@ -1,0 +1,47 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fantasy Blood-shooting",
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Nah! Saya yakin anak-anak yang paling antusias dengan bagian wahana yang satu ini!"
+    },
+    {
+      "id": 1,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Selamat datang di atraksi 'Hari Ini, Akulah Pemecah Masalah di Area Ini'!"
+    },
+    {
+      "id": 2,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Saat Bloodfiend jahat muncul, gunakan tongkat mainan yang tadi kita bagikan di dekat pintu masuk untuk merobohkan mereka semua!"
+    },
+    {
+      "id": 3,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Orang dewasa juga bisa bermain! Sekarang, hilangkan stres itu dari dalam dirimu—"
+    },
+    {
+      "id": 4,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "TIDAK! Kita tidak butuh Bloodfiend yang berpura-pura seolah-olah tongkat mainan palsu itu menyakitkan. Tidak lagi."
+    },
+    {
+      "id": 5,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Hanya... hanya Bloodfiend yang sesungguhnya yang kini masih berada di sini."
+    }
+  ]
+}
