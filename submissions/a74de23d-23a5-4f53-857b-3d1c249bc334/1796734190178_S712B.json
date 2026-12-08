@@ -1,0 +1,107 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "La Manchaland, Area 1",
+      "model": "이발사부하",
+      "teller": "Scissors-holding Bloodfiend",
+      "title": "La Manchaland",
+      "content": "T-tolong... Jangan bunuh aku."
+    },
+    {
+      "id": 1,
+      "model": "이발사부하",
+      "teller": "Scissors-holding Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Aku... sudah dua ratus tahun sejak terakhir kali aku merasa sekenyang ini... Bisakah kau bayangkan... bagaimana rasanya saat rasa lapar yang begitu hebat menggerogotimu hidup-hidup selama dua abad penuh...?"
+    },
+    {
+      "id": 2,
+      "model": "이발사부하",
+      "teller": "Scissors-holding Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Tolong, kumohon? Aku... aku tadi terlalu bersemangat. Aku akan hidup seperti sebelumnya, dalam bayang-bayang. Seolah-olah aku tidak ada. Kumohon..."
+    },
+    {
+      "id": 3,
+      "model": "오티스",
+      "content": "Beri tahu kami di mana perangkat itu berada, lalu saya akan mempertimbangkannya."
+    },
+    {
+      "id": 4,
+      "model": "이발사부하",
+      "teller": "Scissors-holding Bloodfiend",
+      "title": "La Manchaland",
+      "content": "A-ayo kita menuju ke wahana di sebelah sana. Aku akan tunjukkan jalan pintas yang bisa langsung membawamu ke tombol itu. Ikuti saja aku."
+    },
+    {
+      "id": 5,
+      "model": "이발사부하",
+      "teller": "Scissors-holding Bloodfiend",
+      "title": "La Manchaland",
+      "content": "Masuklah, lalu segera belok kanan..."
+    },
+    {
+      "id": 6,
+      "model": "휴고",
+      "content": "Ooh. Bagus, bagus... Segera belok kanan, dan..."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "...!"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Kita tidak akan tawar-menawar dengan penjahat."
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "Tidakkah kau melihat mayat-mayat yang ditinggalkan oleh penjahat itu? Para korban yang tak berdosa? Lihatlah, beberapa di antaranya tampak seperti jenazah yang masih baru."
+    },
+    {
+      "id": 10,
+      "content": "Semakin dekat kami dengan objek wisata tersebut, jalanan pun kian dipenuhi oleh mayat-mayat yang hancur."
+    },
+    {
+      "id": 11,
+      "content": "Don Quixote benar. Beberapa di antaranya tampak masih cukup baru... sebagian bahkan tidak lebih dari beberapa jam sejak kematiannya."
+    },
+    {
+      "id": 12,
+      "content": "... Tentu saja, Outis sama sekali tidak tampak terbuka terhadap penalarannya."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "... Kita bisa saja menghemat banyak waktu dengan jalan pintas itu. Ada kalanya kita harus berkompromi dengan musuh demi mendapatkan keuntungan dalam gambaran yang lebih luas—"
+    },
+    {
+      "id": 14,
+      "model": "돈키호테",
+      "content": "Sayang sekali! Namun, apa makna dari 'jalan pintas' itu, jika jalan yang kau tempuh justru dituntun oleh tangan orang jahat?"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Kenapa kau masih saja membicarakan omong kosong itu, dasar kau—"
+    },
+    {
+      "id": 16,
+      "model": "히스클리프",
+      "content": "Hei, biarkan saja gadis itu. Ini bukan yang pertama kalinya, kan? Tetap waspada. Masih ada lagi yang datang."
+    },
+    {
+      "id": 17,
+      "model": "휴고",
+      "content": "Gila... ternyata masih ada lagi!"
+    },
+    {
+      "id": 18,
+      "model": "피주머니",
+      "content": "Keeagh!"
+    }
+  ]
+}
