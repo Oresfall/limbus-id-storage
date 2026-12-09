@@ -1,0 +1,531 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sebutkan namamu, wahai petualang pemberani."
+    },
+    {
+      "id": 1,
+      "place": -1,
+      "content": "<color=#84a79d>Itulah ketentuan petualanganmu.</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#84a79d>Jika Anda bersedia menerima ketentuan ini, maka sebutkan nama Anda kepada saya.</color>"
+    },
+    {
+      "id": 3,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "Ketahuilah bahwa namaku... adalah Don Quixote."
+    },
+    {
+      "id": 5,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Ahh..."
+    },
+    {
+      "id": 6,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Menggunakan nama itu... Kamu sudah sama gilanya dengan kami semua..."
+    },
+    {
+      "id": 7,
+      "content": "Suara dari sistem pengumuman itu sempat terdengar ragu sejenak, lalu disusul oleh keheningan yang cukup lama."
+    },
+    {
+      "id": 8,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "... Don Quixote yang pemberani, sang petualang, beserta teman-temannya berhasil meraih juara pertama dalam kompetisi Wahana Tembak Darah Fantasi! Salam hangat dan selamat!"
+    },
+    {
+      "id": 9,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Apa yang akan menjadi imbalan kalian?! Mari kita dengarkan suara tabuhan drum, semuanya~"
+    },
+    {
+      "id": 10,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Ta-da! Ini dia tombol yang membuka jalan menuju atraksi terbaik sepanjang masa di La Manchaland~!"
+    },
+    {
+      "id": 11,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": " 'Rumah Hantu: Bloody Mary', atraksi utama di La Manchaland—sebuah tantangan mengerikan yang hanya berani dihadapi oleh para petualang paling pemberani!"
+    },
+    {
+      "id": 12,
+      "model": "단테",
+      "content": "<Jadi, ini 'perangkat' yang menuntun kita ke tujuan berikutnya, ya...>"
+    },
+    {
+      "id": 13,
+      "model": "히스클리프",
+      "content": "Ini terasa agak terlalu mudah, bukan? Begitu saja? Bahkan tombolnya pun diantarkan langsung kepadamu?"
+    },
+    {
+      "id": 14,
+      "model": "휴고",
+      "content": "Namun, menurut informasi yang saya beli..."
+    },
+    {
+      "id": 15,
+      "model": "휴고",
+      "content": "Hanya ada peluang dua puluh lima persen untuk bisa bertahan melewati Area pertama. Peluangnya memang tidak besar, tetapi juga tidak terlalu buruk."
+    },
+    {
+      "id": 16,
+      "model": "휴고",
+      "content": "Namun, yang terpenting adalah kita berhasil melaluinya! Tombolnya ada di sini!"
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Kamu... membeli informasinya? Apa maksudnya itu?"
+    },
+    {
+      "id": 18,
+      "model": "이스마엘",
+      "content": "Apakah maksud Anda ada lebih banyak kesaksian dari para penyintas dibandingkan dengan apa yang kita dengar sebelumnya pada saat pengarahan?"
+    },
+    {
+      "id": 19,
+      "model": "휴고",
+      "content": "Ha ha... wah. Kalian benar-benar baru di bisnis ini, ya?"
+    },
+    {
+      "id": 20,
+      "model": "휴고",
+      "content": "Apa menurutmu para Fixer yang berhasil selamat dari La Manchaland akan begitu saja... menyerahkan informasi berharga mereka kepada Asosiasi Hana?"
+    },
+    {
+      "id": 21,
+      "model": "휴고",
+      "content": "Tidak, tentu saja tidak. Mereka menjual informasi intelijen penting seperti itu hanya kepada segelintir orang yang punya uang dan minat."
+    },
+    {
+      "id": 22,
+      "model": "휴고",
+      "content": "Mereka juga memberi tahu saya bahwa untuk mengaktifkan perangkat di Area 1, kita harus menghabisi semua Bloodfiend di atraksi tersebut dan menempati posisi pertama di papan peringkat."
+    },
+    {
+      "id": 23,
+      "model": "오티스",
+      "content": "... Lalu, kenapa Anda tidak memberi tahu kami soal ini?"
+    },
+    {
+      "id": 24,
+      "model": "휴고",
+      "content": "Y-yah, menurutku kita butuh waktu untuk membangun kepercayaan di antara kita sebelum aku mulai berbagi berbagai hal."
+    },
+    {
+      "id": 25,
+      "model": "로쟈",
+      "content": "Eh, aku paham. Pasti butuh biaya mahal untuk mendapatkan informasi itu, ya~"
+    },
+    {
+      "id": 26,
+      "model": "휴고",
+      "content": "I-iya, betul sekali... fiuh."
+    },
+    {
+      "id": 27,
+      "model": "그레고르",
+      "content": "... Apakah misi kita pernah berjalan semulus ini sebelumnya?"
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Jadi... kita tekan tombol ini, lalu tugas kita di sini selesai?>"
+    },
+    {
+      "id": 29,
+      "content": "Sungguh mencurigakan betapa mudahnya hal ini, tapi... mau bagaimana lagi? Tidak menekannya?"
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Kalau kita bersikap optimistis... setidaknya sekarang kita seharusnya bisa keluar dari Area 1 dan bergabung dengan yang lain."
+    },
+    {
+      "id": 31,
+      "model": "뫼르소",
+      "content": "Perlu diingat bahwa informasi mengenai Bloodfiend dan Bloodbag jarang bisa diperoleh oleh masyarakat umum."
+    },
+    {
+      "id": 32,
+      "model": "뫼르소",
+      "content": "Seandainya seseorang yang tidak memahami seluk-beluk pertarungan melawan Bloodbag berpartisipasi dalam kompetisi ini, mungkin akan sulit baginya untuk menempati posisi pertama di papan peringkat."
+    },
+    {
+      "id": 33,
+      "model": "그레고르",
+      "content": "Hm... ada benarnya juga, sih."
+    },
+    {
+      "id": 34,
+      "model": "오티스",
+      "content": "Hei, informasi apa lagi yang kalian sembunyikan dari kami? Katakan saja. 'Kepercayaan' seperti apa lagi yang kau butuhkan?"
+    },
+    {
+      "id": 35,
+      "content": "Outis mendorong Hugo, seolah mengancamnya lewat penekanan yang ganjil pada kata 'percaya'."
+    },
+    {
+      "id": 36,
+      "model": "휴고",
+      "content": "Itu, eh... Hmm..."
+    },
+    {
+      "id": 37,
+      "model": "휴고",
+      "content": "Katanya ada tiga Bloodfiend di sini yang harus kita hindari dengan cara apa pun."
+    },
+    {
+      "id": 38,
+      "model": "휴고",
+      "content": "Para fixer menyebut mereka sebagai Bloodfiend pengawas. Jika ingin peluang bertahan hidup yang lebih besar, hindarilah mereka. Setidaknya, begitu kata mereka."
+    },
+    {
+      "id": 39,
+      "model": "휴고",
+      "content": "Ada satu di setiap Area, tapi ya sudahlah. Setidaknya, tidak tertulis di mana pun dalam syarat dan ketentuan kontrak bahwa kita juga harus membunuh mereka. Lagipula, mereka tidak ada hubungannya dengan upaya membasmi La Manchaland. ... Mungkin..."
+    },
+    {
+      "id": 40,
+      "model": "휴고",
+      "content": "Intinya, kita harus berusaha menjauhi monster-monster itu. Ayo tekan tombol itu dan lari secepat mungkin—"
+    },
+    {
+      "id": 41,
+      "model": "돈키호테",
+      "content": "Aku sungguh tak sanggup melakukan hal semacam itu, wahai Fixer"
+    },
+    {
+      "id": 42,
+      "model": "휴고",
+      "content": "Eh... kamu tidak bisa...?"
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "content": "Para pengunjung yang tak berdosa di tempat yang mengerikan ini masih terus menderita, bukan?"
+    },
+    {
+      "id": 44,
+      "model": "돈키호테",
+      "content": "Dengan demikian, satu-satunya jalan kebenaran yang terbentang di hadapan kita adalah mengalahkan ketiga Bloodfiend, makhluk-makhluk buas yang mengawasi rumah jagal ini, dan membuat mereka menanggung akibat atas kejahatan-kejahatan mereka!"
+    },
+    {
+      "id": 45,
+      "model": "휴고",
+      "content": "... Astaga, kalian tidak berniat mencoba mencegahnya melakukan tindakan gila ini? Dia teman kalian, kan...?"
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "Kawan, kalau menurut kami ada sedikit saja peluang untuk meyakinkan dia, pasti sudah kami coba."
+    },
+    {
+      "id": 47,
+      "model": "돈키호테",
+      "content": "Dengar! Tampakkan dirimu, wahai Iblis Darah yang jahat! Aku, Don Quixote, akan menaklukkanmu!"
+    },
+    {
+      "id": 48,
+      "model": "로쟈",
+      "content": "Um~ Jadi, adakah yang bisa Anda ceritakan kepada kami mengenai seperti apa rupa ketiga Bloodfiend ini?"
+    },
+    {
+      "id": 49,
+      "model": "휴고",
+      "content": "Nngh... Informasi itu membuatku rugi dua ju..."
+    },
+    {
+      "id": 50,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 51,
+      "model": "휴고",
+      "content": "... Mereka mengenakan topeng yang paling mencolok..."
+    },
+    {
+      "id": 52,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Pffffhahahahahahha!!"
+    },
+    {
+      "id": 53,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Seru sekali, seru sekali! Ini momen paling seru yang saya alami sepanjang minggu ini!"
+    },
+    {
+      "id": 54,
+      "model": "휴고",
+      "content": "Rupanya, topeng mereka mencolok karena desainnya yang sangat norak..."
+    },
+    {
+      "id": 55,
+      "model": "료슈",
+      "content": "Pastilah mereka juga memiliki bau darah yang cukup 'mencolok'."
+    },
+    {
+      "id": 56,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Siapa di antara kalian yang merupakan Don Quixote, kawan-kawan? Penglihatanku sudah tidak seperti dulu lagi!"
+    },
+    {
+      "id": 57,
+      "model": "홍루",
+      "content": "Dan itu dia."
+    },
+    {
+      "id": 58,
+      "model": "휴고",
+      "content": "... Eh."
+    },
+    {
+      "id": 59,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Saya bertanya, siapa di antara kalian yang merupakan 'Don Quixote' yang berhasil meraih juara pertama dalam atraksi saya ini? Halo?"
+    },
+    {
+      "id": 60,
+      "model": "휴고",
+      "content": "T-Top... Topengnya..."
+    },
+    {
+      "id": 61,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Jawab saja pertanyaanku, lalu silakan kalian semua menekan tombol itu dan lanjut ke Area berikutnya."
+    },
+    {
+      "id": 62,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Asalkan kalian beri tahu aku, siapa di antara kalian yang merupakan... Don Quixote!"
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "Hambalah—"
+    },
+    {
+      "id": 64,
+      "model": "휴고",
+      "content": "D-dia ada di sini!"
+    },
+    {
+      "id": 65,
+      "content": "Hugo berteriak sekuat tenaga tepat saat Don Quixote mulai berbicara."
+    },
+    {
+      "id": 66,
+      "content": "Kecepatan saat ia memanggil nama wanita itu sangat kontras dengan sikapnya yang sebelumnya lamban dan enggan."
+    },
+    {
+      "id": 67,
+      "model": "휴고",
+      "content": "J-jadi? Bolehkah aku menekan tombolnya sekarang?"
+    },
+    {
+      "id": 68,
+      "model": "휴고",
+      "content": "Ha... ha ha...! Para fixer yang mengaktifkan perangkat akan mendapatkan bayaran 1,5 kali lipat saat perhitungan imbalan pembasmian!"
+    },
+    {
+      "id": 69,
+      "model": "료슈",
+      "content": "... Hah."
+    },
+    {
+      "id": 70,
+      "model": "료슈",
+      "content": "Cobalah tekan tombolnya sekarang."
+    },
+    {
+      "id": 71,
+      "content": "Ryōshū mengayunkan sarung pedangnya yang sangat tajam, memenggal pergelangan tangan pria itu dengan kecepatan yang luar biasa."
+    },
+    {
+      "id": 72,
+      "model": "휴고",
+      "content": "Ngh... Argh..."
+    },
+    {
+      "id": 73,
+      "model": "돈키호테",
+      "content": "N-Nona Muda Ryōshū! Apa gerangan yang telah kau perbuat?! Mengarahkan bilah pedangmu ke tubuh seorang rekan seperjuangan...!"
+    },
+    {
+      "id": 74,
+      "model": "료슈",
+      "content": "Tidak pernah menganggap si bodoh itu sebagai rekan saya."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<Don Quixote, dia berusaha mengkhianatimu.>"
+    },
+    {
+      "id": 76,
+      "model": "돈키호테",
+      "content": "M-memang benar, namun..."
+    },
+    {
+      "id": 77,
+      "model": "료슈",
+      "content": "Aku mencium aroma pengkhianatan begitu melihatnya. ... Aku menunggu, penasaran apakah dia akan menunjukkan sedikit saja kreativitas saat melancarkan aksinya itu."
+    },
+    {
+      "id": 78,
+      "model": "료슈",
+      "content": "... Tapi ini membosankan, lemah, dan klise. Muak rasanya melihat sesuatu yang sama sekali tak orisinal."
+    },
+    {
+      "id": 79,
+      "model": "단테",
+      "content": "<... Jadi, kamu bakal membiarkan dia melakukan apa pun yang dia mau, asalkan itu... menarik?>"
+    },
+    {
+      "id": 80,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Pfft... Hehehahahaha!"
+    },
+    {
+      "id": 81,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Oh, bagaimana kau bisa tahu? Tadinya aku sendiri yang akan membunuhnya! Maksudku, bagaimana mungkin aku membiarkan seseorang yang begitu dekil dan berantakan menekan tombol itu di wilayah kita, dari sekian banyak tempat?!"
+    },
+    {
+      "id": 82,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 83,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Jadi. Kamu Don Quixote itu? Don Quixote yang memenangkan permainanku?"
+    },
+    {
+      "id": 84,
+      "model": "돈키호테",
+      "content": "Benar sekali, hambalah orangnya."
+    },
+    {
+      "id": 85,
+      "model": "이발사",
+      "teller": "???",
+      "content": "... Kalau begitu..."
+    },
+    {
+      "id": 86,
+      "model": "이발사",
+      "teller": "???",
+      "content": "... Bagaimana cara Anda menang?"
+    },
+    {
+      "id": 87,
+      "model": "돈키호테",
+      "content": "Aku telah menyelamatkan banyak orang tak bersalah dan menebas jalanku menembus puluhan penjahat demi menumpas bajingan rendahan sepertimu!"
+    },
+    {
+      "id": 88,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Ha... ha ha... ha..."
+    },
+    {
+      "id": 89,
+      "model": "돈키호테",
+      "content": "Ke... kenapa engkau begitu riang?"
+    },
+    {
+      "id": 90,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Oh, ini... aku benar-benar bahagia, kau tahu?"
+    },
+    {
+      "id": 91,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Jadi, bagaimana menurutmu tentang permainannya? Punyaku yang jadi favoritmu, kan? Tadinya aku ingin menambahkan beberapa hiasan lagi di sana-sini, mungkin sedikit renda berumbai... tapi waktunya keburu habis."
+    },
+    {
+      "id": 92,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Begini, karena para Bloodbag tidak bisa berganti pakaian sendiri, saya harus memakaikan pakaian kepada mereka satu per satu. Kalau modelnya terlalu rumit, pakaian itu tidak akan cukup kuat untuk tetap terpasang di tubuh mereka."
+    },
+    {
+      "id": 93,
+      "model": "돈키호테",
+      "content": "Kejahatan mengerikan macam apa yang kauakui ini... Aku tidak di sini untuk meladeni permainanmu."
+    },
+    {
+      "id": 94,
+      "model": "돈키호테",
+      "content": "Aku telah tiba di sini untuk membasmi tempat mengerikan yang menculik orang-orang ini, La Manchaland! Untuk melenyapkan para penjahat yang merayap di dalamnya!"
+    },
+    {
+      "id": 95,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Oke! Tapi kenapa kamu tidak mengenakan pakaian yang kubuat untukmu?"
+    },
+    {
+      "id": 96,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Tidak sopan sekali kamu! Kalau memang ingin bergaul di wilayahku, seharusnya kamu berpenampilan sedikit lebih pantas daripada... seperti ini."
+    },
+    {
+      "id": 97,
+      "model": "그레고르",
+      "content": "Apa-apaan ini... Apa cuma perasaanku saja, atau percakapan mereka memang sama sekali tidak nyambung satu sama lain?"
+    },
+    {
+      "id": 98,
+      "model": "이스마엘",
+      "content": "Ya, dia sudah gila. Mari kita akhiri penderitaannya..."
+    },
+    {
+      "id": 99,
+      "model": "이발사",
+      "teller": "???",
+      "content": "Hahaha! Aku yakin sekali kamu akan tampak hebat mengenakan gaun can-can dan sepatu bot berhiaskan pita! Oh, aku akan membuatmu terlihat sangat cantik!"
+    }
+  ]
+}
