@@ -1,0 +1,47 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Kini, para Bloodfiend jahat yang ingin mencelakai manusia semuanya telah dipaksa bersembunyi di bawah tanah."
+    },
+    {
+      "id": 1,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Hanya Bloodfiend yang berhati baik dan berbudi luhur yang tetap berada di permukaan."
+    },
+    {
+      "id": 2,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Mereka membuat janji kelingking dengan manusia bahwa mereka tidak akan lagi menginginkan darah manusia! Bahwa mereka akan hidup dengan damai dan bahagia selamanya bersama-sama! Lagipula, apa yang lebih baik daripada kedamaian, bukan?"
+    },
+    {
+      "id": 3,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Oh...? Tapi lihat! Oh, lihat!"
+    },
+    {
+      "id": 4,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Para Bloodfiend yang jahat dan terkutuk itu merangkak naik kembali ke permukaan!"
+    },
+    {
+      "id": 5,
+      "model": "라만차내레이션",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Menyelinap, merayap mendekat untuk mengisap darah manusia!"
+    }
+  ]
+}
