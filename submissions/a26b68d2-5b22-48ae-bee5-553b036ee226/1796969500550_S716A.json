@@ -1,0 +1,237 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "이발사",
+      "teller": "???",
+      "title": "???",
+      "content": "Oh, hei... itu mengingatkanku pada sesuatu."
+    },
+    {
+      "id": 1,
+      "model": "이발사다침",
+      "teller": "???",
+      "title": "???",
+      "content": "Betapa tidak sopannya aku... karena tidak menyapa tamu-tamu kita... Benar, kan...?"
+    },
+    {
+      "id": 2,
+      "model": "싱클레어",
+      "content": "Ugh...!"
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<Topengnya...>"
+    },
+    {
+      "id": 4,
+      "model": "돈키호테",
+      "content": "…!"
+    },
+    {
+      "id": 5,
+      "model": "이발사다침",
+      "teller": "???",
+      "title": "???",
+      "content": "Saya harus bersikap sopan... Tidak sopan mengenakan masker di hadapan tamu-tamu kita..."
+    },
+    {
+      "id": 6,
+      "model": "료슈",
+      "content": "……."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 8,
+      "content": "Wajah yang tersembunyi di balik topeng itu... berlumuran darah dan hancur. Saking parahnya, rasanya tidak pantas untuk menatapnya dalam kondisi seperti itu."
+    },
+    {
+      "id": 9,
+      "model": "이발사다침",
+      "teller": "???",
+      "title": "???",
+      "content": "Eh... tidak, jangan lihat! Jangan menatapku seperti itu!"
+    },
+    {
+      "id": 10,
+      "model": "이발사다침",
+      "teller": "???",
+      "title": "???",
+      "content": "Kalau kau memang mau membunuhku, setidaknya bunuhlah aku dengan topeng tetap terpasang, ya? Aku tahu kau pasti mau. Aku tahu kau pasti mau! Anggap saja ini bantuan kecil antara kita berdua, bukan?"
+    },
+    {
+      "id": 11,
+      "content": "Mata Bloodfiend yang tak tertutup itu menatap tajam ke arah Don Quixote seraya ia memohon."
+    },
+    {
+      "id": 12,
+      "content": "Saat Don Quixote berdiri di sana, terpaku oleh jeritan sang bloodfiends, sebuah suara yang terdengar lambat mulai bergema dari kehampaan."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Dulu, The Barber gemar mengenakan topeng yang lebih manis dan cantik. Topeng yang memiliki daya tarik lebih, dengan desain yang lebih rumit."
+    },
+    {
+      "id": 14,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Ia berpikir topeng-topeng kasar dan mengerikan semacam ini hanya akan membuat orang ketakutan."
+    },
+    {
+      "id": 15,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Mungkin ia merasa sudah sepantasnya ia mengenakan topeng yang lebih cantik, karena wajah aslinya kini tak lagi bisa terlihat."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "content": "... Orang itu juga mengenakan topeng, Manajer Eksekutif. Kita harus tetap waspada."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Tapi... bukankah hanya ada satu Bloodfiend pengawas untuk setiap Area...?"
+    },
+    {
+      "id": 19,
+      "model": "싱클레어",
+      "content": "Mungkin dia berasal dari Area yang berbeda? Tapi kenapa dia..."
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Cih, seharusnya kita mendapatkan lebih banyak informasi dari si pengkhianat itu sebelum dia mengkhianati kita..."
+    },
+    {
+      "id": 21,
+      "model": "히스클리프",
+      "content": "Sialan... agak kelewatan nggak, sih? Dua petinggi Bloodfiend langsung nongol tepat di pintu masuk, seriusan nih?"
+    },
+    {
+      "id": 22,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Mhm, tentu saja. Sepertinya kalian semua sudah cukup kelelahan akibat pertarungan melawan The Barber di sini."
+    },
+    {
+      "id": 23,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Kalau begitu, izinkan saya mengajukan sebuah usulan."
+    },
+    {
+      "id": 24,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Anda telah pergi dan kembali melalui berbagai petualangan, sementara saya hanyalah seorang pemandu sekaligus penyambut tamu di La Manchaland, sebuah tempat yang dipenuhi senyuman dan impian yang sedang bermekaran."
+    },
+    {
+      "id": 25,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Jadi, dengan senang hati akan kubukakan jalan untukmu..."
+    },
+    {
+      "id": 26,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "... asalkan Anda berjanji untuk menceritakan segalanya tentang petualangan Anda yang luar biasa. Dengan begitu, Anda mungkin dapat menemukan hadiah yang Anda cari."
+    },
+    {
+      "id": 27,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Agar kali ini Anda tidak tersesat."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Apa...?>"
+    },
+    {
+      "id": 29,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Namun, jika bukan itu yang kau cari, lantas... untuk apa lagi kau membantai begitu banyak Bloodfiend di sini sekarang?"
+    },
+    {
+      "id": 30,
+      "content": "Bloodfiend bertopeng yang mengenakan pakaian biru, yang tiba-tiba muncul di sini..."
+    },
+    {
+      "id": 31,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "content": "... jelas sedang berbicara kepada Don Quixote, dan hanya kepada Don Quixote."
+    },
+    {
+      "id": 33,
+      "model": "돈키호테",
+      "content": "Sungguh, telah banyak petualangan hebat yang kulalui—begitu banyaknya hingga jika kuceritakan semuanya, tenggorokanku akan kering sebelum kisahnya usai."
+    },
+    {
+      "id": 34,
+      "model": "돈키호테",
+      "content": "... Namun, tipu muslihatmu takkan bisa mengecohku! Meski harta itu bernilai sangat besar, tujuan utamaku di sini adalah untuk menumpas para bloodfiends yang jahat sepertimu!"
+    },
+    {
+      "id": 35,
+      "model": "돈키호테",
+      "content": "Aku, Don Quixote! Tidak akan berkompromi dengan para penjahat!"
+    },
+    {
+      "id": 36,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Ha ha... Aku sudah menduga kamu akan bilang begitu. Tapi itu tidak bisa."
+    },
+    {
+      "id": 37,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Kamu harus membagikannya kepada semua orang, petualangan-petualanganmu yang paling menakjubkan."
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "A-apa-"
+    },
+    {
+      "id": 39,
+      "content": "Bloodfiend yang bertopeng mengangkat tongkatnya, lalu mulut Don Quixote tertutup rapat. Seolah-olah ada kekuatan supranatural yang memaksakan kehendaknya terhadap gerakan tubuhnya."
+    },
+    {
+      "id": 40,
+      "content": "Dalam keheningan yang ganjil itu, matanya berkilau dengan tenang."
+    }
+  ]
+}
