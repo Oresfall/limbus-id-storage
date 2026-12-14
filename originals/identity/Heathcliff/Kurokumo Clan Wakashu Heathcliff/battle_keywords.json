@@ -1,0 +1,22 @@
+{
+  "dataList": [
+    {
+      "id": "BlackCloudBlade",
+      "name": "Dark Cloud Blade",
+      "desc": "Max Stack: 1\nGain 1 Slash Power\nInflict 1 Bleed On Hit with Slash Skills",
+      "summary": "Enhance Slash Skills"
+    },
+    {
+      "id": "EngageToBattle",
+      "name": "Battle Ready",
+      "desc": "Max Value: 1\nBleed Potency and Count inflicted using this unit's Skill or Coin effects: +1\nGain 1 Slash Power Up and 3 Slash DMG Up for the duration of this Encounter",
+      "summary": "Enhance Slash Skills and inflict more Bleed"
+    },
+    {
+      "id": "CloudWall",
+      "name": "Cumulus Wall",
+      "desc": "Max Stack: 1\nDefense Skill Final Power +1\nThis effect expires at Turn End or Attack End of the following: 'Rules of the Backstreets'",
+      "summary": "Enhance Defense Skill"
+    }
+  ]
+}
