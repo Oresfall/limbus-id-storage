@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "BurstProtection",
+      "name": "Rupture Protection",
+      "desc": "Take -1 damage per Count from Rupture effects for one turn."
+    }
+  ]
+}
