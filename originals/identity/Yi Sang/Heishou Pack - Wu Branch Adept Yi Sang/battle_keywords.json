@@ -1,0 +1,41 @@
+{
+  "dataList": [
+    {
+      "id": "CanDuelGuard",
+      "name": "Clashable Guard",
+      "desc": "- On Clash Win: raise the target's Stagger Threshold by this unit's final Clash Power.\n- On Clash Lose: when hit, reduce the attacker's final Skill Power by this unit's Final Power.\n- On Clash Lose: does not gain Final Power from the following sources: Resonance and the Level disparity against the Attack Skill",
+      "summary": ""
+    },
+    {
+      "id": "HeishouCombo",
+      "name": "Exalted Command",
+      "desc": "- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Base Skill 3 against the same enemy unit A attacked with its Skill. Activates at unit A's Attack End. (Does not activate as Empowered Skills)\n- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.\n- Does not activate if affected ally's Skill 3 is not unlocked.",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "LegStrengthHorseYisang",
+      "name": "Strider【Wu】",
+      "desc": "- Max Stack: 3\n- Turn End: gain 2 Haste and (Stack x 2) Aggro next turn\n- Before Attack: inflict (Stack) Tremor Potency against the main target (max 6 per turn)\n- Lose 1 Stack at Turn End",
+      "summary": ""
+    },
+    {
+      "id": "ConcussionYisang",
+      "name": "Concussion",
+      "desc": "- Max Stack: 2\n- Multiply the amount of Stagger Threshold raised by Tremor Burst and Rupture damage dealt against this unit by 1.2 (rounded down)\n- Lose 1 Stack at Turn End",
+      "summary": ""
+    },
+    {
+      "id": "BreakthroughHorse",
+      "name": "Linebreaker",
+      "desc": "- Max Stack: 5\n- Turn Start: gain (Stack x 10) Shield for the turn\n- At max Stack, gain 2 Final Power\n- When hit: if this unit took 100+ damage from a single Skill, gain 1 Protection after that Skill ends (2 times per turn; includes damage against Shield HP; does not count damage from Keywords)",
+      "summary": ""
+    },
+    {
+      "id": "BattlefieldHorse",
+      "name": "Commanding Cry",
+      "desc": "- Gain 1 Clash Power and 2 Defense Level\n- Expires at Turn End",
+      "summary": ""
+    }
+  ]
+}
