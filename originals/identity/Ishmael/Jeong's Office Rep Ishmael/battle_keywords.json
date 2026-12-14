@@ -1,0 +1,35 @@
+{
+  "dataList": [
+    {
+      "id": "VibrationCollapse",
+      "name": "Tremor - Decay",
+      "desc": "Lose 1 Defense Level for every 4 Tremor Potency on self\nWhen Hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency\nTurn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raises or reduces Tremor Potency/Count)"
+    },
+    {
+      "id": "Switch_Vibration",
+      "name": "Amplitude Conversion",
+      "desc": "Converts Tremor or already converted Tremor on target to a different type of Tremor.\nPotency and Count values do not change over the conversion."
+    },
+    {
+      "id": "HanafudaOne",
+      "name": "Hand - Pine Crane Suit",
+      "desc": "- Skill 1 Base Power +2\n- When this unit equips and uses a <color=#ff0000>Wrath</color> Base Attack Skill or E.G.O Skill on its leftmost Skill Slot, activate the \"forming a Hand\" effects on the \"Koi-Koi\" Passive",
+      "summary": "Gain Base Power",
+      "undefined": "-"
+    },
+    {
+      "id": "HanafudaTwo",
+      "name": "Hand - Susuki Grass Suit",
+      "desc": "- Skill 2 Base Power +1\n- When this unit equips and uses a <color=#fbc82b>Sloth</color> Base Attack Skill or E.G.O Skill on its leftmost Skill Slot, activate the \"forming a Hand\" effects on the \"Koi-Koi\" Passive",
+      "summary": "Gain Base Power",
+      "undefined": "-"
+    },
+    {
+      "id": "HanafudaThree",
+      "name": "Hand - Blue Sakura Suit",
+      "desc": "- Skill 3 Base Power +1\n- When this unit equips and uses a <color=#15c3ee>Gloom</color> Base Attack Skill or E.G.O Skill on its leftmost Skill Slot, activate the \"forming a Hand\" effects on the \"Koi-Koi\" Passive",
+      "summary": "Gain Base Power",
+      "undefined": "-"
+    }
+  ]
+}
