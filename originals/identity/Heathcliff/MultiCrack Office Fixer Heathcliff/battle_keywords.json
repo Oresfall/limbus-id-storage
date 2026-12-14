@@ -1,0 +1,15 @@
+{
+  "dataList": [
+    {
+      "id": "TakeHpHealReduce",
+      "name": "HP Healing Down",
+      "desc": "HP healed by Passives, Skill effects, or Coin effects decreases proportionally to the value of this effect. (Max 5)"
+    },
+    {
+      "id": "PhotoElectricity",
+      "name": "Photoelectricity",
+      "desc": "Max Value: 3\nWhen this unit is hit, the Attacker gains Charge Count equal to the value (once per Skill)\n- If the Attacker has 5- Charge Count, they gain +3 additional Charge Count\nTurn End: this effect expires",
+      "summary": ""
+    }
+  ]
+}
