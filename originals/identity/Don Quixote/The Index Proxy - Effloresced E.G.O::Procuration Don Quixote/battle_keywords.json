@@ -1,0 +1,44 @@
+{
+  "dataList": [
+    {
+      "id": "IndexPrescriptYi_0",
+      "name": "Prescript: [Device] I",
+      "desc": "Use a Skill marked with Mark of the Prescript or hit a target with a marked Skill.\n\n- Turn Start: Gain this effect when this unit has no Unlock\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 3",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "The Prescripts are delivered by many means, their medium determined with finality akin to divine prophecy. Those who receive them hold no power over how they arrive."
+    },
+    {
+      "id": "IndexPrescriptYi_1",
+      "name": "Prescript: [Device] II",
+      "desc": "Hit a target with a Skill marked with Mark of the Prescript.\n\n- Turn Start: Gain this effect if this unit has Unlock - I\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 6",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "The Prescripts are delivered by many means, their medium determined with finality akin to divine prophecy. Those who receive them hold no power over how they arrive."
+    },
+    {
+      "id": "IndexPrescriptYi_2",
+      "name": "Prescript: [Device] III",
+      "desc": "Gain Procuration [Hermes]. Repeat this Prescript until Procuration [Hermes] reaches 9 Stacks.\n\n- Turn Start: Gain this effect if this unit has Unlock - II\n- Maximum stackable Grace of the Prescript with this Prescript is limited to 9",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "The Prescripts are delivered by many means, their medium determined with finality akin to divine prophecy. Those who receive them hold no power over how they arrive."
+    },
+    {
+      "id": "IndexPrescriptYi_3",
+      "name": "Prescript: [Device] IV",
+      "desc": "Eliminate all enemies before the next Prescript arrives.\n\n- Turn Start: Gain this effect if this unit has Unlock - III",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "The Prescripts are delivered by many means, their medium determined with finality akin to divine prophecy. Those who receive them hold no power over how they arrive."
+    },
+    {
+      "id": "SatisfyingEsteemNeeds",
+      "name": "Desire for Acknowledgement Sated",
+      "desc": "- Deal +7.5% damage with Skills marked with Mark of the Prescript\n- Deal +7.5% damage against The Prescript's Targets",
+      "summary": "",
+      "undefined": "-",
+      "flavor": ""
+    }
+  ]
+}
