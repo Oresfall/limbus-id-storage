@@ -1,0 +1,53 @@
+{
+  "dataList": [
+    {
+      "id": "SupportProtect",
+      "name": "Assist Defense",
+      "desc": "- Max Stack: 3\n- When an ally is about to take an Unopposed Attack from an enemy, consume 1 Stack to redirect the enemy's targeting to self; then, use the unique Skill that activates for Assist Defense\n- When there are multiple allies that have Assist Defense Stacks, the ally that has the highest Stack has the highest activation priority\n- Does not activate for allies who equipped Defense Skills\n- Expires at Turn End",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SupportProtectTypo",
+      "name": "Assist Defense",
+      "desc": "",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ChargeBodyArt",
+      "name": "Corpus Ingredient",
+      "desc": "- Max Count: 20\n- Unique Charge\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "summary": "Consumed or gained when using certain Skills",
+      "undefined": "-"
+    },
+    {
+      "id": "TibiaPersonality",
+      "name": "Artwork: Tibia",
+      "desc": "Apply the following effects to this unit's Base Attack Skills and Clashable Counter Skill based on Corpus Ingredient Potency:\n- 1+ : Base Power +1\n- 2+ : If the enemy has Bleed or 'Unique Bleed', deal +10% damage\n- 3+ : Inflict +1 more Bleed Potency and Count\n- 4+ : Base Power +1\n- 5+ : Base Power +1",
+      "summary": "Gain various effects based on Corpus Ingredient Potency",
+      "undefined": "-"
+    },
+    {
+      "id": "MelodyBodyArt",
+      "name": "Somatic Frisson-inspiring Melody",
+      "desc": "- Min & Max Speed +1\n- Base Attack Skills gain Clash Power +1 and deal +10% damage",
+      "summary": "- Gain Min & Max Speed\n- Base Attack Skills gain Clash Power and deal more damage",
+      "undefined": "-"
+    },
+    {
+      "id": "LivingSpecimenPersonality",
+      "name": "Corpus Theater",
+      "desc": "- Base Stack: 3\n- When this unit gains Bleed from enemy Attack Skills, randomly gain 1 of the following effects next turn and lose 1 Stack of this effect (once per Skill)\n  · 3 Bleed Potency\n  · 1 Bind\n  · 1 Defense Power Down",
+      "summary": "Randomly gain 1 of the following: Bleed Potency, Bind, or Defense Power Down",
+      "undefined": "-"
+    },
+    {
+      "id": "GoldenOpportunity",
+      "name": "Viewing the Tableau",
+      "desc": "- If The House of Spiders: The Ring Apprentice Faust is on the field, gain 2 Protection at Turn Start\n- Turn End: Lose 2 Stack",
+      "summary": "Gain Protection when conditions are met",
+      "undefined": "-"
+    }
+  ]
+}
