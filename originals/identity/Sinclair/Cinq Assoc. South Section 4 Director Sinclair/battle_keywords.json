@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": "DuelDeclaration_Sinclair",
+      "name": "Declared Duel - Sinclair",
+      "desc": "- In a Clash between the unit that inflicted Declared Duel and the unit that has the status, the declarer has +1 Clash Power. On Hit, the declarer gains 1 Haste next turn. (4 times per turn)\n- Expires when the unit inflicts Declared Duel on a different target. Replaced when another unit inflicts Declared Duel on the same target."
+    },
+    {
+      "id": "OneOnOneDuel",
+      "name": "Single Combat",
+      "desc": "Established when the attacked Slot is targeted by a single unit, and only by that single unit. This condition is established only between the attacking unit and the attacked Slot. (Does not apply to reused Skills)"
+    }
+  ]
+}
