@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": "PlusCoinValueDown",
+      "name": "Plus Coin Drop",
+      "desc": "Reduce the power of Plus Coins by the effect’s Count."
+    },
+    {
+      "id": "NailPersonality",
+      "name": "Nails",
+      "desc": "Unique Bleed\nTurn Start: Gain 1 Bleed and increase the Bleed Count by this effect’s Count.\nTurn End: Halve the Count. (Rounded down)"
+    }
+  ]
+}
