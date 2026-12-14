@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "PlusCoinValueDown",
+      "name": "Plus Coin Drop",
+      "desc": "Reduce the power of Plus Coins by the effect’s Count."
+    }
+  ]
+}
