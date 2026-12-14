@@ -1,0 +1,33 @@
+{
+  "dataList": [
+    {
+      "id": "DimensionRift",
+      "name": "Dimensional Rift",
+      "desc": "At the end of the turn, gain Rupture Count by this effect’s Stack. Then, remove this effect."
+    },
+    {
+      "id": "ChargeForceField",
+      "name": "Charge Barrier",
+      "desc": "- Gain (Charge Barrier # x 3) Shield.\n- Lose 1 Charge Barrier after losing (Charge Barrier # x 3) Shield.\n- (If the unit is a W Corp. employee, ALL Charge Barrier effects activate at (Charge Barrier # x 5) instead of at (Charge Barrier # x 3))\n- Turn End: Gain a Charge Count for each Charge Barrier #, and Charge Barrier and Shield gained from Charge Barrier expire completely next turn"
+    },
+    {
+      "id": "WideAreaRampage",
+      "name": "Unfocused Volley",
+      "desc": "- When this Skill flips Coins, each Coin flips against a random enemy among its targets\n· The first Coin always targets the main target\n· All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected",
+      "summary": "Attack indiscriminately among selected targets",
+      "undefined": "-"
+    },
+    {
+      "id": "DriftingDimensionYisang",
+      "name": "Dimensional Castaway",
+      "desc": "Max Stack: 3\nBefore Getting Hit, gain Shield equal to (Stack)% HP (3 times per turn)",
+      "summary": ""
+    },
+    {
+      "id": "FourDimensionYisang",
+      "name": "Quadricolor Dimensions",
+      "desc": "- Max Stack: 4\n- Gain the following effects based on Stack:\n· 1+: Offense Level +1\n· 2+: Defense Level +2\n· 3+: Gain +1 more Charge Count from this unit's Skills\n· 4+: This unit's Skills deal +(Charge Potency x 4)% damage (max 20%)\n\n- If this unit gains this effect past its max cap, this unit gains the surplus Stack next turn\n- Turn End: Lose 1 Stack",
+      "summary": ""
+    }
+  ]
+}
