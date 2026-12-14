@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "FullReload",
+      "name": "Reload",
+      "desc": "Lose all currently owned Ammo, and reload it back to full"
+    }
+  ]
+}
