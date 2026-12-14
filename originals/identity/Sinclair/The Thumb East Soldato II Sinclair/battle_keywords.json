@@ -1,0 +1,16 @@
+{
+  "dataList": [
+    {
+      "id": "Switch_Vibration",
+      "name": "Amplitude Conversion",
+      "desc": "Converts Tremor or already converted Tremor on target to a different type of Tremor.\nPotency and Count values do not change over the conversion."
+    },
+    {
+      "id": "FireBulletPropellant",
+      "name": "Scorch Propellant Ammo",
+      "desc": "- Unique Ammo\n- Max Stack : 15\n- Consumed when using certain Skills",
+      "summary": "",
+      "undefined": "-"
+    }
+  ]
+}
