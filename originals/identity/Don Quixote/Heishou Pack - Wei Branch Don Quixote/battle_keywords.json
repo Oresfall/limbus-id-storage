@@ -1,0 +1,31 @@
+{
+  "dataList": [
+    {
+      "id": "CanDuelGuard",
+      "name": "Clashable Guard",
+      "desc": "- On Clash Win: raise the target's Stagger Threshold by this unit's final Clash Power.\n- On Clash Lose: when hit, reduce the attacker's final Skill Power by this unit's Final Power.\n- On Clash Lose: does not gain Final Power from the following sources: Resonance and the Level disparity against the Attack Skill",
+      "summary": ""
+    },
+    {
+      "id": "HeishouCombo",
+      "name": "Exalted Command",
+      "desc": "- If unit A applies this effect to unit B: Unit B follows up with an Unopposed Attack with its Base Skill 3 against the same enemy unit A attacked with its Skill. Activates at unit A's Attack End. (Does not activate as Empowered Skills)\n- The Skill used as an Assist Attack does not affect Unit B's upcoming Skills list.\n- Does not activate if affected ally's Skill 3 is not unlocked.",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "GrownHorns",
+      "name": "Burgeoning of Horns [發角]",
+      "desc": "- Max value: 3\n- This unit's Base Skills inflict +1 more of Rupture and Sinking Potency\n- Turn End: Lose 1 Stack",
+      "summary": "Inflict +1 more of Rupture and Sinking Potency",
+      "undefined": "-"
+    },
+    {
+      "id": "CrushMarks",
+      "name": "Shattermark",
+      "desc": "- Take +10% damage from Gluttony and Gloom Skills\n- SP Units: change their Panic Type to \"Shattermark\"\n- Non-SP Units: Clash Power -1\n- Turn End: Reduce 1 Stack\n- This effect is not cumulative; inflicting it will replace the current value with the inflicted value\n- Apply the \"Non-SP Units\" conditional to certain enemies that have SP but can't change their Panic Types\n\n※ Shattermark Panic-type Effects\n- Low Morale: Clash Power -1, Defense Level -2 on self\n- Panic: Clash Power -2, Defense Level -3 on self",
+      "summary": "Take +10% damage from Gluttony and Gloom Skills\n- SP Units: change their Panic Type to \"Shattermark\"\n- Non-SP Units: Clash Power -1",
+      "undefined": "-"
+    }
+  ]
+}
