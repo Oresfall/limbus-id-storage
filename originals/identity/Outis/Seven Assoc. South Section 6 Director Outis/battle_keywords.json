@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "WeaknessAnalysis",
+      "name": "Weakness Analyzed",
+      "desc": "A random “Endure” or “Normal” attack type resistance is weakened [+0.2 to damage multiplier] for one turn."
+    }
+  ]
+}
