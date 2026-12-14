@@ -1,0 +1,10 @@
+{
+  "dataList": [
+    {
+      "id": "KCorpSerum",
+      "name": "K Corp Ampule",
+      "desc": "Turn Start: At less than 4 Count, heal by (Count * 5)% of Max HP\nAt 4+ Count, the unit dies",
+      "summary": ""
+    }
+  ]
+}
