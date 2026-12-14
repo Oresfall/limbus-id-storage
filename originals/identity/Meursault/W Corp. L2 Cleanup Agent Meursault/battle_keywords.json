@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "SlashTakeDamageDown",
+      "name": "Slash Protection",
+      "desc": "Take less damage from Slash skills based on the effect’s Count for one turn. (Max 10)"
+    }
+  ]
+}
