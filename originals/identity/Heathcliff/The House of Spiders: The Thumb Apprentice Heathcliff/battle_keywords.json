@@ -1,0 +1,69 @@
+{
+  "dataList": [
+    {
+      "id": "Switch_Vibration",
+      "name": "Amplitude Conversion",
+      "desc": "Converts Tremor or already converted Tremor on target to a different type of Tremor.\nPotency and Count values do not change over the conversion."
+    },
+    {
+      "id": "CanDuelGuard",
+      "name": "Clashable Guard",
+      "desc": "- On Clash Win: raise the target's Stagger Threshold by this unit's final Clash Power.\n- On Clash Lose: when hit, reduce the attacker's final Skill Power by this unit's Final Power.\n- On Clash Lose: does not gain Final Power from the following sources: Resonance and the Level disparity against the Attack Skill",
+      "summary": ""
+    },
+    {
+      "id": "SupportProtect",
+      "name": "Assist Defense",
+      "desc": "- Max Stack: 3\n- When an ally is about to take an Unopposed Attack from an enemy, consume 1 Stack to redirect the enemy's targeting to self; then, use the unique Skill that activates for Assist Defense\n- When there are multiple allies that have Assist Defense Stacks, the ally that has the highest Stack has the highest activation priority\n- Does not activate for allies who equipped Defense Skills\n- Expires at Turn End",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SupportProtectTypo",
+      "name": "Assist Defense",
+      "desc": "",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SojiRyoshuEchoPast",
+      "name": "Entanglement",
+      "desc": "- Max Stack: 4\n- Skill and Passive effects can increase Min & Max Stack of this effect to 5 and 9, respectively",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "The threads of fate are entwined by encounter, and by the length of time surrendered unto another.\nThe myriad moments wherein one's time and another's overlap, be they fair or foul, will bind their strings in pitiless entanglement.\nThe time that has already been shared cannot be undone."
+    },
+    {
+      "id": "DuelEdgeAlly",
+      "name": "The Duel Escalates",
+      "desc": "- Affects The House of Spiders: The Thumb Apprentice Heathcliff's Skills and Passive effects\n- Can gain up to 3 Stacks per turn\n- Max Stack: 5",
+      "summary": "Affects The House of Spiders: The Thumb Apprentice Heathcliff's Skills and Passive effects"
+    },
+    {
+      "id": "SeveredTendonAlly",
+      "name": "Severed Tendon",
+      "desc": "- Base Power -1\n- Expires at Turn End\n- Max Stack: 1",
+      "summary": "Base Power -1"
+    },
+    {
+      "id": "EvolvingManual",
+      "name": "Maturing Textbook",
+      "desc": "- Base Skills deal +(10 + (Stack x 5))% damage\n- Can gain up to 2 Stacks per turn\n- Max Stack: 3",
+      "summary": "Base Skills deal more damage"
+    },
+    {
+      "id": "FutureEyeOnRodion",
+      "name": "Eye of Precognition",
+      "desc": "- Max Stack: 30\n- Can lose up to 10 Stacks per turn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FutureEyeOffRodion",
+      "name": "Eye of Precognition - Overheat",
+      "desc": "- Max Stack: 30\n- Offense Level +3, Defense Level -3\n- Turn Start: Gain 10 Stacks\n- At 30 Stacks, convert into \"Eye of Precognition\"",
+      "summary": "",
+      "undefined": "-"
+    }
+  ]
+}
