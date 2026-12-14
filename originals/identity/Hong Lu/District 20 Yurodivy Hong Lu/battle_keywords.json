@@ -1,0 +1,10 @@
+{
+  "dataList": [
+    {
+      "id": "VibrationEcho",
+      "name": "Tremor - Reverb",
+      "desc": "- On Tremor Burst, take Sloth damage equal to Tremor Potency on self.\n- When hit by Skills that trigger Tremor Burst, raise the Stagger Threshold by the effect's Potency.\n- Turn End: reduce the Count by 1.\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "summary": ""
+    }
+  ]
+}
