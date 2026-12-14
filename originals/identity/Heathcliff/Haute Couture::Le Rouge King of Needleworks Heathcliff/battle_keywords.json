@@ -1,0 +1,75 @@
+{
+  "dataList": [
+    {
+      "id": "WideAreaRampage",
+      "name": "Unfocused Volley",
+      "desc": "- When this Skill flips Coins, each Coin flips against a random enemy among its targets\n· The first Coin always targets the main target\n· All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected",
+      "summary": "Attack indiscriminately among selected targets",
+      "undefined": "-"
+    },
+    {
+      "id": "ChargeRougeAlly",
+      "name": "Pulsation",
+      "desc": "- Unique Charge\n- Max Count: 20\n- Interacts the same way as normal Charge does to effects that raise or reduce Charge Potency and Count\n- Turn End: Lose 1 Count",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "TransformSinclair",
+      "name": "Noble Dignity",
+      "desc": "Gain all of the following effects based on Pulsation Potency on self:\n- 2+: Take -25% damage from Bleed\n- 3+: Base Skills inflict +1 more Bleed Potency and Count\n- 4+: Base Skill Base Power +1\n\n- Min & Max Speed +1\n- When this unit takes damage that brings its HP down to 0, this unit's HP does not drop below 1 for the turn (once per Encounter)\n\n- Apply the following effects to \"Le Rouge\" allied Identities (including this unit):\n  · Min & Max Speed +1\n  · If there is not enough Charge Count to activate the effects of Skills that consume Charge Count, consume 1 Buffet to gain 1 Charge Count for every missing Charge Count required for activation",
+      "summary": "Strengthen Base Skills under certain conditions",
+      "undefined": "-"
+    },
+    {
+      "id": "RougeFamilySinclair",
+      "name": "Crimson Cradle",
+      "desc": "When conditions are met by other \"Le Rouge\" allies, activate corresponding effects for Haute Couture::The Crimson God of Le Rouge Sinclair\n- Effects remain active even if the corresponding ally is defeated\n\nHaute Couture::Boutique du Rouge Ishmael\n- If Ishmael is in \"Full Makeover\" state, Sinclair's max HP +10%; Sinclair heals 5% max HP On Base Attack Hit (rounded up, 5 times per turn)\n\nHaute Couture::Le Rouge King of Needleworks Heathcliff\n- On Hit using the \"La Demande\" Skill's Coins, gain +1 Pulsation Count and heal 5% HP",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NiddlePinGather",
+      "name": "Tiny and Sharp Nails",
+      "desc": "- Max Stack: 30",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NiddlePinAlly",
+      "name": "Naildle",
+      "desc": "- Unique Bleed\n- Max Stack: 10\n- Turn End: Lose 1 Stack\n\n- When losing this effect's Stack, gain 1 Bleed Potency and take 3 Lust damage for every Stack lost\n\n- Turn End: If enemy Haute Couture::The Crimson God of Le Rouge Sinclair is on the field and this unit has this effect, this unit gains 1 L'Abject",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NiddlePinnedAlly",
+      "name": "Taxidermized",
+      "desc": "- Max Stack: 1\n- Skill Final Power -1\n- On Attack Skill Use, activate Bleed on self and lose 1 Bleed Count (once per Skill)\n- Turn End: Gain +2 Bleed Count, 1 Power Down, and 2 Bind next turn\n- Turn End: This effect expires",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NeedlekinAlly",
+      "name": "Needlekin",
+      "desc": "- Max Stack: 3\n- Offense Level +1 for every Stack",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Shaddap! Shaddap!"
+    },
+    {
+      "id": "HowlingCocoonAlly",
+      "name": "Cry of the Cocoon - Frail",
+      "desc": "- Max Stack: 5\n- Base Skill Final Power +1\n- On Hit using Base Skills, heal 3% HP (5 times per turn)\n\n- Turn Start: If allied Haute Couture::The Crimson God of Le Rouge Sinclair is not on the field, this effect expires",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "HowlingCocoonTwoAlly",
+      "name": "Cry of the Cocoon - Vicious",
+      "desc": "- Max Stack: 1\n- Base Skill Final Power +1\n- Deal +10% damage using Base Skills\n- On Hit using Base Skills, heal 6% HP (5 times per turn)\n\n- Turn Start: If allied Haute Couture::The Crimson God of Le Rouge Sinclair is not on the field, this effect expires",
+      "summary": "",
+      "undefined": "-"
+    }
+  ]
+}
