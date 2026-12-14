@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "SinkingSurge",
+      "name": "Sinking Deluge",
+      "desc": "Deal SP damage by (Sinking Count * Sinking Potency), then remove Sinking\nIf target's SP is -45 or lower, the excess SP damage is dealt as Gloom-affinity HP damage\n(Non-SP Units take all of it as Gloom HP damage)"
+    }
+  ]
+}
