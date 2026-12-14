@@ -1,0 +1,23 @@
+{
+  "dataList": [
+    {
+      "id": "ContemptPersonality",
+      "name": "Contempt of the Gaze",
+      "desc": "- Gain 7 Protection\n- Gain 7 Damage Down\n- One of this unit's Skill Slots gains +20 Aggro\n- Cannot gain Gaze of Contempt as long as Contempt of the Gaze is active\n- Turn End: this effect expires",
+      "summary": ""
+    },
+    {
+      "id": "BoseProjektil",
+      "name": "Torn Memory",
+      "desc": "- Max Value : 7\n- Used for certain Skills",
+      "summary": ""
+    },
+    {
+      "id": "FellBulletPersonality",
+      "name": "Fell Bullet",
+      "desc": "Max Stack: 1\n+3% damage on Critical Hit for every Torn Memory (max 18%)\nOn Hit, inflict 1 Bleed (3 per turn)\nOn Kill, gain 3 Poise and +2 Poise Count (2 times per turn)\nExpires at Turn End",
+      "summary": "Deal more Crit damage, inflict more Bleed",
+      "undefined": "-"
+    }
+  ]
+}
