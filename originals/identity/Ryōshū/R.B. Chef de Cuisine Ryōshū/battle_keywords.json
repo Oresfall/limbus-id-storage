@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": "TakeHpHealReduce",
+      "name": "HP Healing Down",
+      "desc": "HP healed by Passives, Skill effects, or Coin effects decreases proportionally to the value of this effect. (Max 5)"
+    },
+    {
+      "id": "Thirst",
+      "name": "Appetite",
+      "desc": "Increases the healing provided by the Passive [Rustle Up].\nSpent when the Passive activates."
+    }
+  ]
+}
