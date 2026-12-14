@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": "HeatedGasHarpoon",
+      "name": "Heated Gas Harpoon",
+      "desc": "For 1 turn, inflict 1 Burn with Heads Hit"
+    },
+    {
+      "id": "OverHeatedGasHarpoon",
+      "name": "Overheated Gas Harpoon",
+      "desc": "For 1 turn, inflict 1 Burn On Hit"
+    },
+    {
+      "id": "ReCompulsion",
+      "name": "Reverse Compulsion",
+      "desc": "Heal 15 SP at every Turn Start"
+    },
+    {
+      "id": "IndigoResultUp",
+      "name": "Pride Power Up",
+      "desc": "Pride Skills gain final Power by the effect’s Count for one turn."
+    }
+  ]
+}
