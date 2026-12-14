@@ -1,0 +1,18 @@
+{
+  "dataList": [
+    {
+      "id": "FirePunchFuel",
+      "name": "District 12 Fuel",
+      "desc": "Max Stack: 100\nConsumed by certain Skills.\nAt 50- Stack, become Overheated Fuel",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "FirePunchFuelOverheated",
+      "name": "Overheated Fuel",
+      "desc": "Max Stack: 100\nConsuming District 12 Fuel in Overheated Fuel State consumes Overheated Fuel instead\nConsuming Overheated Fuel counts as consuming District 12 Fuel\nAt over 50 Stack, become District 12 Fuel",
+      "summary": "",
+      "undefined": "-"
+    }
+  ]
+}
