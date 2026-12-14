@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "KnowledgeExplored",
+      "name": "Insight",
+      "desc": "The rank of the last Skill Discarded by the unit with this effect (Base Value: 1)"
+    }
+  ]
+}
