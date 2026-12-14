@@ -1,0 +1,10 @@
+{
+  "dataList": [
+    {
+      "id": "RedApricotBlossom",
+      "name": "Red Plum Blossom",
+      "desc": "- Unique Bleed\n- Max value: 10\n- +10% chance for this unit to be Critically Hit if this unit is the main target\n- When struck by a Critical Hit, gain Bleed equal to the half of the value and take +(value x 3)% damage on Critical Hit\n- Reduce value by 1 when hit",
+      "summary": "Higher chance to be Critically Hit; take more damage upon Critical Hit"
+    }
+  ]
+}
