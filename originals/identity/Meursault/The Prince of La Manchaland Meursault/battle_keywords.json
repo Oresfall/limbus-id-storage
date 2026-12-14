@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": "BloodArmorMeursault",
+      "name": "Hardblood Armor",
+      "desc": "- Max Stack: 5\n- If this unit isn't at max HP: after its Skill attack, heal 10% of HP damage dealt (once per turn; max 40 healing)\n- Attack End: If this unit dealt HP damage, lose 1 Stack (once per turn)\n• If Lust Reson. was activated, halve the amount of HP healed, but do not lose any Hardblood Armor Stack",
+      "undefined": "-"
+    },
+    {
+      "id": "FocusOnActing",
+      "name": "Focused Performance",
+      "desc": "- Max Stack: 3\n- <La Manchaland> Identities only; includes Empowered Skills\n- Skill 1 and Skill 2 gain Final Power +1; deal +5% damage for every Stack (max 15%)\n- Skill 3 gains Final Power +2; deals +10% damage for every Stack (max 30%)\n- Lose 1 Stack when:\n  1) Skill 3 Attack End\n  2) If this unit does not have Hardblood Armor at Turn Start",
+      "summary": "On Hit, deal more damage",
+      "undefined": "-"
+    },
+    {
+      "id": "ParadeConcentration",
+      "name": "La Mancha Parade",
+      "desc": "- Max Stack: 4\n- Take +10% damage from Lust Skills\n• If the target is a <La Manchaland> Identity, take +20% damage regardless of the Skill's Affinity\n• At max Stack, deal -20% damage against <La Manchaland> Identities\n- Lose 1 Stack either after this unit's Skill hits and ends or after the Skill that attacked this unit hits and ends",
+      "summary": "<La Manchaland> Identities take less damage",
+      "undefined": "-"
+    }
+  ]
+}
