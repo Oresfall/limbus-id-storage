@@ -1,0 +1,43 @@
+{
+  "dataList": [
+    {
+      "id": "Switch_Vibration",
+      "name": "Amplitude Conversion",
+      "desc": "Converts Tremor or already converted Tremor on target to a different type of Tremor.\nPotency and Count values do not change over the conversion."
+    },
+    {
+      "id": "CanDuelGuard",
+      "name": "Clashable Guard",
+      "desc": "- On Clash Win: raise the target's Stagger Threshold by this unit's final Clash Power.\n- On Clash Lose: when hit, reduce the attacker's final Skill Power by this unit's Final Power.\n- On Clash Lose: does not gain Final Power from the following sources: Resonance and the Level disparity against the Attack Skill",
+      "summary": ""
+    },
+    {
+      "id": "VibrationBleeding",
+      "name": "Tremor - Hemorrhage",
+      "desc": "- On Tremor Burst, take Lust Damage equal to (sum of Tremor Potency and Bleed Potency / 2), and lose 1 Bleed Count\n- When hit by Skills that trigger Tremor Burst, raise this unit's Stagger Threshold by the effect's Potency\n- Turn End: reduce the Count by 1\n(Interacts the same way as normal Tremor does to effects that raise or reduce Tremor Potency/Count)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "HurtNightStiletto",
+      "name": "Open Wound",
+      "desc": "- Max Stack: 2\n- Turn End: Gain 1 Bind next turn\n- Turn End: At 2 Stack, replace this effect with Deep Wound next turn",
+      "summary": "Gain Bind next turn",
+      "undefined": "-"
+    },
+    {
+      "id": "CriHurtNightStiletto",
+      "name": "Deep Wound",
+      "desc": "- Base Stack: 3\n- On Tremor Burst, gain +1 Bleed Count (2 times per turn)\n- Cannot gain Open Wound (in Focused Encounters, the Part)\n- Turn End: Gain (Stack - 1) Bind next turn\n- Turn End: Reduce Stack by 1",
+      "summary": "Gain Bleed Count\nGain Bind next turn",
+      "undefined": "-"
+    },
+    {
+      "id": "HorrHurtNightStiletto",
+      "name": "Fatal Wound",
+      "desc": "- Base Stack: 3\n- On Tremor Burst, gain +3 Bleed Count (2 times per turn)\n- Cannot gain Open Wound (in Focused Encounters, the Part)\n- Turn End: Gain Bind equal to Stack next turn\n- Turn End: Reduce Stack by 1",
+      "summary": "Gain Bleed Count\nGain Bind next turn",
+      "undefined": "-"
+    }
+  ]
+}
