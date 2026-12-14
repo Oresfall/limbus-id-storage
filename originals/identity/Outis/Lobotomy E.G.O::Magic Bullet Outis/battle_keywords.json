@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": "FreischutzShotCount",
+      "name": "Magic Bullet",
+      "desc": "- Max: 7\n- Value changes depending on certain Skill effects.\n- [Lobotomy E.G.O::Magic Bullet Outis Only]\n· The higher the value, the higher the Base Power and Coin Power of Skill 3"
+    },
+    {
+      "id": "DarkFlame",
+      "name": "Dark Flame",
+      "desc": "- Unique Burn\n- Max Value: 7\n- Target loses Defense Level equal to the value of this effect\n- Turn End: Deal (Value x Burn on target) Pride Affinity damage, then expires"
+    }
+  ]
+}
