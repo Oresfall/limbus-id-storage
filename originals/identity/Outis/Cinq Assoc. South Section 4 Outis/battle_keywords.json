@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "DuelDeclaration_Outis",
+      "name": "Declared Duel - Outis",
+      "desc": "- In a Clash between the unit that inflicted Declared Duel and the unit with the status, the declarer has +1 Clash Power. On Hit, the declarer gains 1 Haste next turn. (4 times per turn)\n- Expires when the unit inflicts Declared Duel on a different target. Replaced when other unit inflicts Declared Duel on the same target."
+    }
+  ]
+}
