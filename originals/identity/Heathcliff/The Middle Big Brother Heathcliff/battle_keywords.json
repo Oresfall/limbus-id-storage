@@ -1,0 +1,33 @@
+{
+  "dataList": [
+    {
+      "id": "RetaliationBook",
+      "name": "Vengeance Mark",
+      "desc": "Applied to the unit that dealt the most damage to an ally (Max 1)",
+      "undefined": "-"
+    },
+    {
+      "id": "VendettaMark",
+      "name": "Vendetta Mark",
+      "desc": "- Max Stack: 10\n- Consumed by certain Skills or Passives\n- Take +2% damage from The Middle enemies for every Stack (max 20%)\n- Turn End: The unit that has the highest Stack of this effect gains 1 Sibling Vengeance Mark next turn\n(Counted separately from Vengeance Mark; if more than a single unit has the highest Stack of this effect, this effect targets the one that has a higher HP percentage)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "VengeanceBookHeathcliff",
+      "name": "Book of Vengeance [Heathcliff]",
+      "desc": "- Max Stack: 30\n- Offense Level +1, Defense Level +1 for every 5 Stack",
+      "summary": "",
+      "undefined": "-",
+      "flavor": ""
+    },
+    {
+      "id": "MiddleFingerTattooID",
+      "name": "Vengeance Tattoo",
+      "desc": "- Max Stack: 20\n- Base Skills deal +1% damage for every Stack",
+      "summary": "",
+      "undefined": "-",
+      "flavor": ""
+    }
+  ]
+}
