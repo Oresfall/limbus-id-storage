@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "GlowingLantern",
+      "name": "Fairy Lure",
+      "desc": "- Max Stack: 5\n- Turn Start: leftmost Slot on the Dashboard gains +10 Aggro\n- Take +50% damage\n- When hit, inflict 1 Rupture against the Attacker (3 times per target's Skill)\n· At less than 50% HP, inflict 1 additional Rupture\n· If the target has 15+ Rupture, this effect does not inflict Rupture\n- Reduced by 1 at Turn End"
+    }
+  ]
+}
