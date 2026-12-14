@@ -1,0 +1,10 @@
+{
+  "dataList": [
+    {
+      "id": "Talisman",
+      "name": "Talisman",
+      "desc": "Max Stack: 6\nOn Hit, consume 1 Rupture Count on target to inflict (Stack / 2) Rupture (inflicts at least 1 Rupture if Rupture Count was consumed; rounded down)\nWhen hit, gain (Stack / 2) Rupture and lose 1 Stack (gain at least 1 Rupture; rounded down)\nTurn End: at 6+ Stack, remove all Talisman on self and take fixed damage by Stack",
+      "summary": "On Hit, consume Rupture Count on target to inflict Rupture; when hit, gain Rupture and lose 1 Stack"
+    }
+  ]
+}
