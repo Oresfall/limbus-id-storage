@@ -1,0 +1,22 @@
+{
+  "dataList": [
+    {
+      "id": "BlackCloud",
+      "name": "Dark Cloud",
+      "desc": "Max Stack: 1\nConverts all of this unit's Base Attack Skill Coins used this turn to Unbreakable Coins, prevents damage from Staggering this unit until Skill End, and inflict +1 more of Bleed effects\nOn Clash Lose: gain Final Power +3\nTurn End: this effect expires",
+      "summary": "Converts Attack Skill to Unbreakable Coin and gains a new effect"
+    },
+    {
+      "id": "BlackCloudBlade",
+      "name": "Dark Cloud Blade",
+      "desc": "Max Stack: 1\nGain 1 Slash Power\nInflict 1 Bleed On Hit with Slash Skills",
+      "summary": "Enhance Slash Skills"
+    },
+    {
+      "id": "EngageToBattle",
+      "name": "Battle Ready",
+      "desc": "Max Value: 1\nBleed Potency and Count inflicted using this unit's Skill or Coin effects: +1\nGain 1 Slash Power Up and 3 Slash DMG Up for the duration of this Encounter",
+      "summary": "Enhance Slash Skills and inflict more Bleed"
+    }
+  ]
+}
