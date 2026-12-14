@@ -1,0 +1,9 @@
+{
+  "dataList": [
+    {
+      "id": "TakeHpHealReduce",
+      "name": "HP Healing Down",
+      "desc": "HP healed by Passives, Skill effects, or Coin effects decreases proportionally to the value of this effect. (Max 5)"
+    }
+  ]
+}
