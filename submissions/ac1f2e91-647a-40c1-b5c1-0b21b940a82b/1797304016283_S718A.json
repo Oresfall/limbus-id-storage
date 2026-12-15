@@ -1,0 +1,49 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "돈키호테",
+      "content": "Maka, kami menaklukkan beruang itu dan berhasil mendapatkan Helm Mambrino yang legendaris!"
+    },
+    {
+      "id": 1,
+      "place": -1,
+      "content": "<color=#ffef23>Serius, beruang?</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#ffef23>Aku bisa menghabisi hewan malang itu dalam waktu kurang dari tiga—</color>"
+    },
+    {
+      "id": 3,
+      "content": "<color=#cc2424>Ah, ayolah. Di mana letak keseruannya kalau begitu? Kita akan melawan makhluk buas ini layaknya... ...seperti yang ada di dalam buku-buku!</color>"
+    },
+    {
+      "id": 4,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "싱클레어",
+      "content": "H-helm...? Menurutmu, apakah kisah-kisah ini... benar-benar petualangan Don Quixote?"
+    },
+    {
+      "id": 5,
+      "model": "이상",
+      "content": "Nona Don Quixote. Belum sekalipun kami benar-benar memberi Anda kesempatan untuk menuturkan kisah-kisah petualangan Anda kepada kami."
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Mhm. Biasanya dia hanya bercerita tentang petualangan para Fixer lain."
+    },
+    {
+      "id": 7,
+      "model": "이스마엘",
+      "content": "Atau dia akan terus-menerus mendesak kami untuk bercerita tentang petualangan kami sendiri."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<... Saya tidak yakin. Mari kita terus mendengarkan.>"
+    }
+  ]
+}
