@@ -1,0 +1,92 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": -1,
+      "content": "<color=#3e7fed>[EP 3] - 'YANG MENGISAHKAN PERIHAL DON QUIXOTE DAN HELM TERSEBUT'</color>"
+    },
+    {
+      "id": 1,
+      "place": "Desa Para Gembala",
+      "model": "산손",
+      "content": "Demikianlah petualangan Don Quixote berlanjut."
+    },
+    {
+      "id": 2,
+      "model": "말레고르",
+      "content": "\"'Relik' itu, atau apa pun namanya... apakah itu benar-benar nyata? Bagaimana jika keparat-keparat itu membohongi kita?\""
+    },
+    {
+      "id": 3,
+      "model": "기사돈키",
+      "content": "\"Tidak, hal itu tidak mungkin benar, sebab mereka tidak akan berbohong kepada penyelamat mereka sendiri. Aku yakin Relik itu ada di dekat sini.\""
+    },
+    {
+      "id": 4,
+      "model": "산손",
+      "content": "Keduanya jelas sedang mencari sesuatu. Namun, kira-kira, apa gerangan yang mereka cari?"
+    },
+    {
+      "id": 5,
+      "model": "기사돈키",
+      "content": "\"Hamba memohon kepadamu, wahai sesama pengembara. Tahukah kau sesuatu tentang kisah setempat mengenai 'Helm Ksatria Mulia yang Sungguh dan Teramat Gemilang Milik Mambrino'?\""
+    },
+    {
+      "id": 6,
+      "model": "주민오티스",
+      "content": "“…….”"
+    },
+    {
+      "id": 7,
+      "model": "주민오티스",
+      "content": "\"Kalau Tuan sedang mencari helm yang ... sungguh ... teramat ... entah apa namanya itu, Tuan bisa mencoba naik ke bukit kecil di sebelah sana, ikuti jalan setapaknya sampai masuk ke dalam gua, lalu teruslah menyusuri gua itu semakin dalam sampai Tuan menemukan helmnya. Setidaknya, begitulah kata orang-orang di sini, Tuan.\""
+    },
+    {
+      "id": 8,
+      "place": "Sebelum Gua",
+      "model": "기사돈키",
+      "content": "\"Baiklah! Kalau begitu, aku akan segera bergegas menuju gua itu!\""
+    },
+    {
+      "id": 9,
+      "place": "Dasar Terdalam Gua",
+      "model": "기사돈키",
+      "content": "Maka, Hamba dan Rocinante pun berangkat menuju gua tersebut untuk mencari helm legendaris itu. Sungguh, perjalanan kami tidaklah mudah. Salah satu rintangan yang berani menghadang jalan kami adalah seekor beruang besar yang mengerikan..."
+    },
+    {
+      "id": 10,
+      "model": "곰스클리프",
+      "content": "\"G-graaar...\""
+    },
+    {
+      "id": 11,
+      "model": "기사돈키",
+      "content": "\"Lihatlah, wahai Rocinante tercinta! Makhluk di sana itu pastilah beruang pemakan manusia yang kisahnya sering sekali kita dengar.\""
+    },
+    {
+      "id": 12,
+      "model": "곰스클리프",
+      "content": "Woi, sampai kapan gue harus pakai kostum begini? Bikin kesal saja."
+    },
+    {
+      "id": 13,
+      "model": "곰스클리프",
+      "content": "Dengar, dasar brengsek. Ini— \"Graaarrr...\""
+    },
+    {
+      "id": 14,
+      "model": "말레고르",
+      "content": "\"Aku... sedang memandangnya...\""
+    },
+    {
+      "id": 15,
+      "model": "말레고르",
+      "content": "\"...Kamu bisa menanganinya, kan? Seperti yang selalu kamu lakukan?\""
+    },
+    {
+      "id": 16,
+      "model": "기사돈키",
+      "content": "\"Sungguh! Seekor binatang semacam beruang itu takkan mampu menandingi kekuatan kita!\""
+    }
+  ]
+}
