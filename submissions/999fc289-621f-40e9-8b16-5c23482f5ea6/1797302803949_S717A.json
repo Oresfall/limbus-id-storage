@@ -1,0 +1,88 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Desa Para Gembala",
+      "model": "기사돈키",
+      "content": "Pada akhirnya, Hamba berhasil membersihkan desa itu sepenuhnya dari para bandit dan mengembalikan kedamaian ke tempat yang semestinya!"
+    },
+    {
+      "id": 1,
+      "model": "주민로쟈",
+      "content": "\"Wahai Don Quixote yang mulia! Terima kasih telah melindungi desa kami. Bagaimana cara kami membalas kebaikan yang luar biasa ini?\""
+    },
+    {
+      "id": 2,
+      "model": "산손",
+      "content": "Penduduk desa membicarakan imbalan bagi petualang pemberani ini."
+    },
+    {
+      "id": 3,
+      "model": "산손",
+      "content": "Tentu saja mereka melakukannya. Mengharapkan imbalan atas pekerjaan yang diselesaikan dengan baik adalah hal yang sangat wajar. Lagi pula, siapa yang mau mengerjakan tugas sesulit itu tanpa bayaran?"
+    },
+    {
+      "id": 4,
+      "model": "기사돈키",
+      "content": "\"Tidak perlu, Nyonya! Sungguh, sama sekali tidak perlu. Hamba hanya menjalankan tugas sebagai seorang Fixer yang menjunjung tinggi kebenaran.\""
+    },
+    {
+      "id": 5,
+      "model": "주민로쟈",
+      "content": "\"Ya ampun! Benarkah?! Kamu membantu kami... secara gratis? Tanpa mengharapkan imbalan apa pun?\""
+    },
+    {
+      "id": 6,
+      "model": "기사돈키",
+      "content": "\"Sungguh! Memang itulah... tugas seorang Fixer. Ah, tapi... ehem. Jika kau benar-benar ingin membantu, maka... ada sesuatu yang ingin kuminta darimu...\""
+    },
+    {
+      "id": 7,
+      "model": "주민로쟈",
+      "content": "\"Tentu saja! Apa pun untukmu, petualang pemberani!\""
+    },
+    {
+      "id": 8,
+      "model": "기사돈키",
+      "content": "\"Itu...! Tentu saja, itu bukanlah sesuatu yang penting. Itu... uh...\""
+    },
+    {
+      "id": 9,
+      "model": "기사돈키",
+      "content": "“…….”"
+    },
+    {
+      "id": 10,
+      "model": "주민로쟈",
+      "content": "\"... Hah?\""
+    },
+    {
+      "id": 11,
+      "place": -1,
+      "content": "<color=#ebcaa2>Tapi, hmm... bagaimana kami bisa membalas kebaikan Anda...? Kami tidak punya banyak uang...</color>"
+    },
+    {
+      "id": 12,
+      "content": "<color=#ffef23>Sepatu larimu itu sepertinya bisa laku dengan harga yang lumayan...</color>"
+    },
+    {
+      "id": 13,
+      "content": "<color=#cc2424>Celaka kau! Seorang... ...tidaklah menegakkan keadilan demi imbalan uang!</color>"
+    },
+    {
+      "id": 14,
+      "content": "<color=#cc2424>Namun, jika kau sungguh ingin membantu, maka...</color>"
+    },
+    {
+      "id": 15,
+      "place": "Shepherds' Village",
+      "model": "단테",
+      "content": "<Ingatan ini... Apakah itu... Don Quixote...?>"
+    },
+    {
+      "id": 16,
+      "model": "산손",
+      "content": "Ah, tidak boleh ada keheningan total di atas panggung. Mari kita lanjutkan dan beralih ke kisah berikutnya, bagaimana?"
+    }
+  ]
+}
