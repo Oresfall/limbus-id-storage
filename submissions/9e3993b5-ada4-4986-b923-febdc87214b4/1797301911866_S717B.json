@@ -1,0 +1,498 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Wahana Tembak Darah Fantasi",
+      "model": "돈키호테",
+      "content": "Hamba..."
+    },
+    {
+      "id": 1,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Tolong, tunggu sebentar. Sebuah kisah yang apik tentu tak lengkap tanpa latar yang pas serta musik untuk membangun suasana, bukan?"
+    },
+    {
+      "id": 2,
+      "content": "Dengan sentakan cepat tongkatnya, sang penyihir mengubah dan melengkungkan segala sesuatu di sekeliling kami dengan seketika."
+    },
+    {
+      "id": 3,
+      "place": -1,
+      "content": "<color=#3e7fed>[EP 1] - 'DI MANA DICERITAKAN PETUALANGAN-PETUALANGAN PALING MENAKJUBKAN DARI DON QUIXOTE'</color>"
+    },
+    {
+      "id": 4,
+      "place": "Di Tempat yang Takkan Dijamah Siapa pun",
+      "model": "그레고르",
+      "content": "Hah?! A-apa-apaan ini?!"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<R-resonansi Golden Bough...?!>"
+    },
+    {
+      "id": 6,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Ingatlah kembali. Ingatlah masa-masa penuh petualangan yang pernah Anda jalani!"
+    },
+    {
+      "id": 7,
+      "model": "기사돈키",
+      "content": "... Memang benar. Dalam kisah-kisah petualanganku, aku telah menghadapi bahaya dan musuh yang tak terhitung jumlahnya."
+    },
+    {
+      "id": 8,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Kalau begitu, bagaimana jika kita berbagi beberapa petualangan pilihan yang menurut Anda paling berkesan?"
+    },
+    {
+      "id": 9,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Biarkan semua orang melihat pencapaian hebatmu... secara terang-terangan."
+    },
+    {
+      "id": 10,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Nah, bagaimana dengan kisah yang satu ini?"
+    },
+    {
+      "id": 11,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Mari kita sebut saja..."
+    },
+    {
+      "id": 12,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "...Petualangan Mulia Don Quixote..."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "teller": "???",
+      "title": "???",
+      "content": "...dan Sang Ksatria Rembulan Putih."
+    },
+    {
+      "id": 14,
+      "model": "기사산손",
+      "teller": "Ksatria Rembulan Putih",
+      "title": "???",
+      "content": "Ta-da."
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Ksatria Rembulan Putih? Jadi, selama ini kau adalah orang itu?"
+    },
+    {
+      "id": 16,
+      "model": "기사산손",
+      "teller": "???",
+      "title": "???",
+      "content": "Ha ha, tentu saja tidak. Saya harus meminta maaf atas perkenalan yang terlambat ini."
+    },
+    {
+      "id": 17,
+      "model": "기사산손",
+      "content": "Nama saya Sansón, dan saya akan menjadi pemandu Anda selama kunjungan di La Manchaland ini. 'Ksatria Rembulan Putih' hanyalah peran yang saya mainkan."
+    },
+    {
+      "id": 18,
+      "model": "기사돈키",
+      "content": "... Sang Ksatria... Rembulan Putih..."
+    },
+    {
+      "id": 19,
+      "model": "기사산손",
+      "content": "Bagaimana penampilanku? Menurutmu, sudah cukup mirip?"
+    },
+    {
+      "id": 20,
+      "model": "기사산손",
+      "content": "Hmm. Sepertinya Anda cukup kesal karena peran itu diberikan kepada orang seperti saya."
+    },
+    {
+      "id": 21,
+      "model": "기사산손",
+      "content": "Baiklah kalau begitu. Kita kedatangan aktor lain di sini untuk memerankan karakter ini. Memang masih agak hijau dan belum sepenuhnya matang, tetapi sudah menunjukkan tanda-tanda potensi yang besar."
+    },
+    {
+      "id": 22,
+      "model": "기사산손",
+      "content": "Aku menyerahkan peran Ksatria Rembulan Putih ini kepadamu."
+    },
+    {
+      "id": 23,
+      "model": "기사싱클",
+      "content": "…?"
+    },
+    {
+      "id": 24,
+      "model": "기사싱클",
+      "content": "A-aku?"
+    },
+    {
+      "id": 25,
+      "content": "Sinclair memegangi dahinya sejenak, lalu menatap penampilannya yang telah berubah dengan perasaan bingung."
+    },
+    {
+      "id": 26,
+      "content": "Namun, itu tidak bertahan lama."
+    },
+    {
+      "id": 27,
+      "model": "기사싱클",
+      "content": "……."
+    },
+    {
+      "id": 28,
+      "model": "단테",
+      "content": "<Bahkan Sinclair jadi... pendiam. Seolah ada sesuatu yang mengendalikan pikirannya.>"
+    },
+    {
+      "id": 29,
+      "model": "파우스트",
+      "content": "Tampaknya mereka telah menjadi seperti 'aktor' di atas panggung. Selama individu tersebut sedang berbicara, ia tidak boleh keluar dari perannya."
+    },
+    {
+      "id": 30,
+      "model": "로쟈",
+      "content": "W-wah, apa ini aman?!"
+    },
+    {
+      "id": 31,
+      "model": "산손",
+      "content": "Keduanya mencari sebuah sungai yang keberadaannya hanya dikenal lewat legenda."
+    },
+    {
+      "id": 32,
+      "model": "산손",
+      "content": "Hanya Ksatria Rembulan Putih yang mengetahui jalan untuk menemukannya. Don Quixote sekadar pergi mengikuti arahan sang Ksatria."
+    },
+    {
+      "id": 33,
+      "model": "산손",
+      "content": "Oh, maaf. 'Trio' itu—tentu saja, kita tak boleh melupakan Rocinante tercinta kita"
+    },
+    {
+      "id": 34,
+      "model": "산손",
+      "content": "Masing-masing juga memiliki bunyi langkah kaki yang sangat khas."
+    },
+    {
+      "id": 35,
+      "model": "산손",
+      "content": "Sang Ksatria, dengan gaya berjalan yang berpengalaman namun santai."
+    },
+    {
+      "id": 36,
+      "model": "산손",
+      "content": "Rocinante, langkah yang tegar namun penuh tenaga."
+    },
+    {
+      "id": 37,
+      "model": "산손",
+      "content": "Dan kau... berjalan sempoyongan ke sana kemari."
+    },
+    {
+      "id": 38,
+      "model": "산손",
+      "content": "Itu adalah tempat yang sangat, sangat dalam, yang tak seorang pun berani menginjakkan kaki di sana."
+    },
+    {
+      "id": 39,
+      "model": "산손",
+      "content": "Bagian terdalam The City, yang telah ditantang oleh begitu banyak petualang, Kesatria, dan Fixer..."
+    },
+    {
+      "id": 40,
+      "model": "산손",
+      "content": "Sebuah tempat yang begitu sunyi dan tenteram, hanya dihuni oleh nebula-nebula yang melayang..."
+    },
+    {
+      "id": 41,
+      "model": "기사싱클",
+      "content": "\"Kita... hanya perlu menempuh perjalanan sedikit lagi.\""
+    },
+    {
+      "id": 42,
+      "model": "기사싱클",
+      "content": "“…….”"
+    },
+    {
+      "id": 43,
+      "model": "기사싱클",
+      "content": "\"Begitu kita menemukan sungainya...\""
+    },
+    {
+      "id": 44,
+      "model": "기사싱클",
+      "content": "\"Saya akan memandu Anda ke tempat yang akan menjadi kediaman Anda mulai sekarang.\""
+    },
+    {
+      "id": 45,
+      "model": "기사싱클",
+      "content": "\"Sebuah mercusuar terbengkalai yang tidak dikunjungi siapa pun.\""
+    },
+    {
+      "id": 46,
+      "model": "기사싱클",
+      "content": "\"Tolong, jadikan tempat itu rumahmu.\""
+    },
+    {
+      "id": 47,
+      "model": "산손",
+      "content": "Ahh, sang Ksatria telah memberikan tempat tinggal bagi pahlawan kita."
+    },
+    {
+      "id": 48,
+      "model": "산손",
+      "content": "Sungguh ksatria yang baik hati. Persahabatan yang begitu setia ini membuat air mataku berlinang."
+    },
+    {
+      "id": 49,
+      "model": "기사돈키",
+      "content": "\"Baiklah! Kalau begitu, aku percayakan padamu untuk memimpin—\""
+    },
+    {
+      "id": 50,
+      "model": "산손",
+      "content": "Tidak, tidak. Anda tidak punya dialog di sini."
+    },
+    {
+      "id": 51,
+      "model": "산손",
+      "content": "Apa gerangan penyebabnya... Apakah karena terlalu bersemangat atau tak sabar menanti hingga lidah Anda kelu?"
+    },
+    {
+      "id": 52,
+      "model": "산손",
+      "content": "Wah, wah. Sepertinya ini bukan awal petualangan yang begitu mengasyikkan, ya?"
+    },
+    {
+      "id": 53,
+      "model": "산손",
+      "content": "Mari kita buat segalanya tetap menarik. Bagaimana kalau kita lanjut?"
+    },
+    {
+      "id": 54,
+      "place": -1,
+      "content": "<color=#3e7fed>[EP 2] - 'YANG MENGISAHKAN PERTEMUAN DON QUIXOTE DENGAN PARA PENJAHAT'</color>"
+    },
+    {
+      "id": 55,
+      "place": "Di Tempat yang Takkan Dijamah Siapa pun",
+      "model": "히스클리프",
+      "content": "Ah, sial! Aku tidak bisa bergerak!"
+    },
+    {
+      "id": 56,
+      "model": "뫼르소",
+      "content": "Tidak ada metode yang dapat kita gunakan untuk melepaskan diri dari alur pementasan ini"
+    },
+    {
+      "id": 57,
+      "model": "단테",
+      "content": "<Kalau memang kita tak punya pilihan, maka... setidaknya mari kita perhatikan baik-baik.>"
+    },
+    {
+      "id": 58,
+      "content": "Jika dipikir-pikir, sebelumnya kami tidak pernah benar-benar menaruh perhatian pada kisah-kisah Don Quixote. Kami menganggapnya terlalu konyol. Terlalu melelahkan untuk didengarkan. Bisa saja saya sebutkan seribu alasan berbeda..."
+    },
+    {
+      "id": 59,
+      "content": "yang kami karang agar tidak perlu mendengarkan cerita-ceritanya."
+    },
+    {
+      "id": 60,
+      "model": "단테",
+      "content": "<Mari kita perhatikan kisah Don Quixote untuk sekali ini, kisah tentang dirinya yang selama ini tidak kita ketahui.>"
+    },
+    {
+      "id": 61,
+      "model": "산손",
+      "content": "Dalam kisah ini, kita menyimak salah satu dari sekian banyak petualangan Don Quixote."
+    },
+    {
+      "id": 62,
+      "model": "산손",
+      "content": "Sepanjang perjalanan itu, petualang hebat Don Quixote mengunjungi banyak desa."
+    },
+    {
+      "id": 63,
+      "place": "Desa Para Gembala",
+      "model": "산손",
+      "content": "Dan, pada akhirnya, petualang itu tiba di sebuah desa penggembala."
+    },
+    {
+      "id": 64,
+      "model": "기사돈키",
+      "content": "Sebuah desa para gembala, sungguh..."
+    },
+    {
+      "id": 65,
+      "model": "기사돈키",
+      "content": "Setibanya Hamba di sana, tampak jelas bahwa desa tersebut kerap diteror oleh gerombolan bandit dan begal. Sungguh, ketakutan begitu nyata terpancar dari wajah para penduduk desa. Maka, Hamba pun menghampiri salah seorang dari mereka untuk menanyakan apa gerangan yang telah menimpa desa ini."
+    },
+    {
+      "id": 66,
+      "model": "주민로쟈",
+      "content": "\"Ya ampun...! Anda pastilah petualang yang pemberani dan termasyhur, Don Quixote! Tolong, bebaskanlah kami dari penderitaan ini, Tuan.\""
+    },
+    {
+      "id": 67,
+      "model": "기사돈키",
+      "content": "\"Celaka! Orang-orang jahat terkutuk itu—para bandit—menyerbu desamu!\""
+    },
+    {
+      "id": 68,
+      "model": "기사돈키",
+      "content": "……."
+    },
+    {
+      "id": 69,
+      "model": "기사돈키",
+      "content": "\"Aku, Don Quixote, tidak akan membiarkan kejahatan dan penindasan yang nyata ini berlalu begitu saja tanpa tanggapan!\""
+    },
+    {
+      "id": 70,
+      "model": "기사돈키",
+      "content": "\"Janganlah khawatir, sebab aku berjanji kepadamu, demi segenap diriku, bahwa aku akan mengusir para bandit keparat itu dari desamu!\""
+    },
+    {
+      "id": 71,
+      "model": "주민로쟈",
+      "content": "\"Tapi... jumlah mereka terlalu banyak untuk kau kalahkan sendirian, wahai petualang!\""
+    },
+    {
+      "id": 72,
+      "model": "기사돈키",
+      "content": "\"Jangan biarkan ketakutan semacam itu menguasai pikiranmu, sebab tak ada satu pun petualangan yang tak berhasil Hamba taklukkan! Bukankah begitu?\""
+    },
+    {
+      "id": 73,
+      "model": "산손",
+      "content": "Ah... tunggu, tunggu sebentar. Ada sesuatu yang terasa ganjil, bukan?"
+    },
+    {
+      "id": 74,
+      "model": "기사돈키",
+      "content": "... Ada apa gerangan?"
+    },
+    {
+      "id": 75,
+      "model": "산손",
+      "content": "Dengan siapa Anda berbicara? Ksatria Rembulan Putih? Atau... kuda pemberani Anda, Rocinante?"
+    },
+    {
+      "id": 76,
+      "model": "기사돈키",
+      "content": "Yah, terus terang saja..."
+    },
+    {
+      "id": 77,
+      "model": "기사돈키",
+      "content": "... pastilah itu Rocinante."
+    },
+    {
+      "id": 78,
+      "model": "기사돈키",
+      "content": "Banyak petualangan telah kulewati bersama Rocinante. Seorang sahabat sekaligus rekan seperjuangan yang takkan kutukarkan dengan apa pun di dunia ini!"
+    },
+    {
+      "id": 79,
+      "model": "기사돈키",
+      "content": "\"Bukankah kau setuju, wahai Rocinante tercinta!\""
+    },
+    {
+      "id": 80,
+      "model": "말레고르",
+      "content": "\"Y-ya, ya, Yang mulia Don Quixote.\""
+    },
+    {
+      "id": 81,
+      "model": "주민로쟈",
+      "content": "Pffft, Greg? Apa kau baru saja berubah jadi kuda?"
+    },
+    {
+      "id": 82,
+      "model": "산손",
+      "content": "Sudahlah, sudahlah. Bagaimana kalau kita kembali fokus pada petualangan ini? Kalau tidak, Don Quixote, sehebat apa pun kesatria pemberani ini, takkan mampu menghadapi seluruh gerombolan bandit itu seorang diri."
+    },
+    {
+      "id": 83,
+      "model": "기사돈키",
+      "content": "Memang benar... Jumlah mereka terlalu banyak. Pertempuran itu sungguh sangat sulit, persis seperti yang dikhawatirkan oleh penduduk desa."
+    },
+    {
+      "id": 84,
+      "model": "말레고르",
+      "content": "\"Apakah rencana ini akan berhasil, Yang Mulia?\""
+    },
+    {
+      "id": 85,
+      "model": "기사돈키",
+      "content": "\"Rencana apa yang lebih baik yang kau usulkan, wahai Rocinante tercinta?\""
+    },
+    {
+      "id": 86,
+      "model": "말레고르",
+      "content": "\"Yah, mau bagaimana lagi. Aku tidak punya rencana apa pun. Aku tidak begitu berpengalaman dalam berpetualang sepertimu, Don Quixote.\""
+    },
+    {
+      "id": 87,
+      "model": "기사돈키",
+      "content": "\"Aku akan berdiri sebagai diriku sendiri, yang secara nyata adalah diriku, Rocinante. Artinya, aku berdiri tanpa rasa takut!\""
+    },
+    {
+      "id": 88,
+      "model": "말레고르",
+      "content": "\"Lagipula... tidakkah kau sadar bahwa jumlah kita jauh lebih sedikit? Ketahuilah bahwa mundur bukanlah berarti melarikan diri; seseorang harus tahu kapan harus menghentikan langkahnya saat bahaya melampaui harapan...\""
+    },
+    {
+      "id": 89,
+      "model": "산손",
+      "content": "Sayang sekali, tampaknya Rocinante tidak seberani Don Quixote. Dan sebagai seekor kuda... atau sepasang sepatu lari ia juga tidak begitu penurut..."
+    },
+    {
+      "id": 90,
+      "model": "말레고르",
+      "content": "... Haaah."
+    },
+    {
+      "id": 91,
+      "model": "기사돈키",
+      "content": "\"Celaka kau, Rocinante! Tutup mulutmu! Selama bertahun-tahun Hamba hidup dan menjelajahi berbagai tempat, belum pernah Hamba menemukan sepasang sepatu lari yang lebih membangkang daripadamu! Apa kau belum cukup menyaksikan keberanian Hamba untuk melawan mereka? Kalau begitu, Hamba, Don Quixote, akan membuktikannya kepadamu saat ini juga, Rocinante!\""
+    },
+    {
+      "id": 92,
+      "model": "기사돈키",
+      "content": "Maka Hamba, Don Quixote, menerjang ke tengah pertempuran yang belum pernah ada tandingannya, baik sebelum maupun sesudahnya."
+    },
+    {
+      "id": 93,
+      "model": "기사돈키",
+      "content": "\"Jangan lari, kalian para pengecut licik!\""
+    },
+    {
+      "id": 94,
+      "model": "기사돈키",
+      "content": "Sambil berteriak seperti itu, aku terus-menerus menusukkan tombak dengan mengerahkan seluruh kekuatanku."
+    }
+  ]
+}
