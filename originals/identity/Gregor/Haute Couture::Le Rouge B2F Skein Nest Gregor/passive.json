@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": 1121701,
+      "name": "All right, suppose I'll get wheeling then, huh?",
+      "desc": "Combat Start: Gain 1 [RougeGregAutoHeal]\nCombat Start: Gain +(Lust Reson.) [ChargeRougeAlly] Count (max 7)"
+    },
+    {
+      "id": 1121702,
+      "name": "A new Voice... A new, <i>Crimson</i> Voice",
+      "desc": "Gain 1 [ChargeRougeAlly] Potency for every 10 cumulative [ChargeRougeAlly] Count this unit consumes in this Encounter\n\nIf Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, apply 1 [GoldBuffet]\n\nTurn Start: At max [RougeGregWarmUp], allied Haute Couture::The Crimson God of Le Rouge Sinclair Identity gains the following effects while under the [TransformSinclair] state (once per Encounter):\n- Gain 1 [RougeFamilySinclair]\n- [ChargeRougeAlly] Count max cap +5\n- Gain +5 [ChargeRougeAlly] Count before using the \"La Voracité\" and \"La Castration\" Skills"
+    },
+    {
+      "id": 1121703,
+      "name": "Skein in a Snarl",
+      "desc": "HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)\n\nAt Attack End of Lust Skill used against an enemy by the ally that has [RougeGregLink], this unit uses the \"Draw Forth the Thread\" Skill against the main target of the said attack (once per turn)\n- If the main target is already defeated, the \"Draw Forth the Thread\" Skill is used against a random enemy\n- When using the \"Draw Forth the Thread\" Skill due to this effect, gain 1 [RougeGregWarmUp]"
+    },
+    {
+      "id": 1121721,
+      "name": "Darning",
+      "desc": "Combat Start: Apply 1 [RougeGregAutoHeal] on 1 ally that has the lowest current HP percentage"
+    }
+  ]
+}
