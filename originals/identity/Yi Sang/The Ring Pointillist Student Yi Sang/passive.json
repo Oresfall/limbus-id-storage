@@ -1,0 +1,33 @@
+{
+  "dataList": [
+    {
+      "id": 1010901,
+      "name": "Assignment Evaluation",
+      "desc": "On Hit, if the target has 6+ [Laceration], heal 2 SP\nHeal 1 additional SP for every type of negative effect on the target (max 3)\nIf this unit's SP is at max, gain 1 [AttackUp] next turn when this unit heals SP with this effect\n(This Passive activates 4 times max per turn)",
+      "summary": "Conditional SP Heal On Hit. At max SP, gain 1 [AttackUp] next turn"
+    },
+    {
+      "id": 1010911,
+      "name": "Assignment Evaluation",
+      "desc": "On Hit, if target has <style=\"highlight\">4</style>+ [Laceration], heal 2 SP\nHeal 1 additional SP for every type of negative effect on the target (max 3)\nIf this unit's SP is at max, gain <style=\"highlight\">2</style> [AttackUp] next turn when this unit heals SP with this effect\n(This Passive activates 4 times max per turn)",
+      "summary": "Conditional SP Heal On Hit. At max SP, gain 2 [AttackUp] next turn"
+    },
+    {
+      "id": 1010921,
+      "name": "Practices on Aesthetics",
+      "desc": "1 ally that has the lowest SP heals 2 SP On Hit for every type of negative effect on the target (max 6)\n(This Passive activates 2 times max per turn)",
+      "summary": "On Hit, heal SP based on the number of negative effect types on the target"
+    },
+    {
+      "id": 1010931,
+      "name": "Practices on Aesthetics",
+      "desc": "1 ally that has the lowest SP heals 2 SP On Hit for every type of negative effect on the target (max 6)\n<style=\"highlight\">If the target has [Laceration], heal 3 additional SP</style>\n(This Passive activates 2 times max per turn)",
+      "summary": "On Hit, heal SP based on the number of negative effect types on the target"
+    },
+    {
+      "id": 1010902,
+      "name": "Sanguine Pointillist",
+      "desc": "This Identity only counts as an \"Identity that inflicts [Laceration]\". This Identity's Skills that randomly inflict [Combustion], [Laceration], [Vibration], [Burst], and [Sinking] do not count as Skills that inflict each respective Keyword"
+    }
+  ]
+}
