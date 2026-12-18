@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1040301,
+      "name": "Kokuuntō",
+      "desc": "Deal +10% damage to targets that have [Laceration]"
+    },
+    {
+      "id": 1040321,
+      "name": "Muscle in Charge",
+      "desc": "1 ally with the fastest Speed inflicts +1 Bleed"
+    }
+  ]
+}
