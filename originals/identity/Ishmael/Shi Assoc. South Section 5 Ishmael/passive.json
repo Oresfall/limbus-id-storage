@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080301,
+      "name": "Walking the Line of Death",
+      "desc": "At less than 50% HP, gain 1 additional Poise from skills."
+    },
+    {
+      "id": 1080321,
+      "name": "Strife",
+      "desc": "1 ally with the least HP gains +2 counter skill final Power."
+    }
+  ]
+}
