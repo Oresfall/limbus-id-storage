@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": 1110701,
+      "name": "The Marksman's Smoking Pipe",
+      "desc": "If the main target's Defense Level is currently lowered by 4 or more, gain ([Combustion] on main target/2) [Breath] Before Attack (Max 20 per turn)"
+    },
+    {
+      "id": 1110711,
+      "name": "The Marksman's Smoking Pipe",
+      "desc": "If the main target's Defense Level is currently lowered by 4 or more, gain ([Combustion] on main target) [Breath] Before Attack (Max 20 per turn)"
+    },
+    {
+      "id": 1110721,
+      "name": "Request Work",
+      "desc": "1 ally with the most SP deals +10% damage with E.G.O Skills"
+    },
+    {
+      "id": 1110731,
+      "name": "Request Work",
+      "desc": "1 ally with the most SP deals +10% damage with E.G.O Skills\nIf the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage"
+    }
+  ]
+}
