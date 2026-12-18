@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1040201,
+      "name": "C. I. H.",
+      "desc": "Deal +10% Slash damage this turn."
+    },
+    {
+      "id": 1040221,
+      "name": "Ice Breaker",
+      "desc": "1 ally that has the lowest Max HP inflicts +1 Rupture"
+    }
+  ]
+}
