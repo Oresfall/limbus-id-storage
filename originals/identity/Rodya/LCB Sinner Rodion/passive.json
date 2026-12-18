@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1090101,
+      "name": "Split Evil",
+      "desc": "On hit, inflict 1 Bleed at a 50% chance."
+    },
+    {
+      "id": 1090121,
+      "name": "Gambler",
+      "desc": "1 ally with the most HP deals +20% damage with Heads Coins."
+    }
+  ]
+}
