@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1061501,
+      "name": "Scouring Hunterband [推刷巾]",
+      "desc": "If this unit's Speed is faster than the target's, deal +(Speed difference x 2)% damage (max 10%)\n- If target is [TiedRopeHonglu], double the above damage increase effect (max 20%)\n\nCombat Start: Deal +5% damage for every ally that has a Slash Pride Skill equipped this turn (max 30%)"
+    },
+    {
+      "id": 1061502,
+      "name": "Ch'unokkun",
+      "desc": "If a target has [TiedRopeHonglu], gain [TiedWithRopeID]\nWhen chaining Skills, if there is an enemy this unit has inflicted [TiedRopeHonglu] on, then this unit can redirect that enemy's Attack Skill's targeting to itself regardless of Speed (Focused Encounters only)"
+    },
+    {
+      "id": 1061521,
+      "name": "Spiteful Pursuit",
+      "desc": "When 1 ally with the earliest Deployment order attacks an enemy that has [Binding], deal +10% damage"
+    }
+  ]
+}
