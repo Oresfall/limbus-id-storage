@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080401,
+      "name": "Eye for Weakness",
+      "desc": "Attacks inflict 1 Tremor in a won clash."
+    },
+    {
+      "id": 1080421,
+      "name": "By the Manual",
+      "desc": "1 ally with the slowest Speed gains +2 guard skill final Power."
+    }
+  ]
+}
