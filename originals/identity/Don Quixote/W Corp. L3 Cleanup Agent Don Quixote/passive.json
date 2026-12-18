@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1030201,
+      "name": "Quick Recharge",
+      "desc": "At the start of the combat phase, gain Charge Count by (Gloom Reson. / 3)."
+    },
+    {
+      "id": 1030221,
+      "name": "Broken Spirit",
+      "desc": "1 ally with the fastest Speed gains +1 final Power for their first skill."
+    }
+  ]
+}
