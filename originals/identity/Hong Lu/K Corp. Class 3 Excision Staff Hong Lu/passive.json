@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060501,
+      "name": "Regeneration Ampule Activation",
+      "desc": "When hit, if at less than 20% HP, heal by 90% of Max HP and gain 1 K Corp Ampule.\nAfter this activates, gain 1 Fragile every turn for the rest of the battle. (Once per battle)"
+    },
+    {
+      "id": 1060521,
+      "name": "High-grade Ampule",
+      "desc": "At the start of the combat phase, give 2 K Corp Ampule to 1 ally with the lowest HP percentage."
+    }
+  ]
+}
