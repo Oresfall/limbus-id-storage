@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1041101,
+      "name": "Heishou Mutation [Mao]",
+      "desc": "If this unit has [LegStrength], deal +5% damage"
+    },
+    {
+      "id": 1041111,
+      "name": "Heishou Mutation [Mao]",
+      "desc": "If this unit has [LegStrength], deal +5% damage\nIf the target has [BurstAgility], deal +5% damage"
+    },
+    {
+      "id": 1041121,
+      "name": "Partial Heishou Mutation Training",
+      "desc": "Turn End: 1 ally with the fastest Speed gains 2 [Agility] next turn"
+    }
+  ]
+}
