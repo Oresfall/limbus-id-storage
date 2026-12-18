@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1070301,
+      "name": "Raring to Graze",
+      "desc": "Gain (Wrath Reson.) Charge Count next turn.\nAt 5+ Charge Count, gain 1 [Agility] and Attack Power Up."
+    },
+    {
+      "id": 1070321,
+      "name": "Doggedness",
+      "desc": "1 ally with the fastest Speed deals +10% Pierce damage."
+    }
+  ]
+}
