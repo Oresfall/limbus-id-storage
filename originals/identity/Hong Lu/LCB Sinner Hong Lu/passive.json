@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060101,
+      "name": "Entertainment",
+      "desc": "Heal 6 SP next turn."
+    },
+    {
+      "id": 1060121,
+      "name": "Frivolous Jokes",
+      "desc": "At the start of the combat phase, the ally with the least SP heals 6 SP."
+    }
+  ]
+}
