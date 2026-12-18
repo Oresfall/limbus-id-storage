@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1010501,
+      "name": "In Times Like These...",
+      "desc": "Upon triggering [VibrationExplosion] on an enemy, inflict 1 [DefenseDown] for every 4 Stagger Threshold raised (max 5 [DefenseDown] per enemy per turn)"
+    },
+    {
+      "id": 1010521,
+      "name": "Cleaning Up the Mess",
+      "desc": "1 ally that has the lowest max HP: For every 4 Stagger Threshold raised by triggering [VibrationExplosion] on an enemy, inflict 1 [DefenseDown] next turn (max 3 [DefenseDown] per enemy per turn)"
+    }
+  ]
+}
