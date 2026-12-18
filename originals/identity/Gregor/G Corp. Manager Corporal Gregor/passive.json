@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1120301,
+      "name": "Emergency Rations",
+      "desc": "At less than 25% HP, heal by 5% of Max HP after winning a clash."
+    },
+    {
+      "id": 1120321,
+      "name": "Gene Code G-3",
+      "desc": "The ally with the least HP heals 5 HP after winning a clash."
+    }
+  ]
+}
