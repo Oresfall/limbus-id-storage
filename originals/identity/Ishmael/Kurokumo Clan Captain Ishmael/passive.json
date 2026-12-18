@@ -1,0 +1,26 @@
+{
+  "dataList": [
+    {
+      "id": 1081101,
+      "name": "Gathering Dark Clouds",
+      "desc": "Combat Start: if there are 2+ allied Kurokumo Clan Identities in this Encounter, including this unit, gain 1 [BlackCloudBlade]\n\nCombat Start: apply 1 [BlackCloud] to Kurokumo Clan Identities adjacent to this unit on the Dashboard",
+      "summary": "Gain [BlackCloudBlade]; apply [BlackCloud] to allied Kurokumo Clan Identities"
+    },
+    {
+      "id": 1081102,
+      "name": "Battle Ready",
+      "desc": "When a Kurokumo Clan ally dies, gain 1 [SlashResultUp] for this Encounter\n\nWhen 3 or more Kurokumo Clan allies are defeated, gain [EngageToBattle] for this Encounter"
+    },
+    {
+      "id": 1081111,
+      "name": "Gathering Dark Clouds",
+      "desc": "Combat Start: if there are 2+ allied Kurokumo Clan Identities in this Encounter, including this unit, gain 1 [BlackCloudBlade]\n\nCombat Start: apply 1 [BlackCloud] to Kurokumo Clan Identities adjacent to this unit on the Dashboard\n<style=\"highlight\">- At 4+ Lust Reson., apply 1 [BlackCloud] to all other Kurokumo Clan allies</style>",
+      "summary": "Gain [BlackCloudBlade]; apply [BlackCloud] to allied Kurokumo Clan Identities"
+    },
+    {
+      "id": 1081121,
+      "name": "Cloud Workshop Blade",
+      "desc": "1 ally with the fastest Speed inflicts +1 more [Laceration] Potency or Count with Skill and Coin effects against enemies"
+    }
+  ]
+}
