@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": 1061101,
+      "name": "Concentration",
+      "desc": "When flipping a Coin that consumes [Bullet]: even when this unit is out of [Bullet], the attack does not get canceled. However, the affected Coins' On Hit effects do not activate in such cases."
+    },
+    {
+      "id": 1061102,
+      "name": "Tactical Fire Support",
+      "desc": "If the Full-Stop Office Fixer Heathcliff is in [Retreat_FullStop] state, or has been Deployed as a Backup unit, empower Full-Stop Office Rep. Hong Lu's Skill 2 and Skill 3"
+    },
+    {
+      "id": 1061111,
+      "name": "Tactical Fire Support",
+      "desc": "If the Full-Stop Office Fixer Heathcliff is in [Retreat_FullStop] state, or has been Deployed as a Backup unit, empower Full-Stop Office Rep. Hong Lu's Skill 2 and Skill 3\n\nCombat Start: at 20+ [Breath] Potency, gain +1 [Breath] Count"
+    },
+    {
+      "id": 1061121,
+      "name": "Suppressing Fire",
+      "desc": "Ally Identity that has the most [Bullet] deals +10% damage using Skills that spend [Bullet]\n(Does not activate when out of [Bullet])"
+    }
+  ]
+}
