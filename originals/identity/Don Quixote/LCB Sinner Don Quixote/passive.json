@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1030101,
+      "name": "Righteous Retribution",
+      "desc": "Skills deal +10% damage in a won clash."
+    },
+    {
+      "id": 1030121,
+      "name": "Support",
+      "desc": "1 ally with the most SP deals +10% Pierce damage."
+    }
+  ]
+}
