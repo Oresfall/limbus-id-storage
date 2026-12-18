@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1010101,
+      "name": "Information Relay",
+      "desc": "Apply 1 [AttackDmgUp] to 2 allies placed after this unit on the Dashboard"
+    },
+    {
+      "id": 1010121,
+      "name": "Information Neutralization",
+      "desc": "Turn End: If 1 ally that has the lowest SP lost SP this turn, heal 10 SP for the said ally"
+    }
+  ]
+}
