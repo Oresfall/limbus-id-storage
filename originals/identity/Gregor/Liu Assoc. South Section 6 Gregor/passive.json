@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1120201,
+      "name": "Ignition",
+      "desc": "The 3rd and subsequent Coins of a skill inflict 1 Burn on hit."
+    },
+    {
+      "id": 1120221,
+      "name": "Rushing Heart",
+      "desc": "1 ally with the slowest Speed deals +30% damage with their 4th and subsequent Coins."
+    }
+  ]
+}
