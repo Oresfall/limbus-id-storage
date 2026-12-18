@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060901,
+      "name": "Vibroweld Morph-combat Cane (Unauthorized Invention)",
+      "desc": "Turn End: gain [AttackDmgUp] next turn equal to the number of times this unit triggered [VibrationExplosion] this turn (max 3)"
+    },
+    {
+      "id": 1060921,
+      "name": "In the Culprit's Shoes",
+      "desc": "When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% chance to trigger an additional Tremor Burst (once per turn)"
+    }
+  ]
+}
