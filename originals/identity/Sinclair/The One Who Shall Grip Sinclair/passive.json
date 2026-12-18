@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1100501,
+      "name": "Mad Flame",
+      "desc": "Heal 50% less SP from winning a clash or defeating an enemy."
+    },
+    {
+      "id": 1100521,
+      "name": "Cornering",
+      "desc": "1 ally with the least SP deals +10% Blunt damage.\nIf said ally is below 0 SP, further boost their Blunt damage the lower their SP is. (Max 10%)"
+    }
+  ]
+}
