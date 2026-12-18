@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1050701,
+      "name": "Loyalty",
+      "desc": "- Apply <sprite name=\"RetaliationBook\"><color=#e30000><u><link=\"RetaliationBook\">Vengeance Mark</color></link></u> to the unit that dealt the most Skill damage to an ally.\n- If the main target has Vengeance Mark, Final Power +1\n- If there is another surviving ally from the Middle, heal 6 SP at every Turn End"
+    },
+    {
+      "id": 1050711,
+      "name": "Loyalty",
+      "desc": "- Apply <sprite name=\"RetaliationBook\"><color=#e30000><u><link=\"RetaliationBook\">Vengeance Mark</color></link></u> to the unit that dealt the most Skill damage to an ally.\n- If the main target has Vengeance Mark, Final Power +1\n- If there is another surviving ally from the Middle other than this unit, this unit and the surviving ally from the Middle with the least SP both heal 6 SP at every Turn End"
+    },
+    {
+      "id": 1050721,
+      "name": "One Family",
+      "desc": "The 1 ally with the least SP heals 10 SP at Turn End if there is another ally from the same Faction"
+    }
+  ]
+}
