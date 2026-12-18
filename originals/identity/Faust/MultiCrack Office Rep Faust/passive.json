@@ -1,0 +1,26 @@
+{
+  "dataList": [
+    {
+      "id": 1021001,
+      "name": "Electrocurrent Dismantling",
+      "desc": "Gain 1 [Charge] every time this unit consumes 10 cumulative [Charge] Count in this Encounter\nAt 2+ [Charge], deal +([Charge] x 3)% damage (max 15%)\n\nOn Kill, this unit and 1 ally that has the lowest [Charge] Count gain [Charge] Count equal to [Charge] (max 3, prioritizes allies that consume or gain [Charge])",
+      "summary": "Gain [Charge] with every 10 [Charge] Count consumption\nAt 2+ [Charge], deal more damage\nOn Kill, this unit and 1 ally gain [Charge] Count"
+    },
+    {
+      "id": 1021011,
+      "name": "Electrocurrent Dismantling",
+      "desc": "Gain 1 [Charge] every time this unit consumes 10 cumulative [Charge] Count in this Encounter\nAt 2+ [Charge], deal +([Charge] x 3)% damage (max 15%)\n<style=\"highlight\">- If the target is at less than 50% HP, deal +([Charge] x 5)% more damage (max 25%)</style>\n\nOn Kill, this unit and <style=\"highlight\">2 allies</style> that have the lowest [Charge] Count gain [Charge] Count equal to <style=\"highlight\">([Charge] + 2)</style> (max <style=\"highlight\">5</style>, prioritizes allies that consume or gain [Charge])",
+      "summary": "Gain [Charge] with every 10 [Charge] Count consumption\nAt 2+ [Charge], deal more damage\nOn Kill, this unit and 2 allies gain [Charge] Count"
+    },
+    {
+      "id": 1021021,
+      "name": "Auxiliary Dismantling Current",
+      "desc": "When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +2 [Charge] Count (once per turn, prioritizes allies that consume or gain [Charge])"
+    },
+    {
+      "id": 1021031,
+      "name": "Auxiliary Dismantling Current",
+      "desc": "When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +3 [Charge] Count (once per turn, prioritizes allies that consume or gain [Charge])"
+    }
+  ]
+}
