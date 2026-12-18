@@ -1,0 +1,22 @@
+{
+  "dataList": [
+    {
+      "id": 1020601,
+      "name": "Before the Tea Cools...",
+      "desc": "When attacking a target using a damage type the target is \"Weak\" or \"Fatal\" (Resistance>x1) to, gain [Breath] equal to [Burst] on target before the attack (max 20 per turn)",
+      "summary": "When attacking using a damage type the target is Weak or Fatal to, gain Poise equal to Rupture on target before the attack"
+    },
+    {
+      "id": 1020621,
+      "name": "Seven Association Tea Time",
+      "desc": "1 ally with the fastest Speed deals +1.5% damage for every <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rupture</color></link></u> on target when attacking using a damage type that the target is \"Fatal\" (Resistance>x1.5) to (max 15%)",
+      "summary": "1 ally with the fastest Speed deals more damage based on the target's Rupture when attacking using a damage type the target is Fatal to"
+    },
+    {
+      "id": 1020631,
+      "name": "Seven Association Tea Time",
+      "desc": "1 ally with the fastest Speed deals +1.5% damage for every <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rupture</color></link></u> on target when attacking using a damage type that the target is <style=\"highlight\">\"Weak\" or \"Fatal\" (Resistance>x1)</style> to (max 15%)\n\n<style=\"highlight\">If the ally is a Seven Association Fixer, deal additional damage (+0.5% for every [Burst]; max 5%)</style>",
+      "summary": "1 ally with the fastest Speed deals more damage based on the target's Rupture when attacking using a damage type the target is Weak or Fatal to\nIf the ally is a Seven Association Fixer, deal additional damage"
+    }
+  ]
+}
