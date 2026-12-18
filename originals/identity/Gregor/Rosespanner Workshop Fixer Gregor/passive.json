@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1120501,
+      "name": "Sawblade Fired Up",
+      "desc": "Inflict +1 Rupture to targets that have [Vibration]"
+    },
+    {
+      "id": 1120521,
+      "name": "Sawblade Maintenance",
+      "desc": "1 ally with the slowest Speed inflicts +1 Rupture to targets that have [Vibration]"
+    }
+  ]
+}
