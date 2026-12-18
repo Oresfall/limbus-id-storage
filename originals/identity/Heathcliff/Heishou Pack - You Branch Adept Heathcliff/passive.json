@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1071402,
+      "name": "Gamefowl [鬪鷄]",
+      "desc": "When activating [HeishouCombo], The Lord of Hongyuan Hong Lu gains the following effect as the [HeishouComboCountHonglu] effect:\n- On Hit using this unit's Base Skill: Deal 5% of Gluttony damage dealt as Wrath damage\n\nCannot be Staggered or fall below 1 HP due to [Combustion] damage.\n\nGain 3 [ChickenStance] and +3 [Combustion] Count in the same turn it Substitutes or Returns in.",
+      "summary": ""
+    },
+    {
+      "id": 1071401,
+      "name": "Bloody Storm of Blades",
+      "desc": "Combat Start: gain 1 Offense Level Up and 1 Defense Level Up for every 20% missing HP on self (max 3)\n\nGain [ChickenFightlust] when meeting one of the following conditions: (10 per turn)\n- Gain 3 at Clash Start\n- Gain 1 when this unit hits with a Base Attack Skill or when this unit takes [Combustion] damage\nAt less than 50% HP, gain 1 more [ChickenFightlust]\n- Gain 5 On Kill",
+      "summary": "Gain [ChickenFightlust]"
+    },
+    {
+      "id": 1071403,
+      "name": "Flame Rooster's Death Defiance [炎鳥不死戰]",
+      "desc": "In this Encounter, when this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1 for the turn.\nThen, at the next Turn Start, heal (20 + [Combustion] on self)% HP, and remove all [Combustion] on self (max 49%; once per Encounter)",
+      "summary": "Defy death"
+    },
+    {
+      "id": 1071421,
+      "name": "Backed Against a River",
+      "desc": "Turn End: if an ally with the lowest current HP percentage has less than 50% HP, that unit gains 1 [ParryingResultUp] next turn",
+      "summary": ""
+    }
+  ]
+}
