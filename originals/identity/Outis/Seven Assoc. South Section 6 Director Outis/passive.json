@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1110401,
+      "name": "Grasping Vulnerabilities",
+      "desc": "When attacking a target with a damage type the target is “Weak” or “Fatal” to, deal +10% damage."
+    },
+    {
+      "id": 1110421,
+      "name": "Relay Intelligence",
+      "desc": "1 ally with the fastest Speed deals +10% damage when attacking a target with a damage type the target is “Weak” or “Fatal” to."
+    }
+  ]
+}
