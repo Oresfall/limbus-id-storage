@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1030901,
+      "name": "Golden Time - Extracting",
+      "desc": "Turn End: If this unit's HP is between 10% ~ 20%, instantly heal 80% of this unit's max HP, and recover from Stagger. (once per Encounter)\n\nWhen this unit loses [TimeRentalTwoPersonality], gain +8 [Aggro] to one of this unit's Skill Slots next turn"
+    },
+    {
+      "id": 1030921,
+      "name": "T Corp. Physics Distortion Field",
+      "desc": "When 1 ally with the slowest Speed takes damage from enemies that have [Vibration], take -10% damage"
+    }
+  ]
+}
