@@ -1,0 +1,29 @@
+{
+  "dataList": [
+    {
+      "id": 1071101,
+      "name": "Snipe",
+      "desc": "Encounter Start: gain 3 [PenetrateResultUp]\n\nTurn End: If this unit does not have any remaining [Bullet] of any kind, activate [Retreat_FullStop] (once per Encounter)\n\nIf this unit is Substituted in, or is rejoining battle after [Retreat_FullStop], gain max [LogicAtelierAM], 3 [PenetrateResultUp], and [FullReload] (except [Bullet_LogicAtelier]; once per Encounter)"
+    },
+    {
+      "id": 1071102,
+      "name": "Precision Aim",
+      "desc": "Turn End: Gain 1 [Agility] next turn for every 10 [Breath] on self (max 2)\n\nTurn End: If this unit is not set to use any Attack Skills (including E.G.O Skills, excluding [CoveringFire]), gain 10 [Breath] and 1 [PenetrateResultUp] next turn."
+    },
+    {
+      "id": 1071103,
+      "name": "Snipe",
+      "desc": "Encounter Start: gain 3 [PenetrateResultUp]\n\n<style=\"highlight\">When this unit enters the Encounter, gain 1 [Bullet_LogicAtelier] (once per Encounter)</style>\n\nTurn End: If this unit does not have any remaining [Bullet] of any kind, activate [Retreat_FullStop] (once per Encounter)\n\nIf this unit is Substituted in, or is rejoining battle after [Retreat_FullStop], gain max [LogicAtelierAM], 3 [PenetrateResultUp], and [FullReload]\n(Except [Bullet_LogicAtelier]; once per Encounter)"
+    },
+    {
+      "id": 1071111,
+      "name": "Precision Aim",
+      "desc": "Turn End: Gain 1 [Agility] next turn for every 10 [Breath] on self (max 2)\n\n<style=\"highlight\">Combat Start: If this unit is not set to use any Attack Skills (including E.G.O Skills), apply 3 [Breath] to 1 ally that has the least [Breath] Potency</style>\n\nTurn End: If this unit did not use any Attack Skills (including E.G.O Skills, excluding [CoveringFire]), gain 10 [Breath] and 1 [PenetrateResultUp] next turn"
+    },
+    {
+      "id": 1071121,
+      "name": "Spotter",
+      "desc": "1 ally that has the least [Bullet] gains +2 [Breath] Count when using a Skill that consumes [Bullet].\n- If the said ally is a Full-Stop Office Identity, or if they have less than 5 [Breath] Count, gain +4 [Breath] Count instead (once per turn; does not apply to units without [Bullet])"
+    }
+  ]
+}
