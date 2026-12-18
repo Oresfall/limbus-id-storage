@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1111201,
+      "name": "Heishou Mutation [Mao]",
+      "desc": "If this unit has [LegStrength] and the target has [BurstAgility], deal +5% damage for every [LegStrength] (max 15%)"
+    },
+    {
+      "id": 1111221,
+      "name": "A Husk of Hares",
+      "desc": "1 ally with the fastest Speed: when attacking targets with [Burst], deal +10% damage\nGain 1 [Agility] next turn (once per turn)"
+    }
+  ]
+}
