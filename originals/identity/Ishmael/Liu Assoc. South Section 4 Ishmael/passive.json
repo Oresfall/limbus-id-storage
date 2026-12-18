@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080601,
+      "name": "Intense Blaze",
+      "desc": "Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)"
+    },
+    {
+      "id": 1080621,
+      "name": "Intense Blaze",
+      "desc": "1 ally with the slowest Speed deals +5% Blunt damage for every 3 Burn Count on target. (Max 15%)"
+    }
+  ]
+}
