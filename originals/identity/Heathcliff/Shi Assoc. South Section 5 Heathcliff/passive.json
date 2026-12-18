@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1070201,
+      "name": "Respiration",
+      "desc": "After taking damage from attacks this turn, deal +10% damage."
+    },
+    {
+      "id": 1070221,
+      "name": "Self-neglect",
+      "desc": "1 ally with the least HP deals and takes +20% damage."
+    }
+  ]
+}
