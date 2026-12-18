@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1040701,
+      "name": "Flame Spread",
+      "desc": "When this unit defeats an enemy that has [Combustion], inflict 4 [Combustion] to 1 random enemy that either has no [Combustion] or has the least [Combustion] Potency (once per turn)\n- In Focused Encounters, inflict to 1 random Part",
+      "summary": "When this unit defeats an enemy that has [Combustion], inflict 4 [Combustion] to 1 random enemy that either has no [Combustion] or has the least [Combustion] Potency"
+    },
+    {
+      "id": 1040711,
+      "name": "Flame Spread",
+      "desc": "When this unit defeats an enemy that has [Combustion], inflict 4 [Combustion] to 2 random enemies that either have no [Combustion] or have the least [Combustion] Potency (2 times per turn)\n- In Focused Encounters, inflict to 2 random Parts",
+      "summary": "When this unit defeats an enemy that has [Combustion], inflict 4 [Combustion] to 2 random enemies that either have no [Combustion] or have the least [Combustion] Potency"
+    },
+    {
+      "id": 1040721,
+      "name": "Spread Flame",
+      "desc": "When 1 ally with the slowest Speed defeats an enemy that has [Combustion], inflict 3 [Combustion] on 1 random enemy (once per turn)\n- In Focused Encounters, inflict on 1 random Part",
+      "summary": "When 1 ally with the slowest Speed defeats an enemy that has [Combustion], inflict 3 [Combustion] on 1 random enemy"
+    },
+    {
+      "id": 1040731,
+      "name": "Spread Flame",
+      "desc": "When 1 ally with the slowest Speed defeats an enemy that has [Combustion], inflict 3 [Combustion] on 2 random enemies (once per turn)\n- In Focused Encounters, inflict on 2 random Parts",
+      "summary": "When 1 ally with the slowest Speed defeats an enemy that has [Combustion], inflict 3 [Combustion] on 2 random enemies"
+    }
+  ]
+}
