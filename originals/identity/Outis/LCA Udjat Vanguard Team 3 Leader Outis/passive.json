@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1111401,
+      "name": "Vanguard Team",
+      "desc": "Deal +5% damage for every [Protection] on self (max 15%)\n\nCombat Start: gain 2 [TheUdjatOutis]",
+      "summary": ""
+    },
+    {
+      "id": 1111402,
+      "name": "The Scepter of Horus - Replica",
+      "desc": "Turn Start: If an enemy has any of the Panic type changing effects, gain 1 [TheUdjatOutis]\n\nIf this unit has [TheUdjatOutis], inflict 1 [SheutFracture] On Hit with a Base Attack Skill (15 per turn)\n\n[Protection] Stack gained from this unit's Base Skills and [TheUdjatOutis] effect is capped at 5 per turn",
+      "summary": ""
+    },
+    {
+      "id": 1111412,
+      "name": "The Scepter of Horus - Replica",
+      "desc": "Turn Start: If an enemy has any of the Panic type changing effects, gain 1 [TheUdjatOutis]\n\nIf this unit has [TheUdjatOutis], inflict 1 [SheutFracture] On Hit with a Base Attack Skill (15 per turn)\n<style=\"highlight\">- If [LCA_Bullet] was spent, inflict additional [SheutFracture] per [LCA_Bullet] spent</style>\n\n[Protection] Stack gained from this unit's Base Skills and [TheUdjatOutis] effect is capped at 5 per turn",
+      "summary": ""
+    },
+    {
+      "id": 1111421,
+      "name": "Eagle Eye",
+      "desc": "Combat Start: apply 1 [Protection] next turn to 1 ally with the lowest HP percentage",
+      "summary": "Gain Protection"
+    }
+  ]
+}
