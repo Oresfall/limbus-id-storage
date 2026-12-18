@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": 1101201,
+      "name": "The Middle Never Forgets",
+      "desc": "When hit by an enemy, inflict 3 [VendettaMark] against the attacker(or Part) (once per turn)\n\nWhen another ally is hit by an enemy, inflict 2 [VendettaMark] against the attacker(or Part) (once per turn per Identity)\n\nAttack End with Base Attack Skills or Counter Skills: Consume all [VendettaMark] on the target\n- Every time the target consumes [VendettaMark], gain [VengeanceBookSinclair] equal to the amount consumed"
+    },
+    {
+      "id": 1101211,
+      "name": "The Middle Never Forgets",
+      "desc": "When hit by an enemy, inflict <style=\"highlight\">5</style> [VendettaMark] against the attacker(or Part) (once per turn)\n\nWhen another ally is hit by an enemy, inflict 2 [VendettaMark] against the attacker(or Part) (once per turn per Identity)\n<style=\"highlight\">- If the said ally is from the Middle, inflict 3 additional [VendettaMark]</style>\n\nAttack End with Base Attack Skills or Counter Skills, consume all [VendettaMark] on the target\n- Every time the target consumes [VendettaMark], gain [VengeanceBookSinclair] equal to the amount consumed"
+    },
+    {
+      "id": 1101221,
+      "name": "We've Got Your Back",
+      "desc": "Combat Start: 1 ally with the least current HP percentage gains 2 [DefenseUp]"
+    },
+    {
+      "id": 1101231,
+      "name": "We've Got Your Back",
+      "desc": "Combat Start: 1 ally with the least current HP percentage gains 2 [DefenseUp]\n<style=\"highlight\">- If the said ally is from the Middle, also gain 2 [AttackUp]</style>"
+    }
+  ]
+}
