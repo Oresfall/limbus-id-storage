@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060401,
+      "name": "Flaring Up~",
+      "desc": "At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins."
+    },
+    {
+      "id": 1060421,
+      "name": "Isn’t It Warm?",
+      "desc": "1 ally with the most SP inflicts +1 Burn Count with the effects of their attack skills/coins."
+    }
+  ]
+}
