@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1090201,
+      "name": "Dark Cloud Blade",
+      "desc": "At 5+ [Breath], counter skills use Skill 3."
+    },
+    {
+      "id": 1090221,
+      "name": "Dark Cloud Swordsmanship",
+      "desc": "1 ally with the slowest Speed deals +10% Slash damage."
+    }
+  ]
+}
