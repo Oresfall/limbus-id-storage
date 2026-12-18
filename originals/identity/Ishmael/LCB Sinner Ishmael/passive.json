@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080101,
+      "name": "Last-ditch Struggle",
+      "desc": "At less than 25% HP, gain +1 clash Power in a clash."
+    },
+    {
+      "id": 1080121,
+      "name": "Determination to Survive",
+      "desc": "1 ally with the least HP and less than 50% of Max HP gains +1 Clash Power in a clash."
+    }
+  ]
+}
