@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1020901,
+      "name": "Butler Style Response",
+      "desc": "- Clash Win: Inflict 1 [Sinking] on target (3 times per turn)",
+      "summary": "Clash Win: Inflict 1 [Sinking]"
+    },
+    {
+      "id": 1020911,
+      "name": "Butler Style Response",
+      "desc": "- Clash Win: Inflict 1 [Sinking] on target (3 times per turn)\n- If the target has [EchoOfMansion], inflict 3 [Sinking] instead",
+      "summary": "Clash Win: Inflict 1 [Sinking]"
+    },
+    {
+      "id": 1020921,
+      "name": "Anticipatory Training",
+      "desc": "When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally heals 2 SP On Hit (4 times per turn)",
+      "summary": "Conditional SP healing"
+    },
+    {
+      "id": 1020931,
+      "name": "Anticipatory Training",
+      "desc": "When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally heals 3 SP On Hit (4 times per turn)",
+      "summary": "Conditional SP healing"
+    }
+  ]
+}
