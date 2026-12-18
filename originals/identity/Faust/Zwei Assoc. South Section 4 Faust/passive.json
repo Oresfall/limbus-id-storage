@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1020501,
+      "name": "Territory Protection",
+      "desc": "Combat Start: Apply 2 [DefenseUp] to the 2 allies adjacent to this unit on the Dashboard"
+    },
+    {
+      "id": 1020511,
+      "name": "Territory Protection",
+      "desc": "Combat Start: Apply 2 [DefenseUp] to the 2 allies adjacent to this unit on the Dashboard\nIf the allies have less than 50% HP, apply an additional 2 [DefenseUp]"
+    },
+    {
+      "id": 1020521,
+      "name": "Protection Request Received",
+      "desc": "Combat Start: Apply 2 [DefenseUp] to the ally that has the lowest HP percentage\nIf the ally has less than 50% HP, apply an additional 2 [DefenseUp]"
+    }
+  ]
+}
