@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1050101,
+      "name": "Staunchness",
+      "desc": "At less than 50% HP, gain 1 Protection at the start of the combat phase."
+    },
+    {
+      "id": 1050121,
+      "name": "Backup",
+      "desc": "1 ally with the highest Max HP takes -10% damage from attack skills."
+    }
+  ]
+}
