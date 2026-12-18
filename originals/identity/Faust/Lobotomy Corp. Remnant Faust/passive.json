@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1020301,
+      "name": "Resolution",
+      "desc": "At the next Turn Start, at 4+ [Breath] Count, gain 2 [Agility]"
+    },
+    {
+      "id": 1020321,
+      "name": "Backing",
+      "desc": "1 ally that has the lowest max HP gains Final Power +2 for its Defense Skills"
+    }
+  ]
+}
