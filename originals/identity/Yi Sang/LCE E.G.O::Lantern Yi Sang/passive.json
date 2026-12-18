@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1011101,
+      "name": "This is reflected in their appearance, more closely resembling the source Abnormality than E.G.O of the former L Corp. do",
+      "desc": "On death, inflict 4 [Burst] and +2 [Burst] Count against the target that attacked this unit last; then, gain 2 E.G.O resources for 4 least-owned Affinities\n- If no one attacked this unit, or if an ally killed this unit, inflict 4 [Burst] and +2 [Burst] Count against the enemy that has the least [Burst] Count"
+    },
+    {
+      "id": 1011111,
+      "name": "This is reflected in their appearance, more closely resembling the source Abnormality than E.G.O of the former L Corp. do",
+      "desc": "On death, inflict <style=\"highlight\">5</style> [Burst] and +<style=\"highlight\">3</style> [Burst] Count against the target that attacked this unit last; then, gain 2 E.G.O resources for 4 least-owned Affinities\n- If no one attacked this unit, or if an ally killed this unit, inflict 5 [Burst] and +3 [Burst] Count against the enemy that has the least [Burst] Count\n- If this unit is in a [GlowingLantern] state, inflict double the [Burst] Potency with this effect"
+    },
+    {
+      "id": 1011121,
+      "name": "E.G.O disintegration is not unlike decomposition of compost",
+      "desc": "When 1 ally that has the lowest current HP is killed, gain 2 E.G.O resources for 2 least-owned Affinities"
+    }
+  ]
+}
