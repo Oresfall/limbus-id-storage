@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1050901,
+      "name": "Buy Time",
+      "desc": "Clash Power +1 in a Clash against targets that have [Burst]",
+      "summary": "Clash Power +1 in a Clash against targets that have [Burst]"
+    },
+    {
+      "id": 1050921,
+      "name": "My Responsibility",
+      "desc": "When 1 ally with the fastest Speed hits an enemy that has 6+ [Burst], inflict 1 [AttackDown] (3 times per enemy per turn)",
+      "summary": "Inflict 1 [AttackDown] On Hit against targets that have 6+ [Burst]"
+    },
+    {
+      "id": 1050931,
+      "name": "My Responsibility",
+      "desc": "When 1 ally with the fastest Speed hits an enemy that has 3+ [Burst], inflict 1 [AttackDown] (3 times per enemy per turn)",
+      "summary": "Inflict 1 [AttackDown] On Hit against targets that have 3+ [Burst]"
+    },
+    {
+      "id": 1050911,
+      "name": "Buy Time",
+      "desc": "Clash Power +1 against targets that have [Burst]\nClash Power +2 if the target has 5+ [Burst] Count",
+      "summary": ""
+    }
+  ]
+}
