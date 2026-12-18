@@ -1,0 +1,21 @@
+{
+  "dataList": [
+    {
+      "id": 1070901,
+      "name": "Charge Model L37",
+      "desc": "Gain 1 [Charge] every time this unit consumes 10 cumulative [Charge] Count in this Encounter\n\nTurn End: At 2+ [Charge], gain 1 [Agility] next turn",
+      "summary": "Gain [Charge] with every 10 [Charge] Count consumption"
+    },
+    {
+      "id": 1070911,
+      "name": "Charge Model L37",
+      "desc": "Gain 1 [Charge] every time this unit consumes 10 cumulative [Charge] Count in this Encounter\nTurn End: At 2+ [Charge], gain 1 [Agility] next turn\n<style=\"highlight\">Turn End: At 3+ [Charge], gain 1 additional [Agility] and 1 [ParryingResultUp] next turn</style>",
+      "summary": "Gain [Charge] with every 10 [Charge] Count consumption"
+    },
+    {
+      "id": 1070921,
+      "name": "Charging Module Installation",
+      "desc": "#1 Deployed ally: Max [Charge] Count +5\n(When conditions are met, this effect will remain activated until the start of the next turn)"
+    }
+  ]
+}
