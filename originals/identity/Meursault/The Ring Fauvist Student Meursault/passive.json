@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1051501,
+      "name": "Welling Inspiration",
+      "desc": "If this unit has [FaubismMaskMeursault], inflict +1 more [BearClawWoundAlly]\n\nEvery time this unit inflicts 4 [BearClawWoundAlly], heal 5 SP (2 times per turn)\n- If this unit's SP is at max, gain 1 [HitDamageUp] next turn when this unit heals SP with this effect (once per turn)"
+    },
+    {
+      "id": 1051502,
+      "name": "The Ring Fauvist Student",
+      "desc": "On Hit with a Base Skill: Inflict 1 [BearClawWoundAlly]\n- This counts as \"inflicting negative effects with the Skill\"\n\nTurn End: If this unit has inflicted 10+ [BearClawWoundAlly] during this Encounter, gain [FaubismMaskMeursault]\n\nAt Coin Start of The Ring Fauvist Docent Rodion's \"Critique\" Skill, The Ring Fauvist Student Meursault gains [TestWaitingMeursault]"
+    },
+    {
+      "id": 1051521,
+      "name": "Impastoed Scar",
+      "desc": "1 ally with the fastest Speed: On Hit, inflict 1 [DefenseDown] for every 2 types of negative effect on target (once per turn; max 3)"
+    }
+  ]
+}
