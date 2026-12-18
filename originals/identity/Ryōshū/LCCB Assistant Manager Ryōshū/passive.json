@@ -1,0 +1,29 @@
+{
+  "dataList": [
+    {
+      "id": 1040601,
+      "name": "A S.B.",
+      "desc": "If this unit has 7+ <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Poise</color></link></u> at Turn End, heal 8 SP."
+    },
+    {
+      "id": 1040602,
+      "name": "A S.B.",
+      "desc": "<style=\"highlight\">- Always Active : Begin encounters with 7 Ammo</style>\n- If this unit has 7+ <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Poise</color></link></u> at Turn End, heal 8 SP."
+    },
+    {
+      "id": 1040611,
+      "name": "A S.B.",
+      "desc": "- Always Active : Begin encounters with 7 Ammo\n- If this unit has 7+ <sprite name=\"Breath\"><color=#f8c200><u><link=\"Breath\">Poise</color></link></u> at Turn End, heal 8 SP.\n<style=\"highlight\">- If this unit already has max SP upon meeting the above condition, gain 1 Poise next turn</style>"
+    },
+    {
+      "id": 1040621,
+      "name": "The Lucky Cig",
+      "desc": "If 1 ally with the least Ammo uses up their last Ammo with a Coin, deal 50% of the damage dealt by that Coin attack against each target as bonus damage against each individual target. (rounded up)"
+    },
+    {
+      "id": 1040631,
+      "name": "The Lucky Cig",
+      "desc": "<style=\"highlight\">- If 1 ally with the least [Bullet] uses a Skill that spends [Bullet], gain 3 Poise. (once per turn; does not apply to allies without Ammo)</style>\n- If 1 ally with the least Ammo uses up their last Ammo with a Coin, deal 50% of the damage dealt by that Coin attack against each target as bonus damage against each individual target. (rounded up)"
+    }
+  ]
+}
