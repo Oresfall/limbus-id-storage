@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1100301,
+      "name": "Your Shield",
+      "desc": "At the start of the combat phase, apply 2 Defense Power Up and 1 Protection to allies adjacent to this unit on the Dashboard."
+    },
+    {
+      "id": 1100321,
+      "name": "Stubbornness",
+      "desc": "1 ally with the least HP takes -10% damage."
+    }
+  ]
+}
