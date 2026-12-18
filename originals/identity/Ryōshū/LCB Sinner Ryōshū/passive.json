@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1040101,
+      "name": "Indiscriminate Art",
+      "desc": "Deal and take +25% damage."
+    },
+    {
+      "id": 1040121,
+      "name": "Hustle",
+      "desc": "1 ally with the lowest Max HP deals and takes +20% damage."
+    }
+  ]
+}
