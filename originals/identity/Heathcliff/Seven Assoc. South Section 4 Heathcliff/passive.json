@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1070601,
+      "name": "Instinctive Read",
+      "desc": "When attacking a target with a damage type the target is \"Fatal\" (Resistance>x1.5) to, inflict +1 more Rupture with Skill effects",
+      "summary": "When attacking a target with a damage type the target is Fatal to, inflict +1 more Rupture"
+    },
+    {
+      "id": 1070611,
+      "name": "Instinctive Read",
+      "desc": "When attacking a target with a damage type the target is \"Fatal\" (Resistance>x1.5) to, inflict +1 more Rupture with Skill effects\n<style=\"highlight\">If 4 or more surviving units, including this unit, are Seven Association Fixers, additional +1 more Rupture</style>",
+      "summary": "When attacking a target with a damage type the target is Fatal to, inflict +1 more Rupture\nWith 4 or more Seven Association Fixer allies, additional +1 more Rupture"
+    },
+    {
+      "id": 1070621,
+      "name": "Connect The Dots",
+      "desc": "1 ally that has the highest Max HP inflicts +1 more Rupture with Skill effects when attacking a target with a damage type that the target is \"Fatal\"(Resistance>x1.5) to",
+      "summary": "1 ally that has the highest Max HP inflicts +1 more Rupture when attacking with a damage type the target is Fatal to"
+    },
+    {
+      "id": 1070631,
+      "name": "Connect The Dots",
+      "desc": "1 ally that has the highest Max HP inflicts +1 more Rupture with Skill effects when attacking a target with a damage type that the target is \"Fatal\"(Resistance>x1.5) to\n<style=\"highlight\">If the ally is a Seven Association Fixer, additional +1 more Rupture</style>",
+      "summary": "1 ally that has the highest Max HP inflicts +1 more Rupture when attacking with a damage type the target is Fatal to\nIf the ally is a Seven Association Fixer, additional +1 more Rupture"
+    }
+  ]
+}
