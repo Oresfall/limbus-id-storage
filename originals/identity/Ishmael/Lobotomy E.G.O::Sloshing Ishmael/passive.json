@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080501,
+      "name": "Filling Fluid",
+      "desc": "If this unit fails to deal HP damage using attack skills in a turn, gain a Shield equal to 5% of Max HP next turn. (Max 30)"
+    },
+    {
+      "id": 1080521,
+      "name": "Corrosive Slime",
+      "desc": "When 1 ally with the fastest Speed triggers Tremor Burst, they inflict 2 Rupture."
+    }
+  ]
+}
