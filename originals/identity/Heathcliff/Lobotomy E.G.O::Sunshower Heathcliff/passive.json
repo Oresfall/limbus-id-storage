@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1070501,
+      "name": "Rain of Tears",
+      "desc": "At the start of the combat phase, spend 1 Sinking Count and lose SP by the current amount of Sinking.\nBefore being hit by an attack, gain Protection equal to this unit's Sinking. (Up to 5 Protection can be gained per turn)\nWhen hit, gain 1 Blunt DMG Up next turn. (3 per turn)"
+    },
+    {
+      "id": 1070521,
+      "name": "Ragged Umbrella",
+      "desc": "1 ally with the least SP loses 10 SP when hit by an attack and gains 1 Blunt DMG Up next turn. (Once per turn)"
+    }
+  ]
+}
