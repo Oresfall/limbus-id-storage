@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1070401,
+      "name": "Bugger…",
+      "desc": "When an ally is defeated, lose 10 SP and gain 1 Blunt Power Up next turn."
+    },
+    {
+      "id": 1070421,
+      "name": "Cantillation",
+      "desc": "1 ally with the fastest Speed inflicts +1 Nails."
+    }
+  ]
+}
