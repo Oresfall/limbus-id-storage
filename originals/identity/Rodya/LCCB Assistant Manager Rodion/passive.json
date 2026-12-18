@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1090301,
+      "name": "Breach Defense",
+      "desc": "Deal +10% damage to enemies that used defense skills this turn."
+    },
+    {
+      "id": 1090321,
+      "name": "Breaching",
+      "desc": "1 ally with the most HP deals +20% damage to enemies that used defense skills this turn."
+    }
+  ]
+}
