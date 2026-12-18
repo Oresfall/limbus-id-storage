@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1010701,
+      "name": "The First Mate's Harpoon",
+      "desc": "On Crit, this unit inflicts +2 more [Laceration] Potency using its Skills (6 times per turn)"
+    },
+    {
+      "id": 1010721,
+      "name": "The First Mate's Acumen",
+      "desc": "On Crit, 1 ally that has the highest [Breath] inflicts +2 more [Laceration] Potency using its Skills (6 times per turn)"
+    }
+  ]
+}
