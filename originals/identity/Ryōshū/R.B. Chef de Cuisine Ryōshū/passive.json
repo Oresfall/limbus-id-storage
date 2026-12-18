@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1040401,
+      "name": "Rustle Up",
+      "desc": "After defeating an enemy, heal the ally with the least HP for 15 HP. (Once per turn.)\nIf this unit has an Appetite, spend it to boost the healing based on its Count."
+    },
+    {
+      "id": 1040421,
+      "name": "Artistic Flavor",
+      "desc": "When an enemy is defeated, the ally with the least HP heals 15 HP. (Once per turn.)"
+    }
+  ]
+}
