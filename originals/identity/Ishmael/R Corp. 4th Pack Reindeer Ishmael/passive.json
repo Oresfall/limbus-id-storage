@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080201,
+      "name": "Brainwave Focus",
+      "desc": "At the start of the combat phase, lose 15 SP.\nGain (Gloom Res / 3) Attack Power Up next turn."
+    },
+    {
+      "id": 1080221,
+      "name": "Tenacity",
+      "desc": "1 ally with the least SP deals +10% Blunt damage."
+    }
+  ]
+}
