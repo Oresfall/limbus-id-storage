@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060701,
+      "name": "Hook",
+      "desc": "Upon defeating an enemy, gain 1 Attack Power Up next turn (Once per turn)"
+    },
+    {
+      "id": 1060721,
+      "name": "Mass-produced Bionic Gear",
+      "desc": "When 1 ally with the fastest Speed defeats an enemy that has <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Bleed</color></link></u>, gain 1 Attack Power Up next turn (Once per turn)"
+    }
+  ]
+}
