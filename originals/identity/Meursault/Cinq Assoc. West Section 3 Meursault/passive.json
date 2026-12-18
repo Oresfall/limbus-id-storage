@@ -1,0 +1,22 @@
+{
+  "dataList": [
+    {
+      "id": 1051101,
+      "name": "Duel Livestream",
+      "desc": "Gain 1 [Agility] next turn for every 3 [Breath] Potency on self at Turn End (max 2)\nOn Hit using Base Skills: Inflict [ConcentratedAttackMeursault] next turn (once per Skill)",
+      "summary": "Turn End: Gain [Agility] based on [Breath] Count on self. On Hit using a Base Skill, inflict [ConcentratedAttackMeursault] next turn"
+    },
+    {
+      "id": 1051111,
+      "name": "Duel Livestream",
+      "desc": "Gain 1 [Agility] next turn for every 3 [Breath] Potency on self at Turn End (max 2)\nOn Hit using Base Skills: Inflict [ConcentratedAttackMeursault] next turn (once per Skill)\n<style=\"highlight\">If this unit attacked the Slot that has [ConcentratedAttackMeursault] and defeated its owner or broke the Part, heal 7 SP</style>",
+      "summary": "Turn End: Gain [Agility] based on [Breath] Count on self. On Hit using a Base Skill, inflict [ConcentratedAttackMeursault] next turn. Heals SP On Kill"
+    },
+    {
+      "id": 1051121,
+      "name": "One Step Ahead",
+      "desc": "The fastest ally, on Clash Win, gains 1 [Agility] next turn (2 times per turn)",
+      "summary": "The fastest ally, on Clash Win, gains 1 [Agility] next turn"
+    }
+  ]
+}
