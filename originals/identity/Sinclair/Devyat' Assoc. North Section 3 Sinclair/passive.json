@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1101101,
+      "name": "A moment, please...",
+      "desc": "Turn Start: At 6+ Speed, or if this unit has [Agility], gain ([DevyatDimensionalSackSinclair])% of this unit's max HP as Shield (max 20%)",
+      "summary": ""
+    },
+    {
+      "id": 1101102,
+      "name": "I'll do better next time...",
+      "desc": "<For Chain Battles> When, after Retreating using '[Retreat]', if this unit rejoins the battle, halve the [DevyatDimensionalSackSinclair] value (once per Encounter, rounded up)",
+      "summary": ""
+    },
+    {
+      "id": 1101111,
+      "name": "A moment, please...",
+      "desc": "Turn Start: At 6+ Speed, or if this unit has [Agility], gain ([DevyatDimensionalSackSinclair])% of this unit's max HP as Shield (max 20%)\nUpon Retreat, apply 1 [ParryingResultUp] to 2 allies next turn (prioritizes Substituted units first, then in Deployment order)\n- Lasts for 1 additional turn for every 15 [DevyatDimensionalSackSinclair] (2 more turns max)",
+      "summary": ""
+    },
+    {
+      "id": 1101121,
+      "name": "Speedy Courier",
+      "desc": "When 1 ally with the fastest Speed hits an enemy with [Burst], inflict 1 [DefenseDown] (3 times per enemy per turn)",
+      "summary": ""
+    }
+  ]
+}
