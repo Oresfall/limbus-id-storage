@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": 1010801,
+      "name": "Sinking Knowledge",
+      "desc": "When hit, inflict 1 [Sinking] on the attacker (max 4 times)"
+    },
+    {
+      "id": 1010811,
+      "name": "Sinking Knowledge",
+      "desc": "When hit, inflict 1 [Sinking] on the attacker. When hit while Shielded, inflict 1 additional [Sinking] on the attacker (max 4 times)"
+    },
+    {
+      "id": 1010821,
+      "name": "Reviewed Knowledge",
+      "desc": "When 1 ally with the fastest Speed Discards a Skill, gain (3 x Discarded Skill rank)% of the max HP as Shield (once per turn)"
+    },
+    {
+      "id": 1010831,
+      "name": "Reviewed Knowledge",
+      "desc": "When 1 ally with the fastest Speed Discards a Skill, gain (5 x Discarded Skill rank)% of the max HP as Shield (2 times per turn)"
+    }
+  ]
+}
