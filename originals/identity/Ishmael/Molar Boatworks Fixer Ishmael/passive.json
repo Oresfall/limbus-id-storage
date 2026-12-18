@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1080701,
+      "name": "Crushin' Crabs",
+      "desc": "On Hit against a target that has [Vibration], inflict +1 Sinking Count"
+    },
+    {
+      "id": 1080721,
+      "name": "Crab Driver",
+      "desc": "When an ally that has the lowest Max HP hits with Heads Coins, they inflict +1 Sinking Count when inflicting Tremor Count on their target with Coin effects."
+    }
+  ]
+}
