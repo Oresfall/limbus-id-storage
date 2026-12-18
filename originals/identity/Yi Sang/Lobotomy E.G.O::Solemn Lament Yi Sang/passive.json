@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1011001,
+      "name": "Fire.IShallFire.",
+      "desc": "When this unit gains [BulletLament], gain 2 [Agility] next turn (once per turn)",
+      "summary": "When this unit gains Ammo, gain Agility next turn"
+    },
+    {
+      "id": 1011002,
+      "name": "ISeeTheDyingButterfly.",
+      "desc": "Begin encounters with 10 of each of [BulletLament]\n\nWhen spending [BulletLament], select randomly between The Living(Potency) and The Departed(Count) for each [BulletLament] value\n\nWhen inflicting [SinkingWhite], inflict the same amount of The Living and The Departed as they were consumed. Example below:\n- If this unit spent X Living, inflict X Living\n- If this unit spent Y Departed, inflict Y Departed\n\nIf this unit runs out of [BulletLament] midway through Skill use, cancel all subsequent Coins and [ReloadLament]\n\nWhen [ReloadLament]ing, or when gaining [BulletLament], gain either The Living or The Departed based on this unit's current SP\n- At 0 or higher SP: 30% chance to gain The Living; 70% chance to gain The Departed\n- At less than 0 SP: 70% chance to gain The Living; 30% chance to gain The Departed\n- The probabilities are calculated separately for each ammo spent",
+      "summary": "Reloads if this unit runs out of Ammo midway through Skill use"
+    },
+    {
+      "id": 1011011,
+      "name": "Fire.IShallFire.",
+      "desc": "Attack End: If this unit killed the target with its Skill, [ReloadLament]\nWhen this unit gains [BulletLament], gain 2 [Agility] next turn (once per turn)",
+      "summary": "When this unit gains Ammo, gain [Agility] next turn. On Kill, Reload"
+    },
+    {
+      "id": 1011021,
+      "name": "Hand of Salvation",
+      "desc": "When an ally hits with a Skill, consume 2 [Sinking] on the target to inflict them with 1 [SinkingWhite] (3 times per turn)",
+      "summary": "Convert target's Sinking into Butterfly"
+    }
+  ]
+}
