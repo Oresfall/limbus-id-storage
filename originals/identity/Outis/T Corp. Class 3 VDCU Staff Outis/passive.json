@@ -1,0 +1,15 @@
+{
+  "dataList": [
+    {
+      "id": 1111301,
+      "name": "Golden Time - Microcavity",
+      "desc": "Turn End: If this unit's HP is between 10% ~ 20%, instantly heal 80% of this unit's max HP, and recover from Stagger. (once per Encounter)\n\nIf this unit has [TimeRentalTwoPersonality], its Skills gain Final Power +1",
+      "summary": "In [TimeRentalTwoPersonality] state, Skills gain Final Power +1"
+    },
+    {
+      "id": 1111321,
+      "name": "Expeditious Execution of Official Duties",
+      "desc": "1 ally with the fastest Speed deals +10% damage when attacking a Staggered target."
+    }
+  ]
+}
