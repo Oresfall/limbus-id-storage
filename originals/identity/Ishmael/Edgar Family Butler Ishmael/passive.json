@@ -1,0 +1,22 @@
+{
+  "dataList": [
+    {
+      "id": 1080901,
+      "name": "Deep Cleaning",
+      "desc": "If this unit Critically Hits against targets with Slower Speed than this unit's, inflict 1 additional Potency for negative effects using its Skills (3 times per turn)",
+      "summary": ""
+    },
+    {
+      "id": 1080921,
+      "name": "Loyal Supporter",
+      "desc": "When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +0.5% damage for every 1 [Sinking] on target (max 10%)",
+      "summary": ""
+    },
+    {
+      "id": 1080931,
+      "name": "Loyal Supporter",
+      "desc": "When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +1% damage for every 1 [Sinking] on target (max 20%)",
+      "summary": ""
+    }
+  ]
+}
