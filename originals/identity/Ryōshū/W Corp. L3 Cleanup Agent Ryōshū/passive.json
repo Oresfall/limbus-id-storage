@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1040501,
+      "name": "Dimensional Demon Edge",
+      "desc": "Upon defeating an enemy, gain +2 Charge Count (3 times per turn)"
+    },
+    {
+      "id": 1040521,
+      "name": "Dimensional Refraction Edge - Type: Blade Mk7",
+      "desc": "When an ally with the lowest Max HP defeats an enemy, they gain +2 Charge Count (Once per turn)"
+    }
+  ]
+}
