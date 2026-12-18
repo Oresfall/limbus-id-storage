@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1060801,
+      "name": "Peering Through a Key",
+      "desc": "When Discarding a Skill, gain [AttackDmgUp] equal to the Discarded Skill's Rank. (Max 3 per turn)"
+    },
+    {
+      "id": 1060811,
+      "name": "Peering Through a Key",
+      "desc": "When Discarding a Skill, gain [AttackDmgUp] equal to the Discarded Skill Rank. (Max 3 per turn)\nWhen other allies Discard a Skill, and if the ally's Discarded Skill Rank is higher than this unit's [KnowledgeExplored] value, this unit gains +1 [KnowledgeExplored]."
+    },
+    {
+      "id": 1060821,
+      "name": "Enlightenment",
+      "desc": "Attack End: If the target is in a staggered or defeated state by an attack from 1 ally with the least SP, the ally heals 7 SP."
+    }
+  ]
+}
