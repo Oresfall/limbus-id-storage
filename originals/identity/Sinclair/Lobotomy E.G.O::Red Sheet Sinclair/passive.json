@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1100601,
+      "name": "Unfixing Talismans",
+      "desc": "On hit, if the target had [Burst], gain 1 Talisman."
+    },
+    {
+      "id": 1100621,
+      "name": "Wishing Talisman",
+      "desc": "1 ally with the highest current HP inflicts +1 more Rupture Potency with Attack and Counter Skills"
+    }
+  ]
+}
