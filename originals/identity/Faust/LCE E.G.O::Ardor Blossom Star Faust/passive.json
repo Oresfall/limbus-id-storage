@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1021101,
+      "name": "Fireproof",
+      "desc": "Cannot be Staggered or fall below 1 HP due to [Combustion] damage"
+    },
+    {
+      "id": 1021111,
+      "name": "Flame Moth",
+      "desc": "Combat Start: At 80%+ missing HP, and at less than 30 [Combustion], gain up to 30 [Combustion] (once per Encounter)\n\nTurn End: Gain 1 [AttackUp] next turn for every 6 [Combustion] on self (max 5)\n\nOn death, activate the following:\n- Inflict 2 [Combustion] on all enemies and inflict this unit's [Combustion] between all enemies (max 3 per enemy)\n- Gain 2 E.G.O resource for the 2 least-owned Affinities\n\nIf this unit died due to the A.B.S. Max Attunement 【Degraded Corrosion】 Skill, enhance the effect:\n- Inflict 3 [Combustion] on all enemies and inflict this unit's [Combustion] between all enemies (max 5 per enemy)\n- Gain 2 E.G.O resource for 2 least-owned E.G.O resources\n- If this unit had 30+ [Combustion], apply 3 [AttackUp] to 1 ally that Substitutes in"
+    },
+    {
+      "id": 1021121,
+      "name": "Residual Heat",
+      "desc": "When 1 ally that has the lowest SP inflicts [Combustion] with a Base Skill's On Hit effect, inflict 2 additional [Combustion] (max 3 times)\n- If the target the ally is attacking has 30+ [Combustion], inflict +1 [Combustion] Count instead (max 3 times)"
+    }
+  ]
+}
