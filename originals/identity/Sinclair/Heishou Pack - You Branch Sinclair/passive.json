@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1101402,
+      "name": "Gamefowl [鬪鷄]",
+      "desc": "When activating [HeishouCombo], The Lord of Hongyuan Hong Lu gains the following effect as the [HeishouComboCountHonglu] effect:\n- When using a Skill to inflict [Burst] Potency or Count, inflict 1 [Combustion] (3 times per turn)\n\nCannot be Staggered or fall below 1 HP due to [Combustion] damage.\n\nGain 3 [ChickenStance] in the same turn it Substitutes or Returns in."
+    },
+    {
+      "id": 1101401,
+      "name": "Let's Get Battle-drunk",
+      "desc": "On Hit against targets that have 7+ [Burst], (highest Reson. x 15)% chance to inflict 1 [Combustion] (4 times per turn)\n\nCombat End: If this unit has [Combustion], gain 1 [ChickenStance], 1 [CrimsonDamageUp], and 1 [ShamrockDamageUp] at the next Turn Start\n\nCombat Start: Gain 1 [AttackUp] and [DefenseUp] for every 20% missing HP on self (max 3)"
+    },
+    {
+      "id": 1101421,
+      "name": "Bloodflame Blade [血炎刀]",
+      "desc": "When an ally with the fastest Speed inflicts [Combustion] or [Burst] Potency with their Skills, inflict 1 [Combustion] and [Burst] Potency (once per turn)"
+    }
+  ]
+}
