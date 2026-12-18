@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1010601,
+      "name": "Emptied Thought",
+      "desc": "- Turn End: Gain 1 [Agility] next turn for every 5 [Charge] Count on self (max 2)\n- If this unit's Skill consumed [Charge] Count, apply 3 [ChargeForceField] on 1 ally that has the lowest current HP percentage"
+    },
+    {
+      "id": 1010611,
+      "name": "Emptied Thought",
+      "desc": "- Turn End: Gain 1 [Agility] next turn for every 5 [Charge] Count on self (max 3)\n- If this unit's Skill consumed [Charge] Count, apply 3 [ChargeForceField] on 1 ally that has the lowest current HP percentage"
+    },
+    {
+      "id": 1010621,
+      "name": "Cleanup Demonstration",
+      "desc": "1 ally that has the highest [Charge] Count deals more damage against targets that have <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Rupture</color></link></u> based on Rupture on target (+1.5% per Rupture, max +15% damage)"
+    }
+  ]
+}
