@@ -1,0 +1,34 @@
+{
+  "dataList": [
+    {
+      "id": 1021504,
+      "name": "Fascia, My Precious Artwork",
+      "desc": "Upon entering the Encounter for the first time, gain +(# of The Ring-faction allies on the field x 2) [ChargeBodyArt] Count (max 10)\n\nSkill End: If the Skill dealt HP or Shield damage, gain +5 [ChargeBodyArt] Count\n- If target is killed, gain +3 additional [ChargeBodyArt] Count\n\nGain 1 [ChargeBodyArt] every time this unit consumes 10 cumulative [ChargeBodyArt] Count in this Encounter\n- If the above effect brings this unit's [ChargeBodyArt] Potency to 2 or higher, gain [FasciaPersonality]\n\nBase Attack Skills and Clashable Counter Skill count as Skills that gain [Charge] Count",
+      "summary": "Gain [ChargeBodyArt]"
+    },
+    {
+      "id": 1021503,
+      "name": "Armor of Protection and Repression",
+      "desc": "Upon entering the Encounter for the first time, gain [IronMaidenPersonality]\n\nTurn End: If this unit has [FasciaPersonality], this unit loses [IronMaidenPersonality] and gains [SilverOpportunity] (once per Encounter)\n- When Staggered, recover from Stagger (excluding forced Staggers)",
+      "summary": "Remove [IronMaidenPersonality]"
+    },
+    {
+      "id": 1021501,
+      "name": "Inspired by Critique",
+      "desc": "Double the amount of Speed, Clash Power, damage buff gained from [MelodyBodyArt]\n\nOn Hit, if the Attack Skill inflicted a negative effect, heal 4 SP at Attack End (2 times per turn)",
+      "summary": "Heal SP on self"
+    },
+    {
+      "id": 1021511,
+      "name": "Inspired by Critique",
+      "desc": "Double the amount of Speed, Clash Power, damage buff gained from [MelodyBodyArt]\n\nOn Hit, if the Attack Skill inflicted a negative effect, heal 4 SP at Attack End (2 times per turn)\n- If this unit's SP is at max, gain 1 [SlashDamageUp] next turn when this unit heals SP with this effect (once per turn)",
+      "summary": "Heal SP on self\nGain [SlashDamageUp] next turn if conditions are met"
+    },
+    {
+      "id": 1021521,
+      "name": "Iron Maiden - Spikes",
+      "desc": "When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 [Laceration] on the attacker (2 times per turn)\n- If the attacker already has [Laceration], inflict +2 [Laceration] Count instead",
+      "summary": "When hit, inflict [Laceration] on the attacker"
+    }
+  ]
+}
