@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1100401,
+      "name": "Júbilo Hedonista",
+      "desc": "After a successful evade, lower Stagger Threshold by the evade skill’s Power at a (5x Gloom Reson.)% chance."
+    },
+    {
+      "id": 1100421,
+      "name": "Jugar con Enemigos",
+      "desc": "1 ally with the most SP deals +10% damage to enemies with lower SP."
+    }
+  ]
+}
