@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1091201,
+      "name": "Heishou Mutation [Si]",
+      "desc": "If this unit has [SnakeStance], deal +5% damage\nIf target has [BurstPoison], deal +5% damage"
+    },
+    {
+      "id": 1091221,
+      "name": "Intravascular Venom",
+      "desc": "When 1 ally with the fastest Speed inflicts [Burst] damage to an enemy, inflict 1 [AttackDown] and 1 [DefenseDown] next turn (once per turn)"
+    }
+  ]
+}
