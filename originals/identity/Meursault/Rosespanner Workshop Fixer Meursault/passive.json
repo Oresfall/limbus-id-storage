@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1050501,
+      "name": "Chronic Fatigue",
+      "desc": "In a clash, the opponent has -1 Clash Power if they have 5+ Tremor.\nWhen recovering from Stagger, heal 5% of Max HP."
+    },
+    {
+      "id": 1050521,
+      "name": "Leave by Suggestion",
+      "desc": "1 ally with the fastest Speed lowers the Clash Power of opponents that have Tremor by 1"
+    }
+  ]
+}
