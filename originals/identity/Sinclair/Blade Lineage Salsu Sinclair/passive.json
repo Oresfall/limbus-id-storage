@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1100201,
+      "name": "Slayer",
+      "desc": "The last Coin on the last skill in the chain deals +20% damage."
+    },
+    {
+      "id": 1100221,
+      "name": "Bloodied Hands",
+      "desc": "1 ally with the slowest Speed gains +1 final Power for their last skill."
+    }
+  ]
+}
