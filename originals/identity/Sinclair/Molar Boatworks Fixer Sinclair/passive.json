@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1100701,
+      "name": "Unstable Power Output",
+      "desc": "On hit with Heads Coins at 10+ Tremor Count on self, Inflict +1 Tremor and Tremor Count with Coin effects."
+    },
+    {
+      "id": 1100721,
+      "name": "Modified Power Output",
+      "desc": "1 ally that has the most Max HP inflicts +1 Tremor with the effects of their Attack Skills/Coins"
+    }
+  ]
+}
