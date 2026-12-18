@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1120101,
+      "name": "Forced Survival",
+      "desc": "Heal 5 HP at the start of the combat phase."
+    },
+    {
+      "id": 1120121,
+      "name": "Gene Code G-0",
+      "desc": "At the start of the combat phase, the ally with the least HP heals 5 HP."
+    }
+  ]
+}
