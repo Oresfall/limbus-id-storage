@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1020801,
+      "name": "Sanguine Plum Blossoms",
+      "desc": "On Crit, inflict 1 [RedApricotBlossom] (max 3 times)"
+    },
+    {
+      "id": 1020811,
+      "name": "Sanguine Plum Blossoms",
+      "desc": "On Crit, inflict 1 [RedApricotBlossom]\nIf target has 10 [RedApricotBlossom], inflict 1 [DefenseDown] instead (max 6 times)"
+    },
+    {
+      "id": 1020821,
+      "name": "Lingering Bladepoint",
+      "desc": "When the ally with the earliest Deployment order hits Critically using a Slash Skill, inflict 1 [DefenseDown] (max 3 times per enemy per turn)"
+    }
+  ]
+}
