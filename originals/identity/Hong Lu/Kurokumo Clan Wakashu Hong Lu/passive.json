@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060201,
+      "name": "Hēiyúndào",
+      "desc": "The last Coin on the last skill in the chain inflicts 3 Bleed."
+    },
+    {
+      "id": 1060221,
+      "name": "Syndicate Payback",
+      "desc": "1 ally with the fastest Speed inflicts +1 Bleed."
+    }
+  ]
+}
