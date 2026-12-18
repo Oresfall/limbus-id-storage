@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1030501,
+      "name": "A Noble Duel",
+      "desc": "If the Speed of all allies is faster than the Speed of all enemies, this unit deals more damage based on the Speed difference between itself and the slowest enemy (+6% for every point of Speed difference; max 30%)"
+    },
+    {
+      "id": 1030521,
+      "name": "Dueling Request",
+      "desc": "If the Speed of all allies is faster than the Speed of all enemies, the fastest ally deals more damage based on the Speed difference between itself and the slowest enemy (+3% for every point of Speed difference; max 15%)"
+    }
+  ]
+}
