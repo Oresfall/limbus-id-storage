@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1050301,
+      "name": "Enduring Spirit",
+      "desc": "When attacked, gain +1 Charge Count.\n(Up to 6 times)"
+    },
+    {
+      "id": 1050321,
+      "name": "Taciturn",
+      "desc": "1 ally with the slowest Speed inflicts +1 Rupture."
+    }
+  ]
+}
