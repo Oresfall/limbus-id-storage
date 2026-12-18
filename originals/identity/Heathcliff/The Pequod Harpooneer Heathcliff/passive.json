@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": 1070701,
+      "name": "Mutilated Tattoos",
+      "desc": "Gain 1 [AttackUp] and 1 [DefenseUp] next turn every time an ally (including this unit) is attacked. (Max 6)\nDeal more damage at less HP.\n- Deal +0.4% damage for every 1% missing HP",
+      "summary": "Gain 1 [AttackUp] and 1 [DefenseUp] every time this unit is attacked. Deal more damage the less HP this unit has."
+    },
+    {
+      "id": 1070711,
+      "name": "Mutilated Tattoos",
+      "desc": "Gain 1 [AttackUp] and 1 [DefenseUp] next turn every time an ally (including this unit) is attacked. Gain 2 of each instead if the ally is from The Pequod. (Max 9)\nDeal more damage the less HP this unit has.\n- Deal +1% damage for every 1% missing HP",
+      "summary": "Gain 1 [AttackUp] and 1 [DefenseUp] every time this unit is attacked. Deal more damage the less HP this unit has."
+    },
+    {
+      "id": 1070721,
+      "name": "Desperation",
+      "desc": "1 ally with the highest max HP deals more Pierce Damage at less HP\n- Deal +0.15% damage for every 1% missing HP (Max 15%)",
+      "summary": "1 ally with the highest max HP deals more Pierce Damage at less HP"
+    },
+    {
+      "id": 1070731,
+      "name": "Desperation",
+      "desc": "1 ally with the highest max HP deals more Pierce Damage at less HP\n- Deal +0.3% damage for every 1% missing HP (Max 30%)",
+      "summary": "1 ally with the highest max HP deals more Pierce Damage at less HP"
+    }
+  ]
+}
