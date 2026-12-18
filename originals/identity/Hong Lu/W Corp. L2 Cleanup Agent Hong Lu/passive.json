@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060601,
+      "name": "Cleanup Mastery",
+      "desc": "If at 5+ Charge Count at the start of the combat phase, gain 2 [Agility] next turn"
+    },
+    {
+      "id": 1060621,
+      "name": "Train Cleanup Manual",
+      "desc": "An ally with the slowest Speed gains 2 [Agility] next turn if at 5+ Charge Count at the start of the combat phase"
+    }
+  ]
+}
