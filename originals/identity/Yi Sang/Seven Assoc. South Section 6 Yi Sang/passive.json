@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1010201,
+      "name": "Acute Studies",
+      "desc": "In a Clash, the opponent has Clash Power -2"
+    },
+    {
+      "id": 1010221,
+      "name": "Observational Eye",
+      "desc": "1 ally that has the highest max HP gains Clash Power +1 in a Clash"
+    }
+  ]
+}
