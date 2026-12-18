@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": 1100801,
+      "name": "Slumbering Bloodthirst",
+      "desc": "Turn End: Gain +2 Max Speed next turn for every 5 [Breath] Count (Max 6)"
+    },
+    {
+      "id": 1100811,
+      "name": "Slumbering Bloodthirst",
+      "desc": "Turn End: Gain +2 Max Speed next turn for every 5 [Breath] Count (Max 6)\nCombat Start: If Speed of all allies is higher than Speed of all enemies, gain 1 [PenetrateDamageUp]"
+    },
+    {
+      "id": 1100821,
+      "name": "Too Slow",
+      "desc": "The fastest ally, On Evade, gains 1 [Agility] next turn (Max 5)"
+    }
+  ]
+}
