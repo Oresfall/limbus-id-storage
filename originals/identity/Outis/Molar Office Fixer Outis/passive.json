@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1110501,
+      "name": "Drinking Boast",
+      "desc": "Upon triggering Tremor Burst on an enemy, inflict 30% of Raised Stagger Threshold as Sloth damage (Max 20; rounded down)"
+    },
+    {
+      "id": 1110521,
+      "name": "Carrot & Stick",
+      "desc": "1 ally that has the most Tremor Count gains +1 more Tremor Count from Skill effects"
+    }
+  ]
+}
