@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1020101,
+      "name": "Analytic Eye",
+      "desc": "Deal +10% damage to targets that have negative status effects"
+    },
+    {
+      "id": 1020121,
+      "name": "Keen Observation",
+      "desc": "1 ally that has the highest max HP inflicts 2 [AttackDown] at 25% chance on hit"
+    }
+  ]
+}
