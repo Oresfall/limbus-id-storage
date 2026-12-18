@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1020401,
+      "name": "Whistles",
+      "desc": "Combat Start: Heal 15 SP for 2 allies that have the lowest SP\nIf the ally is an \"N Corp. Fanatic\", also apply 1 [AssemblePersonality]"
+    },
+    {
+      "id": 1020421,
+      "name": "Whispers",
+      "desc": "Combat Start: Heal 15 SP for 1 ally that has the lowest SP\nIf the ally is an \"N Corp. Fanatic\", also apply 1 [AssemblePersonality]"
+    }
+  ]
+}
