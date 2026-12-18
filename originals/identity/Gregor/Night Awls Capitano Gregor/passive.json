@@ -1,0 +1,32 @@
+{
+  "dataList": [
+    {
+      "id": 1121302,
+      "name": "Painless Mercy",
+      "desc": "Unless Reused via external effects, Night Awl Capitano Gregor's Skill 'Mercé' can be used up to 2 times per turn",
+      "summary": "Use 'Mercé'",
+      "undefined": "-"
+    },
+    {
+      "id": 1121301,
+      "name": "Purge Enforcer of the Famiglie",
+      "desc": "When this unit kills an enemy or breaks a Part, gain 1 [PenetrateResultUp] next turn (once per turn)\n\nWhen using a Base Attack Skill, if this unit's Speed is faster than the target's, inflict [Disarming] on the target for every 2 Speed difference (max 1 per turn)\n\nAfter ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 'Mercé' on the target (once per turn)",
+      "summary": "Gain [PenetrateResultUp]\nInflict [Disarming]\nUse 'Mercé'",
+      "undefined": "-"
+    },
+    {
+      "id": 1121311,
+      "name": "Purge Enforcer of the Famiglie",
+      "desc": "When this unit kills an enemy or breaks a Part, gain 2 [PenetrateResultUp] next turn (once per turn)\n\nWhen using a Base Attack Skill, if this unit's Speed is faster than the target's, inflict [Disarming] on the target for every 2 Speed difference (max 2 per turn)\n\nAfter ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 'Mercé' on the target (once per turn)\n- If there is only 1 surviving enemy after an attack, this Passive also activates when the target is Staggered",
+      "summary": "Gain [PenetrateResultUp]\nInflict [Disarming]\nUse 'Mercé'",
+      "undefined": "-"
+    },
+    {
+      "id": 1121321,
+      "name": "Aim for the Gap",
+      "desc": "1 ally with the highest Speed: When using a Base Attack Skill, if this unit's Speed is faster than the main target's, inflict [Disarming] on the target for every 3 Speed difference (max 2 per turn)",
+      "summary": "Inflict [Disarming]",
+      "undefined": "-"
+    }
+  ]
+}
