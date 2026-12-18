@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1090901,
+      "name": "Golden Time - Standoff",
+      "desc": "Turn End: If this unit's HP is between 16% ~ 20%, instantly heal up to 60% of Max HP, and recover from Stagger. (once per Encounter)\n\nWhen Clashing against targets that have [TimeSuspend], Clash Power +2\nTake -10% damage from targets that have [TimeSuspend]"
+    },
+    {
+      "id": 1090921,
+      "name": "T Corp. Martial Arts",
+      "desc": "To 1 ally with the fastest Speed: Clash Power +1 when Clashing against targets that have 5+ [Vibration]"
+    }
+  ]
+}
