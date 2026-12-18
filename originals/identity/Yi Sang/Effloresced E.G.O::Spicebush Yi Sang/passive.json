@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1010401,
+      "name": "Full Bloom",
+      "desc": "When attacking 2 or more targets at once, deal +30% damage"
+    },
+    {
+      "id": 1010421,
+      "name": "Pungent Spring Breeze",
+      "desc": "1 ally that has the lowest SP deals +10% damage when attacking 2 or more targets at once"
+    }
+  ]
+}
