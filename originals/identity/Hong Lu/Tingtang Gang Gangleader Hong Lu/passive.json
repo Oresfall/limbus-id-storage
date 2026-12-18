@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1060301,
+      "name": "Gaiety",
+      "desc": "Heal (2x Gluttony Reson.) SP next turn."
+    },
+    {
+      "id": 1060321,
+      "name": "Gambit",
+      "desc": "1 ally with the most SP deals +20% damage with Heads Coins."
+    }
+  ]
+}
