@@ -1,0 +1,14 @@
+{
+  "dataList": [
+    {
+      "id": 1110201,
+      "name": "Levelheaded",
+      "desc": "Deal +20% damage to targets below 25% HP."
+    },
+    {
+      "id": 1110221,
+      "name": "Double Tap",
+      "desc": "1 ally with the most SP deals +30% damage to enemies below 25% HP."
+    }
+  ]
+}
