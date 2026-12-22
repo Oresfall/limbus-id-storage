@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_58_1",
+      "dlg": "... Ah, aku harus bicara di depan mic? ... Kenapa? ... Menyemangati mereka? Ayoo kamu bisa...!"
+    },
+    {
+      "id": "announcer_cheer_58_2",
+      "dlg": "Aku selalu... Lapar... Tapi saat aku melihat kalian rasa laparku hilang. Kenapa ya?"
+    },
+    {
+      "id": "announcer_specialcheer_58_1",
+      "dlg": "Hey, orang asing. Baju kalian semakin lama berwarna merah... Sama seperti pakaian faksi Rouge. ... Apakah kamu perlahan menjadi pengikutku?"
+    },
+    {
+      "id": "announcer_specialcheer_58_2",
+      "dlg": "Kalian... Menghela nafas? Tapi bukannya menghela nafas itu untuk— Ohh... Kalian semua lelah?..."
+    },
+    {
+      "id": "announcer_enemy_break_58_1",
+      "dlg": "Mereka mulai goyah... mereka... kesakitan?"
+    },
+    {
+      "id": "announcer_ally_break_58_1",
+      "dlg": "Kenapa kamu gak bergerak? Mm... Kakimu luka?\n... Gakpapa. Aku gak suka menunggu, tapi... Tetap ku tunggu."
+    },
+    {
+      "id": "announcer_killenemy_58_1",
+      "dlg": "Mereka gak bisa bergerak lagi saat mereka sudah mati...? Tapi kenapa...? Jangan. Mereka nanti bangkit lagi... Aku gak mau hal itu terjadi."
+    },
+    {
+      "id": "announcer_ally_dead_58_1",
+      "dlg": "Ah, mereka berhenti bergerak. Mm... Tapi mereka gak merasakan sakit lagi. Kita akan bertemu lagi di Pancuran."
+    },
+    {
+      "id": "announcer_enemy_adv_58_1",
+      "dlg": "... Satu per satu, kalian terjatuh dan berhenti bergerak. Jika semua orang memiliki nasib yang sama... apakah aku akan berakhir sendirian?"
+    },
+    {
+      "id": "announcer_ally_adv_58_1",
+      "dlg": "Mereka berdarah darah... Sedangkan kalian dengan santainya mencincang mereka...\n... Inikah yang disebut \"renovasi\"?"
+    },
+    {
+      "id": "announcer_ally_advex_58_1",
+      "dlg": "Whoa. Aku gak menyangka... Wow... Orang asing, kalian sangat kuat."
+    },
+    {
+      "id": "announcer_danger_58_1",
+      "dlg": "Sepertinya... Sudah mau berakhir... Aku takut sendirian lagi...\nAku ingin kalian bersama ku setelah ini berakhir."
+    },
+    {
+      "id": "announcer_enemy_specialskill_58_1",
+      "dlg": "... Seperti ombak yang datang setelah gempa... Sesuatu yang besar akan terjadi. ... Mungkin kamu bisa mundur dulu?"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_58_1",
+      "dlg": "Ah, Aku tau ini. Sebuah \"permainan,\" kan? Dimana mereka bermain bersama dengan mengikuti peraturan yang telah disiapkan. Aku ingin mencoba."
+    },
+    {
+      "id": "announcer_advatk_physical_58_1",
+      "dlg": "Suaranya enak didengar, seperti suara pisau tajam yang mengiris daging..."
+    },
+    {
+      "id": "announcer_disadvatk_physical_58_1",
+      "dlg": "... Aku tidak tau kalau kalian bisa melihat aku, tapi aku sedang mengangkat tanganku. Aku ingin bertanya lagi... Kenapa kalian melakukannya?"
+    },
+    {
+      "id": "announcer_advatk_attr_58_1",
+      "dlg": "Seperti orang yang pernah menyanyikan lagu untukku... bilang jika pakaian yang terbuat dari kulit yang bagus membuat suara yang nyaman saat digunakan... Sepertinya ucapannya ada benarnya."
+    },
+    {
+      "id": "announcer_disadvatk_attr_58_1",
+      "dlg": "Suaranya sangat tidak nyaman untuk didengar, Seperti memotong kulit dengan pisau yang sangat tumpul... Aku tidak suka."
+    },
+    {
+      "id": "announcer_enemy_specialbuff_58_1",
+      "dlg": "Mereka sepertinya penuh dengan tenaga, seakan akan mereka telah melahap sesuatu yang banyak. Aneh, Aku tidak melihatnya memasukkan sesuatu ke dalam mulutnya...\n... Memangnya ada cara untuk kenyang selain makan?"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_58_1",
+      "dlg": "Mereka terlihat kelaparan... Sakit-sakitan, gemetaran... Aku sekarang jadi lapar..."
+    },
+    {
+      "id": "announcer_ally_specialbuff_58_1",
+      "dlg": "... Loh, kalian punya cemilan, kenapa gak berbagi sama aku?"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_58_1",
+      "dlg": "Kalian terlihat murung... Perut kalian lapar? huft, Aku tidak punya apa apa untuk dibagikan...\n... Aku juga ikut lapar."
+    },
+    {
+      "id": "announcer_enemy_destroy_58_1",
+      "dlg": "Ah, ada yang jatuh. Itu... \"dimasak\"? seperti Wriggley?"
+    },
+    {
+      "id": "announcer_enemy_destroy_58_2",
+      "dlg": "Bukannya itu... makanan? Kenapa tidak ada yang makan? Kalau tidak ada yang mau... Aku saja yang makan."
+    },
+    {
+      "id": "announcer_round_takebigdmg_58_1",
+      "dlg": "Keliatannya... menyakitkan. Sakit itu tidak baik."
+    },
+    {
+      "id": "announcer_round_takebigdmg_58_2",
+      "dlg": "Aku tidak mau kalian cedera. Kalian orang asing bukan pengikutku, tetapi... kalian <i>melindungi</i> ku. Jangan sampai cedera karena ku."
+    },
+    {
+      "id": "announcer_round_givebigdmg_58_1",
+      "dlg": "Tetap maju, ya seperti itu. Aku harus tetap naik."
+    },
+    {
+      "id": "announcer_round_givebigdmg_58_2",
+      "dlg": "Mereka semua... jatuh seperti matahari yang terbenam, kan? Tapi... ini tidak terelakkan. Kalau tidak... kalian yang akan berada di posisi mereka."
+    },
+    {
+      "id": "announcer_multikillenemy_58_1",
+      "dlg": "Semuanya telah jatuh... Seperti melahap hidangan dan lanjut ke hidangan selanjutnya. ... Jadi itu cara kalian melakukannya."
+    },
+    {
+      "id": "announcer_battle_win_58_1",
+      "dlg": "Sudah selesai kan?. Ayo lanjut naik. ... Kamu akan menemaniku di atas, kan?"
+    },
+    {
+      "id": "announcer_battle_defeat_58_1",
+      "dlg": "... Jangan khawatir. Kamu akan bangkit lagi."
+    },
+    {
+      "id": "announcer_equip_58_1",
+      "dlg": "*tok* *tok* Apa ini? ... Begitu. Aku sekarang yang memandu kalian, bukan? Namaku... Pwie. Pwie adalah namaku. Apakah kalian bisa mendengarku?"
+    }
+  ]
+}
