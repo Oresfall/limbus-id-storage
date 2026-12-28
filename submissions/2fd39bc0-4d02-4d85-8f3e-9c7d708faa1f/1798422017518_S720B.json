@@ -1,0 +1,387 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": -1,
+      "content": "<color=#cc2424>Jangan, jangan goda aku, jangan jadikan usahaku ini sebagai bahan lelucon seolah-olah ini adalah tindakan orang bodoh.</color>"
+    },
+    {
+      "id": 1,
+      "content": "<color=#cc2424>Sudah saya jelaskan bahwa Anda tidak mengetahui petualangan yang sesungguhnya.</color>"
+    },
+    {
+      "id": 2,
+      "content": "<color=#cc2424>Kita akan segera menempuh jalan penderitaan, yang intensitasnya belum pernah terjadi sebelumnya dan berskala sangat besar.</color>"
+    },
+    {
+      "id": 3,
+      "content": "<color=#cc2424>Tidakkah kau lihat gerbang agung petualangan telah berdiri, terbuka lebar di hadapan kita?</color>"
+    },
+    {
+      "id": 4,
+      "content": "<color=#cc2424>Maka, hentikan ocehanmu dan lanjutkan persiapan; mari kita segera berangkat.</color>"
+    },
+    {
+      "id": 5,
+      "content": "<color=#ffef23>…….</color>"
+    },
+    {
+      "id": 6,
+      "content": "<color=#ffef23>... Namun, ini cukup aneh.</color>"
+    },
+    {
+      "id": 7,
+      "content": "<color=#ffef23>……. </color>"
+    },
+    {
+      "id": 8,
+      "content": "<color=#ffef23>Sejak kapan Rocinante diberi kemampuan untuk berbicara?</color>"
+    },
+    {
+      "id": 9,
+      "place": "La Manchaland, Area 2",
+      "content": "Meskipun sempat merasa ragu, kami menempuh jalan yang dibuka oleh Sansón dan berhasil sampai ke Area berikutnya."
+    },
+    {
+      "id": 10,
+      "model": "싱클레어",
+      "content": "Aku khawatir dengan Xichun dan para Fixer lainnya. Mereka ditugaskan di Area 2, kan? Kuharap mereka baik-baik saja..."
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "Xichun akan baik-baik saja, aku yakin. Oh, jadi teringat sesuatu... ada lelucon internal keluarga yang lucu untuk kuceritakan..."
+    },
+    {
+      "id": 12,
+      "model": "그레고르",
+      "content": "Oho, mari kita dengarkan."
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Begini ceritanya. Saudara-saudara kami yang berhasil bertahan hidup sendiri di rumah ini sampai usia tiga belas tahun, kemungkinan besar akan baik-baik saja—bahkan seandainya mereka dicampakkan begitu saja ke tengah-tengah Wilayah Outskirts! Hehe..."
+    },
+    {
+      "id": 14,
+      "model": "그레고르",
+      "content": "... Ehm. Oke, kita harus bergegas. Aku yakin Area 2 kondisinya sama buruknya... atau bahkan lebih buruk daripada Area 1. Bagaimana jika sesuatu yang buruk menimpa adikmu tepat di depan matamu—"
+    },
+    {
+      "id": 15,
+      "model": "홍루",
+      "content": "Lalu saya akan mengumpulkan jenazahnya dan membaringkannya di tempat peristirahatan terakhirnya saat saya kembali pulang, kapan pun itu nantinya."
+    },
+    {
+      "id": 16,
+      "model": "홍루",
+      "content": "Xichun pasti akan melakukan hal yang sama untukku."
+    },
+    {
+      "id": 17,
+      "model": "그레고르",
+      "content": "... Ya?"
+    },
+    {
+      "id": 18,
+      "model": "그레고르",
+      "content": "... Omong-omong~ Wah! Bukannya tempat ini agak berangin, kawan-kawan?"
+    },
+    {
+      "id": 19,
+      "content": "Tempat ini terasa sangat berbeda dari Area 1."
+    },
+    {
+      "id": 20,
+      "content": "Berbeda dengan Area 1, yang sangat mencolok dan dihias secara berlebihan..."
+    },
+    {
+      "id": 21,
+      "content": "... tempat ini dipenuhi oleh keheningan yang mencekam dan menyesakkan."
+    },
+    {
+      "id": 22,
+      "model": "이스마엘",
+      "content": "Ya. Tempat ini... bagaimana ya mengatakannya... Sunyi sekali, sampai terasa ganjil. Bahkan, bisa dibilang agak menyeramkan..."
+    },
+    {
+      "id": 23,
+      "model": "로쟈",
+      "content": "Yah, semoga saja keheningan ini adalah jenis keheningan yang baik~"
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "Gini, bagaimana kalau suasana di sini jadi sepi karena para Fixer yang sampai lebih dulu sudah menghabisi semua Bloodfiend?"
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Rasanya cukup menyesakkan hanya duduk di sini, tanpa mengetahui siapa yang memenangkan pertarungan itu... atau apakah pertarungan itu memang benar-benar terjadi.>"
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Mari kita usahakan agar tidak sampai terpampang di dinding yang penuh dengan poster orang hilang itu..."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Berapa banyak waktu yang kita miliki sebelum La Manchaland tutup?\n"
+    },
+    {
+      "id": 28,
+      "model": "이상",
+      "content": "Lima jam, menurut perkiraan saya."
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "Bagus, bagus. Bisa dibilang kita bergerak dengan kecepatan yang cukup baik. Hei, bagaimana kalau kita jadi kelompok pertama yang berhasil mengaktifkan device di Area kita?"
+    },
+    {
+      "id": 30,
+      "model": "이스마엘",
+      "content": "Yah, kami memang mengalami beberapa kerugian..."
+    },
+    {
+      "id": 31,
+      "model": "오티스",
+      "content": "Kerugian? Menurut saya, kita justru baru saja menyingkirkan seorang pengkhianat di antara kita."
+    },
+    {
+      "id": 32,
+      "model": "이상",
+      "content": "Namun... masih ada sesuatu yang mengganjal di benak saya."
+    },
+    {
+      "id": 33,
+      "model": "이상",
+      "content": "Bukan berarti kami melewati Area pertama itu atas kehendak dan usaha kami sendiri; melainkan karena perintah dari pria yang mengenakan pakaian pesulap itulah kami 'dibuat' untuk melaluinya."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "content": "Yah... dia itu Bloodfiend yang cukup aneh."
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "B-benar, kan? Dan... aku tidak begitu bisa memastikan apa itu, tapi ada sesuatu yang terasa familier darinya..."
+    },
+    {
+      "id": 36,
+      "model": "로쟈",
+      "content": "Terasa familier? Hmm, kurasa dia memang agak mirip dengan Ryōshū—dengan gaya yang sok artistik itu."
+    },
+    {
+      "id": 37,
+      "model": "료슈",
+      "content": "…….\n"
+    },
+    {
+      "id": 38,
+      "content": "Ryōshū diam-diam mengembuskan kepulan asap. Asap itu sempat tertahan sejenak di udara sebelum berubah menjadi bentuk yang aneh."
+    },
+    {
+      "id": 39,
+      "model": "싱클레어",
+      "content": "I-itu lucu... apa itu hiasan berbentuk kucing?"
+    },
+    {
+      "id": 40,
+      "model": "료슈",
+      "content": "Hoo... Ternyata kau. Menangis dan merengek-rengek."
+    },
+    {
+      "id": 41,
+      "model": "료슈",
+      "content": "Sebuah gambaran mengenai konsekuensi yang akan terjadi, seandainya Anda salah menerjemahkan saya di masa mendatang."
+    },
+    {
+      "id": 42,
+      "model": "단테",
+      "content": "<…….>\n"
+    },
+    {
+      "id": 43,
+      "model": "그레고르",
+      "content": "Ooh...? Wah, tempat ini lumayan oke juga."
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<Ooh, apa itu?>"
+    },
+    {
+      "id": 45,
+      "model": "그레고르",
+      "content": "Lihat di sini, di peta. Mereka punya ruang perawatan."
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "'Pengunjung yang terluka saat menaiki wahana, pengunjung yang butuh waktu sejenak untuk menenangkan diri, atau Bloodfiend mana pun yang sangat membutuhkan darah—kalian bisa mendapatkan bantuan di sini!'..."
+    },
+    {
+      "id": 47,
+      "model": "그레고르",
+      "content": "Wah, baik sekali ya mereka itu."
+    },
+    {
+      "id": 48,
+      "model": "싱클레어",
+      "content": "Mereka mengatakan bahwa La Manchaland ditujukan sebagai tempat di mana Bloodfiend dan manusia dapat hidup berdampingan secara damai dan bahagia."
+    },
+    {
+      "id": 49,
+      "model": "싱클레어",
+      "content": "Mungkin... dahulu sekali... hal itu memang sempat berfungsi untuk sementara waktu. Setidaknya, begitulah menurut keterangan pada peta ini."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "Omong kosong! Jelas sekali, itu akan menjadi tugas yang mustahil!"
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "content": "Petualangan seperti ini mustahil ada dalam kisah Don Quixote mana pun. Tempat untuk hidup berdampingan dengan para penjahat...? Cih, konyol sekali..."
+    },
+    {
+      "id": 52,
+      "model": "돈키호테",
+      "content": "Hmm, topik ini mengingatkan saya pada suatu kasus yang pernah diselesaikan oleh Lord Siegfried."
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "content": "Sebuah pertempuran di atas jembatan, itulah yang terjadi! Kala itu, pihak penjahat mengajukan sebuah kompromi yang sangat licik, tak jauh berbeda dengan kompromi yang diusulkan oleh orang-orang jahat yang menghuni tempat ini."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "content": "Mereka berupaya merayunya dengan janji-janji kekayaan dan kekuasaan, agar ia mau berpihak kepada mereka!"
+    },
+    {
+      "id": 55,
+      "model": "돈키호테",
+      "content": "Namun, Lord Siegfried menolak untuk berlutut!"
+    },
+    {
+      "id": 56,
+      "model": "돈키호테",
+      "content": "Ia menanggapi saran mereka dengan satu hantaman keras ke rahang si penjahat...!"
+    },
+    {
+      "id": 57,
+      "model": "이스마엘",
+      "content": "Oh, video 'pertarungan' berdurasi satu jam itu? Bukankah sudah jelas kalau itu cuma rekayasa—"
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "... dan dengan demikian dinyatakan!"
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "content": "'Jangan kau jadikan diriku, Siegfried, barang dagangan dengan uangmu yang hina itu!'"
+    },
+    {
+      "id": 60,
+      "model": "돈키호테",
+      "content": "DAN! Melepaskan tembakan meriam laser super spesialnya ke arah sang penjahat! ZWAAAAAHHHH—"
+    },
+    {
+      "id": 61,
+      "model": "오티스",
+      "content": "Perhatian, para pria."
+    },
+    {
+      "id": 62,
+      "content": "... Intervensi tepat waktu dari Outis menghentikan kisah Don Quixote."
+    },
+    {
+      "id": 63,
+      "model": "오티스",
+      "content": "Terdapat sisa-sisa Bloodbag yang berserakan di sekitar wahana ini."
+    },
+    {
+      "id": 64,
+      "model": "오티스",
+      "content": "Namanya... coba kulihat. 'Rumah Hantu: Bloody Mary'..."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "Hm. Apakah ini salah satu dari wahana, eh, 'rumah hantu' itu?"
+    },
+    {
+      "id": 66,
+      "model": "로쟈",
+      "content": "Hei, Sinclair. Apa menurutmu rumah berhantu ini benar-benar—"
+    },
+    {
+      "id": 67,
+      "model": "싱클레어",
+      "content": "B-berhenti sampai di situ! Hei, orang tuaku juga pernah mengajakku ke taman hiburan, tahu! J-jadi jangan pikir kamu bisa menggunakan hal ini untuk menggodaku atau menakut-nakutiku seperti—"
+    },
+    {
+      "id": 68,
+      "model": "로쟈",
+      "content": "... Itu pertanyaan sungguhan. Aku belum pernah pergi ke taman hiburan, lho."
+    },
+    {
+      "id": 69,
+      "model": "이상",
+      "content": "Ahh..."
+    },
+    {
+      "id": 70,
+      "model": "싱클레어",
+      "content": "Ma-maaf."
+    },
+    {
+      "id": 71,
+      "model": "로쟈",
+      "content": "Ah, nggak usah dipikirin! Jadi, tempat-tempat ini beneran ada hantunya atau nggak, nih?"
+    },
+    {
+      "id": 72,
+      "model": "싱클레어",
+      "content": "A-aku cukup yakin mereka cuma punya animatronik yang kelihatan murahan, atau paling parah boneka manekin."
+    },
+    {
+      "id": 73,
+      "model": "뫼르소",
+      "content": "Karena wahana dalam kategori tersebut sering kali menerima pengunjung dari segala usia, termasuk anak-anak, pihak pengelola tidak menempatkan entitas supranatural sungguhan—seperti hantu—di dalamnya. Akan tetapi, mereka kerap memasang berbagai perangkat dan efek visual untuk memicu respons rasa takut pada para pengunjung."
+    },
+    {
+      "id": 74,
+      "model": "싱클레어",
+      "content": "Iya, biasanya wahana seperti ini ditujukan untuk keluarga."
+    },
+    {
+      "id": 75,
+      "place": -1,
+      "content": "<color=#cc2424>Di mana keluargamu? Saudara-saudaramu?</color>"
+    },
+    {
+      "id": 76,
+      "content": "<color=#ffef23>Aku tidak pernah memiliki siapa pun, bahkan sejak hari aku dilahirkan. Yang aku kenal hanyalah... dingin... kesepian...</color>"
+    },
+    {
+      "id": 77,
+      "content": "<color=#cc2424>Kalau begitu, izinkan saya…</color>"
+    },
+    {
+      "id": 78,
+      "content": "<color=#cc2424>... menganugerahkan kepadamu keinginan untuk hidup.</color>"
+    },
+    {
+      "id": 79,
+      "content": "<color=#cc2424>Keluarga yang akan kuberikan kepadamu akan senantiasa berada di sisimu. Ikutlah denganku.</color>"
+    }
+  ]
+}
