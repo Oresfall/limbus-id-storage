@@ -1,0 +1,179 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Rumah Hantu: Bloody Mary",
+      "model": "싱클레어",
+      "content": "Sudah lama sekali sejak terakhir kali aku mengunjungi salah satu rumah berhantu seperti ini... Terakhir kali aku berada di tempat semacam ini, kupikir saat kesempatan berikutnya tiba, aku akan kembali ke sini bersama keluargaku. Bukan... sendirian seperti ini..."
+    },
+    {
+      "id": 1,
+      "model": "로쟈",
+      "content": "Sendirian saja? Ayolah, Nak... Kamu kan di sini bersama rekan-rekan kerjamu~"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Hmm. Rekan kerja yang... sudah seperti keluarga sendiri, ya?"
+    },
+    {
+      "id": 3,
+      "model": "료슈",
+      "content": "…….\n"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Cukup basa-basinya. Semuanya, arahkan perhatian ke lantai. Ada sesuatu di sana."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "... Ya, ada banyak tanda-tanda pertempuran. Persis seperti yang kuduga."
+    },
+    {
+      "id": 6,
+      "model": "이상",
+      "content": "Bau busuk... aroma pembusukan ini memenuhi paru-paruku... Sepertinya sudah cukup lama sejak pertempuran itu terjadi."
+    },
+    {
+      "id": 7,
+      "model": "이상",
+      "content": "... Tidak ada seorang pun di sini yang tampak sebagai Fixer yang berpartisipasi dalam misi kita yang sedang berlangsung."
+    },
+    {
+      "id": 8,
+      "content": "... Atau mungkin mereka semua telah diubah menjadi Bloodbag dan kini berjalan tertatih-tatih menyusuri rumah hantu itu... tapi sebaiknya aku tidak mengutarakan pikiran semacam itu di sini."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Ada darah di mana-mana...>"
+    },
+    {
+      "id": 10,
+      "content": "Tzzzt... zzzt..."
+    },
+    {
+      "id": 11,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Selamat datang dengan sepenuh hati, para tamu terkasih, di Rumah Hantu: Bloody Mary."
+    },
+    {
+      "id": 12,
+      "content": "Potret yang menjadi sumber gema suara itu telah robek menjadi dua."
+    },
+    {
+      "id": 13,
+      "content": "Berdasarkan apa yang bisa kami simpulkan dari bagian lukisan yang tersisa, gambar tersebut kemungkinan besar merupakan sosok raja dari kastil ini... atau setidaknya, itulah kisah yang ingin disampaikan oleh lukisan itu."
+    },
+    {
+      "id": 14,
+      "model": "이스마엘",
+      "content": "... Semuanya robek berantakan."
+    },
+    {
+      "id": 15,
+      "model": "뫼르소",
+      "content": "Dari pola sobekannya, dapat disimpulkan bahwa benda ini memang dimaksudkan untuk dipajang dalam kondisi koyak seperti sekarang."
+    },
+    {
+      "id": 16,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Kalian mendapati diri berada di dalam kastel sebuah kerajaan kuno yang dulunya makmur, namun kini telah lama runtuh menjadi puing-puing."
+    },
+    {
+      "id": 17,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Kini, Anda harus menjelajahi setiap sudut kastel terbengkalai ini untuk mengungkap rahasia sesungguhnya dari kerajaan lama tersebut."
+    },
+    {
+      "id": 18,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Harap diperhatikan bahwa terdapat beberapa instalasi yang memang dirancang khusus untuk menimbulkan rasa takut. Jika Anda memiliki kondisi jantung atau tidak kuat menghadapi hal-hal yang bersifat horor, mohon pertimbangkan kembali untuk mengikuti ekspedisi ini."
+    },
+    {
+      "id": 19,
+      "model": "그레고르",
+      "content": "Begitu katanya."
+    },
+    {
+      "id": 20,
+      "model": "돈키호테",
+      "content": "B-baiklah! S-s-s-sungguh, tidak ada rasa takut seperti itu di dalam hatiku! Cih!"
+    },
+    {
+      "id": 21,
+      "model": "싱클레어",
+      "content": "Aagh! Jangan meremas aku seerat itu, Don Quixote!... Bisakah kau lepaskan lenganku...?"
+    },
+    {
+      "id": 22,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Hm? Sancho, Tuan, jika ada sesuatu yang ingin Anda sampaikan kepada saya, silakan mendekat dan..."
+    },
+    {
+      "id": 23,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Katamu ada satu baris yang terlewat? Apa... ah, begitu rupanya."
+    },
+    {
+      "id": 24,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Ehem, ehem. Biarlah api keberanian menerangi jalan kalian dalam petualangan yang dipenuhi ketakutan dingin hingga menusuk tulang ini."
+    },
+    {
+      "id": 25,
+      "model": "이스마엘",
+      "content": "Tur ini pasti dimulai di sekitar sini... Hm. Cermin itu pasti tempat para Bloodfiend biasa bersembunyi untuk mengejutkan tamu mereka. Dan lihat, panel langit-langit itu sedikit terbuka. Mungkin di situlah—"
+    },
+    {
+      "id": 26,
+      "model": "신부부하",
+      "teller": "Bloodfiend Pemarah",
+      "title": "La Manchaland",
+      "content": "Keeeeeh! Aku benci orang sok pintar yang tidak bisa tutup mulut! Berhenti menjelaskan berbagai hal!"
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "HEEAAAAGH!!!!!"
+    },
+    {
+      "id": 28,
+      "model": "히스클리프",
+      "content": "Sialan!"
+    },
+    {
+      "id": 29,
+      "model": "단테",
+      "content": "<Huh, dia benar...>"
+    },
+    {
+      "id": 30,
+      "model": "신부부하",
+      "teller": "Bloodfiend Permarah",
+      "title": "La Manchaland",
+      "content": "Tidakkah kau mengerti bahwa keseruan sesungguhnya dari Rumah Hantu: Bloody Mary adalah ketika kau memasuki tempat penuh kejutan menakutkan dengan mengetahui bahwa hal itu akan terjadi?! Kenapa kau tidak bisa menjadi tamu yang baik saja?!"
+    },
+    {
+      "id": 31,
+      "model": "이스마엘",
+      "content": "Maaf, aku memang tidak sebaik itu."
+    },
+    {
+      "id": 32,
+      "model": "신부부하",
+      "teller": "Bloodfiend Pemarah",
+      "title": "La Manchaland",
+      "content": "Tadinya kami berniat membiarkan kalian lewat, tapi... dia benar-benar membuatku kesal!"
+    }
+  ]
+}
