@@ -1,0 +1,176 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Rumah Hantu: Bloody Mary",
+      "model": "히스클리프",
+      "content": "Baiklah kalau begitu. Apakah itu yang terakhir dari para Bloodfiend di sini?"
+    },
+    {
+      "id": 1,
+      "model": "돈키호테",
+      "content": "Hmm! Kemenangan ini jelas berada di pihak kita!"
+    },
+    {
+      "id": 2,
+      "model": "료슈",
+      "content": "Tidak. Masih ada lagi."
+    },
+    {
+      "id": 3,
+      "model": "료슈",
+      "content": "Tikus-tikus yang gemetar di dalam peti mati itu. Mereka sama sekali tidak punya rasa malu."
+    },
+    {
+      "id": 4,
+      "content": "Kami membuka peti mati yang dipilih oleh Ryōshū..."
+    },
+    {
+      "id": 5,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Gah! Sialan!"
+    },
+    {
+      "id": 6,
+      "content": "... dan beberapa Bloodfiend berhamburan keluar."
+    },
+    {
+      "id": 7,
+      "model": "그레고르",
+      "content": "L-lihat siapa yang bicara..."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<... Ryōshū, jangan-jangan kau bisa melihat menembus dinding?>"
+    },
+    {
+      "id": 9,
+      "model": "료슈",
+      "content": "Yang kucium hanya bau pengecut mereka."
+    },
+    {
+      "id": 10,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "... Apa... apa mereka sudah pergi?"
+    },
+    {
+      "id": 11,
+      "model": "홍루",
+      "content": "Siapa yang Anda maksud dengan 'mereka'?"
+    },
+    {
+      "id": 12,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Para monster yang datang memburu kita... para... bajingan yang berkeliaran menghancurkan wahana dan atraksi kita..."
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Ohh~ Sepertinya aku tahu siapa yang kamu maksud. Apakah mereka berhasil melewati wahana ini dengan selamat?"
+    },
+    {
+      "id": 14,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Mungkin...?"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Kamu tidak melihat mereka dengan jelas?"
+    },
+    {
+      "id": 16,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Kami tak punya pilihan. Peran kami seharusnya melompat keluar untuk menakut-nakuti orang saat adegan 'Jamuan Bersama Bloodfiend', tapi... kami malah tetap bersembunyi di sini karena mereka jauh lebih menakutkan..."
+    },
+    {
+      "id": 17,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Dulu, para pengunjung sering berteriak dan berlari saat kami melompat keluar dari peti-peti mati ini... Mereka benar-benar sangat menyukainya... Kami bahkan berfoto bersama mereka setelah mereka selesai menikmati wahana tersebut..."
+    },
+    {
+      "id": 18,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Hey, teman-teman... mau tahu sesuatu yang keren? Kami sedang mengadakan acara foto kenang-kenangan gratis bersama kalian, cukup dengan 400 ml darah. Bagaimana? Bagaimana? Kalian tidak ingin mengabadikan pengalaman yang seeeerem ini dalam sebuah foto?"
+    },
+    {
+      "id": 19,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "400 ml itu bukan apa-apa, kan? Hanya sedikit darah yang mengalir keluar, tidak akan membahayakan kesehatanmu. Lagipula, aku dengar kalian manusia memang sesekali perlu mengeluarkan darah untuk memperbarui pasokan darah dalam tubuh agar tetap segar dan sehat. Kalian semua pasti ingin hidup panjang dan sehat, bukan? Aku yakin begitu!"
+    },
+    {
+      "id": 20,
+      "model": "히스클리프",
+      "content": "Kawan, kamu serius...?"
+    },
+    {
+      "id": 21,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Heeugh! Tidak, tidak. Maafkan aku. Aku tidak akan meminum darahmu. Setetes pun tidak. Aku... lagipula aku memang tidak ingin terlibat dalam rencana itu... Aku hanya ingin pergi dari sini."
+    },
+    {
+      "id": 22,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "... Jadi keingat. Kira-kira apa yang terjadi pada orang yang berhasil kabur itu, ya? Seharusnya aku juga ikut kabur tadi, selagi ada kesempatan..."
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<…….>\n"
+    },
+    {
+      "id": 24,
+      "model": "파우스트",
+      "content": "Kemungkinan besar dia merujuk pada Cassetti."
+    },
+    {
+      "id": 25,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Tapi... apakah di luar sana akan lebih baik? Bagaimana aku akan terus hidup? Bersembunyi di selokan seperti tikus... bersembunyi dari manusia...?"
+    },
+    {
+      "id": 26,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Aku tidak menginginkan kehidupan seperti itu... tidak, tapi tempat ini juga... sungguh... ahh..."
+    },
+    {
+      "id": 27,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "Kita terpojok... tidak ada lagi yang bisa kita lakukan! Tidak ada pilihan lain yang tersisa! Pilihannya hanya mati atau menjalani hidup yang jauh lebih buruk daripada kematian...!"
+    },
+    {
+      "id": 28,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Kaget",
+      "title": "La Manchaland",
+      "content": "La Manchaland terkutuk ini!"
+    }
+  ]
+}
