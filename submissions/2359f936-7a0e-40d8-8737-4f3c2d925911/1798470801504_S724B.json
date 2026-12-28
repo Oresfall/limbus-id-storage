@@ -1,0 +1,135 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bilik Pengakuan Dosa",
+      "content": "Setelah perjalanan singkat, kami tiba di sebuah ruangan yang tampak tenang dan khidmat."
+    },
+    {
+      "id": 1,
+      "content": "Dan di depannya berdiri..."
+    },
+    {
+      "id": 2,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "…….\n"
+    },
+    {
+      "id": 3,
+      "content": "... sekelompok Bloodfiend, menatap kami dengan penuh antisipasi."
+    },
+    {
+      "id": 4,
+      "content": "Namun, mereka semua tampak telah melalui berbagai pertempuran. Banyak di antara mereka terlihat terluka dan terengah-engah, jelas sekali kelelahan."
+    },
+    {
+      "id": 5,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Apakah Anda di sini untuk... maaf. Untuk pengakuan dosa?"
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Pengakuan? Apa yang sedang kamu bicarakan?"
+    },
+    {
+      "id": 7,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Di dalam ruangan ini terdapat sosok yang mengampuni dosa-dosa kita."
+    },
+    {
+      "id": 8,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Namun sebelum Anda masuk... tariklah napas dalam-dalam. Dan tolong, berikan jawaban yang jujur ​​atas pertanyaan-pertanyaan saya."
+    },
+    {
+      "id": 9,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Pertama. Seberapa kuat hasratmu akan darah hari ini?"
+    },
+    {
+      "id": 10,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "1 untuk \"sangat\". 2 untuk \"sedikit\". 3 untuk \"agak\". 4 untuk \"sangat intens, tak tertahankan\". 5 untuk \"membuat saya gila\". 6 untuk \"benar-benar menyiksa saya\"."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "... Yang satu ini juga tampak agak linglung."
+    },
+    {
+      "id": 12,
+      "model": "돈키호테",
+      "content": "Omong kosong apa yang sedang kau bicarakan? Tentu saja tidak ada apa-apa!"
+    },
+    {
+      "id": 13,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Kalau begitu, ini pertanyaan kedua saya. Apakah Anda mengonsumsi hemobar Anda hari ini? 1 untuk \"ya\", dan 2 untuk \"tidak\"."
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "content": "Tungg—"
+    },
+    {
+      "id": 15,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "JANGAN! Jangan memotong perkataanku! Kamu harus menjawab semua pertanyaan ini agar diizinkan untuk menghadap the Priest."
+    },
+    {
+      "id": 16,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Jika Anda belum mengonsumsi hemobar hari ini, maka jelaskanlah alasan Anda."
+    },
+    {
+      "id": 17,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "... Sialan, memangnya tidak jelas?! Rasanya busuk sekali! Menghisap darah dari serangga saja masih jauh lebih enak daripada ini! Kau setuju, kan?! Hah?!"
+    },
+    {
+      "id": 18,
+      "model": "로쟈",
+      "content": "Ya ampun..."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Guys... bersiaplah.>"
+    },
+    {
+      "id": 20,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Pertanyaan terakhir: apakah hari ini tenggorokanmu terasa kering saat melihat manusia? Jawab ya, tidak, ya, tidak, YA, TIDAK. YA, TIDAK. YA YA YA YAYAYAYAYAAAA!!!"
+    },
+    {
+      "id": 21,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "YA! SELALU! SEOLAH-OLAH AKU HAMPIR GILA! Tidak, sebenarnya tidak juga. Bahkan tidak untuk sesaat pun."
+    }
+  ]
+}
