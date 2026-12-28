@@ -1,0 +1,390 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Rumah Hantu: Bloody Mary",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Tzzzt... zzzt..."
+    },
+    {
+      "id": 1,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Selamat, wahai para petualang pemberani. Kalian telah menyingkap setiap rahasia kerajaan ini."
+    },
+    {
+      "id": 2,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sudah saatnya aku membiarkanmu pergi. Jika kelak kau menghadapi berbagai kengerian di dunia luar sana, ingatlah keberanian yang kau tunjukkan di sini, lalu taklukkanlah semua itu sebagaimana yang telah kau lakukan hari ini."
+    },
+    {
+      "id": 3,
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Dan sekarang, mari kita sambut dengan meriah para Bloodfiend dari wahana 'Haunted: Bloody Mary'. Mereka akan hadir di sini untuk acara \"Sesi Foto Menyeramkan bersama Bloodfiend\"."
+    },
+    {
+      "id": 4,
+      "model": "이스마엘",
+      "content": "Dan narasinya berhenti sampai di situ saja, ya. Yah, kita sudah membereskan para Bloodfiend yang seharusnya muncul sesuai skenario, jadi... ya. Masuk akal, sih."
+    },
+    {
+      "id": 5,
+      "model": "료슈",
+      "content": "dia pasti akan B.H.S"
+    },
+    {
+      "id": 6,
+      "model": "싱클레어",
+      "content": "... \"Dia pasti akan berkenan hadir sendiri\", Katanya."
+    },
+    {
+      "id": 7,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sungguh malang! Segala petunjuk yang mungkin bisa menyingkap rahasia sejarah kerajaan tragis ini telah hancur berkeping-keping oleh para tamu yang datang sebelum Anda."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<... Apakah suaranya baru saja berubah? Kali ini bukan sekadar kualitas audionya saja, kan?>"
+    },
+    {
+      "id": 9,
+      "model": "돈키호테",
+      "content": "... Itu suara si Sansón."
+    },
+    {
+      "id": 10,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Dan para pemeran Bloodfiend kita tercinta, yang telah mencurahkan begitu banyak usaha demi memberikan kejutan yang menyenangkan bagi kalian, kini semuanya juga telah menghilang."
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "... Kami telah menjatuhkan hukuman yang adil terhadap orang-orang terkutuk yang jahat itu."
+    },
+    {
+      "id": 12,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Bahkan pria yang bertanggung jawab atas narasi tersebut..."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Nah, mungkin alih-alih sesi pemotretan, kita bisa menyisipkan penjelasan singkat mengenai rahasia kerajaan ini."
+    },
+    {
+      "id": 14,
+      "content": "Suara dari balik pengeras suara itu terdengar dengan nada yang sedikit antusias, seolah-olah ia memang sudah menduga situasi ini akan terjadi. Atau mungkin, ia mengharapkan sesuatu akan muncul dari kejadian ini."
+    },
+    {
+      "id": 15,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "... Dahulu kala, seorang raja yang kesepian tinggal di dalam tembok-tembok yang menjulang dari kastel megah ini."
+    },
+    {
+      "id": 16,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Bertahan selama bertahun-tahun di tempat yang begitu sunyi dan tandus... telah menguras kekuatannya."
+    },
+    {
+      "id": 17,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Pagi yang sepi, malam yang sunyi. Hati sang raja selamanya hanyalah kehampaan yang kosong."
+    },
+    {
+      "id": 18,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Jadi, rasa kesepian yang begitu menyesakkan jiwa ini mendorong sang raja untuk mendambakan… sebuah keluarga."
+    },
+    {
+      "id": 19,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sangat mendesak. Oh, sungguh sangat mendesak."
+    },
+    {
+      "id": 20,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Maka, sang raja pun mulai mewujudkan keinginannya. Ia membentuk keluarganya sendiri—yang terikat oleh hubungan darah—untuk menghabiskan sisa hidup mereka bersama hingga akhir zaman."
+    },
+    {
+      "id": 21,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Kasih sayang sang raja terhadap keluarganya begitu dalam dan murah hati; tak lama kemudian, kastil yang dingin dan sunyi itu pun berubah menjadi hunian yang nyaman, penuh dengan gelak tawa yang hangat."
+    },
+    {
+      "id": 22,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Namun, mungkin saja... kebahagiaan memang bukanlah sesuatu yang bertahan lama."
+    },
+    {
+      "id": 23,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Pada salah satu dari sekian banyak hari yang membahagiakan itu, seorang ksatria yang berasal dari kerajaan yang jauh tiba di gerbang kastel ini."
+    },
+    {
+      "id": 24,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sang ksatria adalah seorang pengembara dan penjelajah yang memiliki ratusan petualangan serta ribuan kisah untuk diceritakan—kisah-kisah yang ia kumpulkan dari berbagai penjuru di luar dunia di balik tembok kastel."
+    },
+    {
+      "id": 25,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sang raja, yang sepanjang hidupnya tidak pernah sekalipun melangkahkan kaki ke luar kastel, meminta sang ksatria untuk menceritakan kisah-kisah petualangan tersebut kepadanya."
+    },
+    {
+      "id": 26,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sang ksatria, karena tidak memiliki alasan untuk menolak permintaan tersebut, pun berkata: \"Wahai raja yang mulia! Sungguh, akan kusuguhkan kepadamu kisah-kisah tentang dunia-dunia yang pernah kusaksikan, serta petualangan-petualangan yang telah kujalani!\""
+    },
+    {
+      "id": 27,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Tak lama kemudian, sesuatu yang baru, sesuatu yang berbeda, mulai memenuhi kastel itu—kisah-kisah tentang petualangan yang mendebarkan. Terkadang, mereka bercerita tentang pelayaran panjang di lautan, tentang para pahlawan yang menantang ombak tanpa henti. Di lain waktu, mereka membisikkan kisah tragis yang menyayat hati tentang sepasang kekasih. Ada kalanya pula mereka melantunkan cerita mengenai perjumpaan berbahaya seorang pahlawan dengan monster yang tak kenal ampun... dan kisah-kisah itu terus berlanjut, terus mengalir tanpa henti, seolah-olah konsep 'akhir cerita' adalah sesuatu yang asing bagi mereka."
+    },
+    {
+      "id": 28,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Saat sang raja menghabiskan hari demi hari tanpa tidur ataupun istirahat, larut dalam kisah-kisah petualangan, ia pun sampai pada suatu kesadaran yang serius."
+    },
+    {
+      "id": 29,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Bahwa keluarga sedarahnya... kebahagiaan terbatas yang terkunci di dalam kastel ini... tidak mampu mengisi kekosongan di dalam hatinya."
+    },
+    {
+      "id": 30,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Maka, sang raja mulai mengisi kekosongan itu dengan kisah-kisah petualangan yang dituturkan oleh sang ksatria kepadanya. Dan kasih sayangnya yang tak terbatas bagi keluarganya pun mulai tumbuh ke arah yang berbeda. Menuju petualangan. Menuju sang ksatria. Serta menuju dunia di luar batas-batas kastilnya."
+    },
+    {
+      "id": 31,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Keluarga itu mengira hal tersebut tidak akan bertahan lama. Bagaimanapun, itu hanyalah mimpi sesaat—sekadar keinginan konyol yang singkat, di mana ia membayangkan dirinya sebagai sosok yang bukan dirinya yang sebenarnya; ia mengenakan sepasang sepatu bot usang dan menggenggam sebuah tombak besi."
+    },
+    {
+      "id": 32,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Keluarga itu menunggu. Menunggu sang raja, pencipta mereka, yang tidak hanya melimpahkan kasih sayang... tetapi juga mewariskan kekosongan yang sama di dalam hati mereka—agar mereka kembali mencintai sang raja, dan hanya sang raja seorang."
+    },
+    {
+      "id": 33,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Namun, setelah sekian lama mereka menunggu, apa yang kemudian terucap dari mulut sang raja terasa pahit di telinga mereka."
+    },
+    {
+      "id": 34,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "\"Mari kita runtuhkan tembok-tembok kastel ini! Mari kita berteman dengan mereka yang ada di luar!\" seru sang raja."
+    },
+    {
+      "id": 35,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Keluarga itu merasa takut. Meruntuhkan kastel tersebut berarti rumah sekaligus sarang mereka—tempat yang nyaman, familier, dan abadi—akan lenyap untuk selamanya."
+    },
+    {
+      "id": 36,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Namun, keluarga itu menyayangi sang raja yang kesepian beserta keinginannya, hingga mereka bersedia membantunya meruntuhkan kastilnya sendiri. Maka, hal itu pun dilakukan, dengan sekop di tangan mereka."
+    },
+    {
+      "id": 37,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Namun... mereka yang tinggal di luar kastel sangatlah berbeda dari mereka yang tinggal di dalamnya."
+    },
+    {
+      "id": 38,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Keluarga raja harus merelakan begitu banyak hal."
+    },
+    {
+      "id": 39,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Kebahagiaan. Sukacita. Ekstasi. Kenikmatan. Harapan. Antisipasi..."
+    },
+    {
+      "id": 40,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Mereka harus melepaskan semuanya, karena jika tidak... mereka tidak bisa berteman dengan orang-orang di luar kastel."
+    },
+    {
+      "id": 41,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Maka sang raja melarang kebahagiaan di dalam keluarganya."
+    },
+    {
+      "id": 42,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Sebab ia percaya bahwa mereka bisa merasa bahagia hanya dengan menyaksikan kebahagiaan orang lain, mereka yang hidup di luar kastil—berkembang. Bahwa kebahagiaan adalah sesuatu yang bisa dibagikan."
+    },
+    {
+      "id": 43,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Meyakini bahwa kebahagiaan mereka kelak bisa menjadi kebahagiaan kita juga."
+    },
+    {
+      "id": 44,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Segala upaya kita dalam mengejar kebahagiaan... dianggap sebagai dosa."
+    },
+    {
+      "id": 45,
+      "model": "산손",
+      "teller": "Narrator",
+      "title": "La Manchaland",
+      "content": "Jadi saya bertanya: mengapa kita harus bertobat atas kebahagiaan kita?"
+    },
+    {
+      "id": 46,
+      "model": "싱클레어",
+      "content": "Ada begitu banyak penyebutan kata 'keluarga'... Menurutmu, apa yang sebenarnya ingin ia sampaikan?"
+    },
+    {
+      "id": 47,
+      "model": "료슈",
+      "content": "Omong kosong, itu saja."
+    },
+    {
+      "id": 48,
+      "model": "히스클리프",
+      "content": "…….\n"
+    },
+    {
+      "id": 49,
+      "model": "홍루",
+      "content": "Menarik sekali. Saya jadi bertanya-tanya, apakah keluarga itu sejak awal memang pernah merasakan kebahagiaan yang sesungguhnya?"
+    },
+    {
+      "id": 50,
+      "content": "Sementara orang lain terdiam seribu bahasa akibat kisah suram ini, Hong Lu justru tanpa ragu mengungkapkan pemikirannya, seolah-olah itu hanyalah sebuah cerita ringan biasa."
+    },
+    {
+      "id": 51,
+      "model": "홍루",
+      "content": "Ah, lihat; saya bisa melihat tanda jalan keluar di sebelah sana. Sepertinya di sinilah wahana ini berakhir?"
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<... Y-ya. Ada sesuatu yang tertulis di bawah sana...>"
+    },
+    {
+      "id": 53,
+      "content": "Terdapat sebuah papan tanda di dinding dengan instruksi yang ditulis dalam huruf tebal."
+    },
+    {
+      "id": 54,
+      "content": "'Semua Bloodfiend wajib menghadiri setidaknya satu sesi konsultasi mingguan bersama the Priest.'"
+    },
+    {
+      "id": 55,
+      "model": "그레고르",
+      "content": "Sesi konsultasi..."
+    },
+    {
+      "id": 56,
+      "model": "이상",
+      "content": "Konsultasi seperti apa, dan mengenai topik apa... Patut dipertanyakan."
+    },
+    {
+      "id": 57,
+      "model": "로쟈",
+      "content": "Hmm... apa saja, mungkin? Atau jangan-jangan ini semacam... pengakuan?"
+    },
+    {
+      "id": 58,
+      "model": "그레고르",
+      "content": "Hmm. Aku tahu hal itu jelas sudah tidak benar lagi, tapi..."
+    },
+    {
+      "id": 59,
+      "model": "그레고르",
+      "content": "... La Manchaland pasti telah mencurahkan banyak usaha di masa lalu."
+    },
+    {
+      "id": 60,
+      "model": "이상",
+      "content": "Memang. Mungkin... mereka pernah memimpikan hidup berdampingan."
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "... Tidak."
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "content": "Semuanya tak lain hanyalah tipu muslihat yang jahat."
+    }
+  ]
+}
