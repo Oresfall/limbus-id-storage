@@ -1,0 +1,70 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Sebuah Kastil Tertentu",
+      "model": "기사돈키",
+      "content": "Duel tersebut, dari bentrokan pertama hingga yang terakhir, berlangsung seimbang, tanpa ada pemenang yang jelas unggul..."
+    },
+    {
+      "id": 1,
+      "model": "기사돈키",
+      "content": "... dan telapak tangan setiap penonton mulai basah oleh keringat karena cemas."
+    },
+    {
+      "id": 2,
+      "model": "기사돈키",
+      "content": "Beberapa orang juga telah berkumpul untuk menyemangati kami."
+    },
+    {
+      "id": 3,
+      "model": "혈귀료슈",
+      "content": "\"... Wah, Tuan Don Quixote... Anda pasti bisa, Tuan yang mulia...\""
+    },
+    {
+      "id": 4,
+      "model": "히스클리프",
+      "content": "Pahaha! Lihat wajah gadis itu! ekspresinya benar-benar tak ternilai!"
+    },
+    {
+      "id": 5,
+      "model": "혈귀홍루",
+      "content": "Kalau begitu, aku akan mendukung Ksatria Rembulan Putih. Mari kita buat segalanya terasa segar."
+    },
+    {
+      "id": 6,
+      "model": "혈귀홍루",
+      "content": "\"Wooo~ Ksatria pemberani, kamu pasti bisa~!\""
+    },
+    {
+      "id": 7,
+      "model": "기사돈키",
+      "content": "Ujung pedang Hamba menancap dalam di bahu kiri sang Kesatria, sementara pedangnya hanya meninggalkan luka gores tipis di telinga Hamba"
+    },
+    {
+      "id": 8,
+      "model": "산손",
+      "content": "Oh tidak! Petualang hebat Don Quixote terluka dalam sebuah duel? Apakah semuanya baik-baik saja?"
+    },
+    {
+      "id": 9,
+      "model": "기사돈키",
+      "content": "Jangan khawatir, semuanya baik-baik saja! Luka yang didapat dalam pertempuran hanyalah benih kehormatan; itu sama sekali bukan noda bagiku!"
+    },
+    {
+      "id": 10,
+      "model": "기사돈키",
+      "content": "Yah, Hamba rasa kemampuan Hamba sedikit lebih unggul daripada sang Kesatria. Barangkali, seandainya Hamba mengerahkan sedikit lebih banyak tenaga dalam serangan Hamba, mungkin saja Hamba bisa melancarkan pukulan yang mengakhiri segalanya."
+    },
+    {
+      "id": 11,
+      "model": "산손",
+      "content": "... Para petarung saling menyerbu dengan kecepatan penuh."
+    },
+    {
+      "id": 12,
+      "model": "산손",
+      "content": "Untuk melihat siapa yang akan keluar sebagai pemenang dari duel epik ini."
+    }
+  ]
+}
