@@ -1,0 +1,119 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Parade Karnaval",
+      "content": "Parade panjang itu, yang ujungnya berada di luar jangkauan pandanganku..."
+    },
+    {
+      "id": 1,
+      "content": "...mungkin tampak seperti festival sungguhan, yang penuh dengan sukacita dan perayaan jika dilihat dari kejauhan."
+    },
+    {
+      "id": 2,
+      "content": "Orang-orang berbaris dalam barisan, nyanyian yang tak kunjung usai."
+    },
+    {
+      "id": 3,
+      "content": "Nada musik mereka begitu penuh harapan, begitu riang, hingga..."
+    },
+    {
+      "id": 4,
+      "content": "... Saya hampir merasa terdorong untuk bergabung dengan mereka dan ikut menari mengikuti arak-arakan karnaval."
+    },
+    {
+      "id": 5,
+      "content": "Tentu saja, kalau saja parade yang dimaksud tidak dipenuhi Bloodbag yang berjalan tertatih-tatih, serta isak tangis dan permohonan ampun dari para korbannya yang ketakutan."
+    },
+    {
+      "id": 6,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Marilah kita berbaris bersama, oh, saat yang penuh sukacita♬"
+    },
+    {
+      "id": 7,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Mengikuti irama drum yang bersemangat♬"
+    },
+    {
+      "id": 8,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Tanpa kekhawatiran ataupun keresahan♬"
+    },
+    {
+      "id": 9,
+      "model": "돌시부하1",
+      "teller": "???",
+      "content": "♬Di Karnaval Agung La Mancha (La Mancha!)♬"
+    },
+    {
+      "teller": "Korban yang Ditawan",
+      "title": "La Manchaland",
+      "content": "T-tolong aku, kumohon..."
+    },
+    {
+      "id": 10,
+      "model": "오티스",
+      "content": "... Apa yang menanti di depan?"
+    },
+    {
+      "id": 11,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "content": "Aha! Ada tamu baru! Ya, hari ini kita kedatangan banyak sekali tamu~"
+    },
+    {
+      "id": 12,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "content": "Apa yang menanti di depan, tanya Anda? Nah, itu dia Dulcinea yang cantik, Sang Wanita dalam Parade!"
+    },
+    {
+      "id": 13,
+      "model": "홍루",
+      "content": "Oh, apa kamu pernah bertemu dengan Fixer lain di sekitar sini?"
+    },
+    {
+      "id": 14,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Saudaraku, kau masih belum belajar membaca situasi? Setelah sekian lama?"
+    },
+    {
+      "id": 15,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "title": "La Manchaland",
+      "content": "Cuma ada dua kemungkinan. Mereka sudah diubah menjadi Bloodbag dan kini menari bersama kami di sini~"
+    },
+    {
+      "id": 16,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "title": "La Manchaland",
+      "content": "~ atau membunuh para Bloodbag dan berhasil mencapai garis depan!"
+    },
+    {
+      "id": 17,
+      "model": "이스마엘",
+      "content": "Hm. Sepertinya kita harus terus bergerak ke depan kalau begitu."
+    },
+    {
+      "id": 18,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "title": "La Manchaland",
+      "content": "Tidak, tetaplah bersama kami."
+    },
+    {
+      "id": 19,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "title": "La Manchaland",
+      "content": "Ayo, bergabunglah bersama kami dan menarilah!"
+    }
+  ]
+}
