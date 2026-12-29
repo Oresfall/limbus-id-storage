@@ -1,0 +1,170 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Sebuah Kastil Tertentu",
+      "model": "산손",
+      "content": "Dan sang pemenang..."
+    },
+    {
+      "id": 1,
+      "model": "기사싱클2",
+      "content": "…….\n"
+    },
+    {
+      "id": 2,
+      "model": "기사싱클2",
+      "content": "... Siapa yang menang?"
+    },
+    {
+      "id": 3,
+      "model": "기사돈키",
+      "content": "Bukan..."
+    },
+    {
+      "id": 4,
+      "model": "기사돈키",
+      "content": "... keduanya."
+    },
+    {
+      "id": 5,
+      "model": "기사돈키",
+      "content": "Duel tersebut berakhir imbang, suatu kejadian yang sangat tidak lazim."
+    },
+    {
+      "id": 6,
+      "model": "산손",
+      "content": "Lalu, apakah kalian melanjutkan duel itu saat itu juga?"
+    },
+    {
+      "id": 7,
+      "model": "기사돈키",
+      "content": "Tidak. Betapapun hebatnya Hamba sebagai seorang petualang, hati Hamba tak menyimpan kekejaman semacam itu, sebab Hamba memahami betapa pentingnya memberikan belas kasihan."
+    },
+    {
+      "id": 8,
+      "model": "기사돈키",
+      "content": "Demikianlah aku bertanya kepada sang Ksatria."
+    },
+    {
+      "id": 9,
+      "model": "기사돈키",
+      "content": "\"Sudah tiga matahari dan tiga bulan kita bertarung, dan kelelahan pun mulai melanda banyak orang. Mengapa tidak kauistirahatkan sejenak pedangmu dan memulihkan diri?\""
+    },
+    {
+      "id": 10,
+      "model": "기사돈키",
+      "content": "\"Jika kita terus berduel dalam keadaan seperti ini, bukankah para penonton yang jumlahnya tak terhitung itu tidak akan mendapatkan waktu istirahat yang sangat mereka butuhkan? Sungguh kejam memaksa mereka mengorbankan waktu tidur hanya demi menyaksikan hasil dari duel ini.\""
+    },
+    {
+      "id": 11,
+      "model": "기사돈키",
+      "content": "\"Bukankah kau setuju, Rocinante?\""
+    },
+    {
+      "id": 12,
+      "model": "말레고르",
+      "content": "... Um..."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "content": "Rocinante menjawab."
+    },
+    {
+      "id": 14,
+      "model": "말레고르",
+      "content": "\"Y... ya, Yang Mulia?\""
+    },
+    {
+      "id": 15,
+      "model": "산손",
+      "content": "Atau..."
+    },
+    {
+      "id": 16,
+      "model": "말레고르",
+      "content": "\"Tidak ada jawaban. Itu hanya sepasang sepatu...\""
+    },
+    {
+      "id": 17,
+      "model": "산손",
+      "content": "Atau mungkin... inilah yang dikatakan Rocinante."
+    },
+    {
+      "id": 18,
+      "model": "말레고르",
+      "content": "\"Aku...\""
+    },
+    {
+      "id": 19,
+      "model": "말레고르",
+      "content": "\"... bertanya-tanya kapan pertempuran bodoh yang tak ada gunanya ini akan berakhir.\""
+    },
+    {
+      "id": 20,
+      "model": "말레고르",
+      "content": "\"Aku sudah menyiapkan beberapa hidangan ringan, jadi bagaimana kalau kalian berdua menikmatinya bersama-sama?\""
+    },
+    {
+      "id": 21,
+      "model": "산손",
+      "content": "Maka, duel panjang itu pun berakhir."
+    },
+    {
+      "id": 22,
+      "model": "산손",
+      "content": "Jadi, benarkah tidak ada pihak yang mengklaim kemenangan dalam pertempuran ini? Apakah pertempuran ini benar-benar berakhir imbang?"
+    },
+    {
+      "id": 23,
+      "model": "기사돈키",
+      "content": "Duel itu..."
+    },
+    {
+      "id": 24,
+      "model": "기사돈키",
+      "content": "... memang berakhir imbang. Sesuatu yang sangat tidak lazim dalam kisah-kisah petualanganku. Sebuah gencatan senjata singkat, jika kau mau."
+    },
+    {
+      "id": 25,
+      "model": "기사돈키",
+      "content": "Namun! Harus kukatakan bahwa, jika bicara soal teknis, pemenang yang sesungguhnya adalah diriku! Pada bentrokan terakhir kami, tombakku menekan dengan kuat ke arah pedang sang Ksatria."
+    },
+    {
+      "id": 26,
+      "model": "기사돈키",
+      "content": "Meski begitu, dengan hati yang penuh kemurahan luar biasa, saya menawarkan kesempatan kepada sang Ksatria untuk berunding mengenai gencatan senjata dengan saya."
+    },
+    {
+      "id": 27,
+      "model": "산손",
+      "content": "Jadi, kamu memang melakukannya."
+    },
+    {
+      "id": 28,
+      "model": "산손",
+      "content": "Sekarang setelah Anda menyepakati gencatan senjata ini tanpa tanggal berakhir yang dijanjikan... apa yang terjadi setelahnya?"
+    },
+    {
+      "id": 29,
+      "model": "기사돈키",
+      "content": "Kami... menjadi teman."
+    },
+    {
+      "id": 30,
+      "model": "산손",
+      "content": "Hm. Persahabatan yang terjalin melalui bentrokan pedang. Itu memang klise, sebab hal semacam itu begitu jarang terjadi dalam kenyataan."
+    },
+    {
+      "id": 31,
+      "model": "산손",
+      "content": "Lalu, apakah keinginanmu menjadi kenyataan, persis seperti yang telah dinyatakan dengan begitu berani oleh sang Ksatria?"
+    },
+    {
+      "id": 32,
+      "model": "기사돈키",
+      "content": "M... mungkin...?"
+    }
+  ]
+}
