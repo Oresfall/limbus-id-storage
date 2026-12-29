@@ -1,0 +1,200 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bilik Pengakuan Dosa",
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Siapa dia? Dia hampir melenyapkan seluruh faksiku hanya dengan satu sentilan. Kami... kami bahkan sama sekali tidak punya peluang."
+    },
+    {
+      "id": 1,
+      "model": "히스클리프",
+      "content": "Itulah yang ingin kutahu, Nak."
+    },
+    {
+      "id": 2,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Ngomong-ngomong, Anda di sana."
+    },
+    {
+      "id": 3,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Siapa kamu?"
+    },
+    {
+      "id": 4,
+      "content": "Xichun menunjuk ke arah Don Quixote."
+    },
+    {
+      "id": 5,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Pria itu tampak sangat tertarik padanya, entah karena alasan apa."
+    },
+    {
+      "id": 6,
+      "model": "돈키호테",
+      "content": "Sungguh... bajingan itu pasti menyadari bahwa Hamba adalah ancaman paling berbahaya bagi rencana kejinya untuk menyebarkan kejahatan...!"
+    },
+    {
+      "id": 7,
+      "model": "가시춘",
+      "title": "???",
+      "content": "…….\n"
+    },
+    {
+      "id": 9,
+      "content": "Saat kelompok Sinners bersiap, Wei mempertahankan garis pertahanan, menahan gerombolan Bloodfiend dan Bloodbag yang tak ada habisnya."
+    },
+    {
+      "id": 10,
+      "content": "Memang benar dia melindungi anak buahnya, tetapi... perhatian utamanya tampak tertuju pada gerombolan yang menghalangi jalan Jia Xichun."
+    },
+    {
+      "id": 11,
+      "model": "웨이",
+      "title": "???",
+      "content": "... Meski saya tidak menyukainya... saya harus menyarankan agar Anda menemani kerabat sedarah Anda."
+    },
+    {
+      "id": 12,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Wei, bagaimana jika dia mencoba memanfaatkan kesempatan ini untuk membunuhku?"
+    },
+    {
+      "id": 13,
+      "model": "웨이",
+      "title": "???",
+      "content": "Namun, tuan muda yang satu ini berbeda. Berbeda dengan yang lain, dia..."
+    },
+    {
+      "id": 14,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Aku tahu. Dia bukan tipe orang yang akan melakukan hal seperti itu. Bayangkan seandainya itu Kak Yuanchun."
+    },
+    {
+      "id": 15,
+      "model": "웨이",
+      "title": "???",
+      "content": "Dia pasti sudah mengirim para pembunuhnya untuk mengejarmu sejak saat kalian pertama kali bertemu."
+    },
+    {
+      "id": 16,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Benar. Kurasa... seandainya itu orang lain di antara saudara-saudaraku, mereka pasti sudah mengutus antek-antek mereka untuk mengejar kita."
+    },
+    {
+      "id": 17,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Atau... mungkin aku memang sudah tidak layak mendapatkan usaha sebesar itu."
+    },
+    {
+      "id": 18,
+      "model": "웨이",
+      "title": "???",
+      "content": "... Jadi, Tuan Muda Baoyu adalah satu-satunya harapan kita, Nyonya. Tidak ada jalan lain."
+    },
+    {
+      "id": 19,
+      "model": "웨이",
+      "title": "???",
+      "content": "Apakah kau mendengarnya? Melodi-melodi yang tak berujung..."
+    },
+    {
+      "id": 20,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Aku tahu. Ada sesuatu yang tidak beres di Area 3."
+    },
+    {
+      "id": 21,
+      "model": "홍루",
+      "content": "Apakah kamu akan ikut, Xichun?"
+    },
+    {
+      "id": 22,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Hanya aliansi sementara, itu saja."
+    },
+    {
+      "id": 23,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Kelihatannya, kita berdua sama-sama tidak tertarik dengan pembagian uang hadiah. Itu berarti kita berdua ada di sini untuk mencari sesuatu yang lain."
+    },
+    {
+      "id": 24,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Jadi, setidaknya sampai kita mendapatkan apa yang kita inginkan, kita akan..."
+    },
+    {
+      "id": 25,
+      "model": "홍루",
+      "content": "Aku tahu. Kita bakal bertengkar lagi begitu camilan dari nenek habis, kan?"
+    },
+    {
+      "id": 26,
+      "model": "오티스",
+      "content": "Angkuh sekali dia, padahal seharusnya dia berlutut memohon bantuan kita."
+    },
+    {
+      "id": 27,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Saya dan anak buah saya membersihkan Area 2 dalam waktu kurang dari satu jam."
+    },
+    {
+      "id": 28,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Dan kamu baru sampai di sini jauh setelah kami selesai."
+    },
+    {
+      "id": 29,
+      "model": "로쟈",
+      "content": "H-hei, tadi kami lupa mengambil sesuatu jadi harus balik arah, itu saja kok. Sumpah, kami benar-benar menghabisi mereka dalam waktu kurang dari tiga puluh menit—"
+    },
+    {
+      "id": 30,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Bagus. Kalau begitu, kita seharusnya tidak akan kesulitan membereskan tempat ini begitu aku bergabung dengan kalian, kan?"
+    },
+    {
+      "id": 31,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Anggap saja aku sebagai batangan perak yang berguna dan bermutu tinggi, bagaimana? Menurutku, posisi kita cukup setara; untuk apa aku harus merendahkan diri demi meminta bantuan?"
+    },
+    {
+      "id": 32,
+      "model": "히스클리프",
+      "content": "Cewek itu benar-benar nggak tahu malu sampai-sampai aku kehabisan kata-kata."
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "Oh... iya. Sekarang aku bisa lihat kemiripan keluarganya, Kawan."
+    },
+    {
+      "id": 34,
+      "model": "홍루",
+      "content": "Apakah itu pujian? Ha ha."
+    },
+    {
+      "id": 35,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Itu sebuah penghinaan."
+    }
+  ]
+}
