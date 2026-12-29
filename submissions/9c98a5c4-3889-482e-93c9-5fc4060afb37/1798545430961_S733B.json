@@ -1,0 +1,162 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Parade Karnaval",
+      "content": "Akhirnya kami menemukan jeda sejenak dari para Bloodfiend..."
+    },
+    {
+      "id": 1,
+      "content": "Saya menatap ke arah Don Quixote sejenak sebelum beralih kepada Faust."
+    },
+    {
+      "id": 2,
+      "content": "Saya harus mengetahui jawaban atas pertanyaan ini sebelum melangkah lebih jauh."
+    },
+    {
+      "id": 3,
+      "model": "단테",
+      "content": "<... Faust tahu alasannya, bukan?>"
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Kenapa... apa yang menyebabkan Don Quixote berubah, saat itu...>"
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "Ya..."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Kurasa tidak ada alasan lagi untuk merahasiakan informasi ini darimu, sekarang setelah kita berada di sini."
+    },
+    {
+      "id": 7,
+      "model": "파우스트",
+      "content": "... Bagi Bloodfiend, melawan aliran darah adalah suatu hal yang tabu. Saat berada di kereta WARP, Cassetti mencoba mengubah Don Quixote menjadi Kindred. Dengan kata lain... seorang Bloodfiend yang lebih rendah mencoba mengubah Bloodfiend yang lebih tinggi."
+    },
+    {
+      "id": 8,
+      "model": "단테",
+      "content": "<Bukankah Moses mengatakan bahwa ada... hambatan psikologis yang membuat mereka hampir mustahil untuk melakukan hal itu?"
+    },
+    {
+      "id": 9,
+      "model": "파우스트",
+      "content": "Namun, saat itu ada satu variabel, yaitu Rocinante. Selama Rocinante tetap berdiri, Don Quixote kehilangan seluruh karakteristik dan kekuatan sebagai Bloodfiend, kecuali hasratnya akan darah."
+    },
+    {
+      "id": 10,
+      "model": "파우스트",
+      "content": "Kemudian, saat Rocinante merasakan bahwa Cassetti telah melanggar tabu Bloodfiend, mereka pun diam-diam memisahkan diri dari Don Quixote..."
+    },
+    {
+      "id": 11,
+      "model": "파우스트",
+      "content": "... dan Don Quixote—dengan jati dirinya sebagai Bloodfiend yang telah kembali—pasti merasakan gelora rasa jijik yang bersifat naluriah serta kemurkaan yang mendalam terhadap Cassetti, yang berupaya melanggar tabu tersebut."
+    },
+    {
+      "id": 12,
+      "model": "파우스트",
+      "content": "Hal itu menjelaskan tingkat agresivitasnya yang tinggi pada saat itu."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Lalu...>"
+    },
+    {
+      "id": 14,
+      "model": "히스클리프",
+      "content": "Ayolah, mana ujung antreannya?!"
+    },
+    {
+      "id": 15,
+      "model": "오티스",
+      "content": "Tidak ada waktu untuk mengeluh! Bersihkan jalan di depan agar Manajer Eksekutif kita tidak perlu menghadapi monster-monster ini."
+    },
+    {
+      "id": 16,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 17,
+      "model": "파우스트",
+      "content": "Tidakkah Anda akan bertanya lebih lanjut?"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Tidak...>"
+    },
+    {
+      "id": 19,
+      "content": "Tentu saja, ada segunung pertanyaan yang ingin saya ajukan kepadanya."
+    },
+    {
+      "id": 20,
+      "content": "Namun, jawaban atas pertanyaan-pertanyaan itu tidak ada pada Faust."
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Karena yang terpenting saat ini adalah kita terus melangkah maju.>"
+    },
+    {
+      "id": 22,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend memegang payung.",
+      "content": "♬Aku jadi gila♬ ♬Karena dahaga yang membara ini♬"
+    },
+    {
+      "id": 23,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend memegang payung.",
+      "content": "♬Di jalanan♬"
+    },
+    {
+      "id": 24,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend memegang payung.",
+      "content": "Wah, ada BEGITU BANYAK HIDANGAN LEZAT untuk kita!!"
+    },
+    {
+      "id": 25,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend memegang payung.",
+      "content": "♬Saat itu terkoyak♬ (Kuku-kukuku copot…!)"
+    },
+    {
+      "id": 26,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend memegang payung.",
+      "content": "♬Saat ia retak♬ (Tanganku... wajahku...!!!)"
+    },
+    {
+      "id": 27,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "content": "♬Teruslah tersenyum♬ ♬Dengan bibir itu♬"
+    },
+    {
+      "id": 28,
+      "model": "돌시부하1",
+      "teller": "Bloodfiend dengan Payung",
+      "content": "Aku tidak bisa... Aku tidak bisa menggerakkan bibirku lagi... Terkunci dalam senyuman..."
+    },
+    {
+      "id": 29,
+      "model": "이스마엘",
+      "content": "Liriknya..."
+    },
+    {
+      "id": 30,
+      "model": "오티스",
+      "content": "Ya. Makin lama makin menyedihkan."
+    }
+  ]
+}
