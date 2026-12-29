@@ -1,0 +1,127 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bilik Pengakuan Dosa",
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Ahh..."
+    },
+    {
+      "id": 1,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Aku telah berdosa. Hari ini aku kembali berdosa, aku mengakuinya..."
+    },
+    {
+      "id": 2,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Bawa... bawa aku menemui the Priest... Mereka bilang semuanya akan baik-baik saja jika aku menemui the Priest saat rasa haus itu datang... Mereka bilang..."
+    },
+    {
+      "id": 3,
+      "model": "이스마엘",
+      "content": "Jadi, priest itu... ada di dalam sana, kan?"
+    },
+    {
+      "id": 4,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Kau harus menunggu giliranmu... yang lain... mereka juga mencari the Priest... Pasti mereka juga orang-orang yang berdosa..."
+    },
+    {
+      "id": 5,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Jadi... mungkin ada... antrean..."
+    },
+    {
+      "id": 6,
+      "model": "신부부하",
+      "teller": "Bloodfiend yang Sedang Berdoa",
+      "title": "La Manchaland",
+      "content": "Oh, the Priest... dengan senang hati... ...menanggung dosa-dosa kami..."
+    },
+    {
+      "id": 7,
+      "model": "단테",
+      "content": "<Kita mungkin sebaiknya... memeriksa apa yang ada di balik pintu ini, ya?>"
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "Saya akan memimpin di barisan depan, Manajer Terhormat!"
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Wah...>"
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "Para penjahat! Aku—"
+    },
+    {
+      "id": 11,
+      "model": "단테",
+      "content": "<…!>\n"
+    },
+    {
+      "id": 12,
+      "place": -1,
+      "content": "<color=#ffef23>Satu hal yang saya yakini adalah penyusup ini tidak akan pernah membiarkan kita tenang sampai kita membuka gerbang kita.</color>"
+    },
+    {
+      "id": 13,
+      "content": "<color=#ffef23>Kita harus segera mengakhiri kelancangan ini, bukankah Anda setuju?</color>"
+    },
+    {
+      "id": 14,
+      "content": "<color=#cc2424>Kurasa kau akan memahamiku saat kau menciptakan ■■■■■■■-mu sendiri...</color>"
+    },
+    {
+      "id": 15,
+      "content": "<color=#cc2424>Jangan khawatir. Saya berniat untuk mengakhiri ini hari ini. Saya sudah merencanakannya sejak lama.</color>"
+    },
+    {
+      "id": 16,
+      "place": "Bilik Pengakuan Dosa",
+      "content": "Saat kami masuk, kami melihat... sesosok Bloodfiend yang sedang sekarat, mendekati ajalnya."
+    },
+    {
+      "id": 17,
+      "content": "Topengnya sudah terbelah dua, menyingkap tragedi yang menyedihkan di baliknya."
+    },
+    {
+      "id": 18,
+      "content": "Benda itu tidak lagi berfungsi sebagai topeng untuk menyembunyikan wajahnya."
+    },
+    {
+      "id": 19,
+      "model": "신부다침",
+      "content": "Apakah Anda... datang ke sini... untuk mengakui dosa-dosa Anda?"
+    },
+    {
+      "id": 20,
+      "model": "신부다침",
+      "content": "Ah... sungguh menyenangkan... Jarang sekali aku menerima seseorang yang... begitu bersedia untuk mengaku..."
+    },
+    {
+      "id": 21,
+      "model": "료슈",
+      "content": "Yang satu ini... dia hanyalah puntung yang masih membara."
+    },
+    {
+      "id": 22,
+      "model": "료슈",
+      "content": "Aku bisa memadamkan bara apinya dengan satu injakan pelan."
+    }
+  ]
+}
