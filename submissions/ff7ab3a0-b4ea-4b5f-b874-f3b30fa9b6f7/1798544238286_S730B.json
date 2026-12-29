@@ -1,0 +1,297 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Bilik Pengakuan Dosa",
+      "model": "히스클리프",
+      "content": "Jadi... Bloodfiend yang aneh itu menculik the Priest juga, ya?"
+    },
+    {
+      "id": 1,
+      "model": "싱클레어",
+      "content": "Mengingat dia juga orang yang membawa pergi sang Barber dari Area 1..."
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Tahu apa lagi yang bikin saya risih? Cara dia bicara. Dia bisa melontarkan omong kosong yang benar-benar gila dengan wajah datar, seolah-olah cuma dia satu-satunya orang yang waras."
+    },
+    {
+      "id": 3,
+      "model": "파우스트",
+      "content": "Bisa dikatakan bahwa tujuan dari perilaku ini adalah untuk mengumpulkan properti panggung yang diperlukan... atau... mungkin, para pemeran utama dalam sebuah pementasan."
+    },
+    {
+      "id": 4,
+      "model": "파우스트",
+      "content": "Kalau begitu, kita harus terus mengawasi..."
+    },
+    {
+      "id": 5,
+      "model": "파우스트",
+      "content": "... naskah drama yang ingin ia tunjukkan kepada kita."
+    },
+    {
+      "id": 6,
+      "model": "파우스트",
+      "content": "Sebab kita belum melihat perincian dari niatnya."
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Seandainya saja kamu bisa tutup mulut..."
+    },
+    {
+      "id": 8,
+      "model": "돈키호테",
+      "content": "... A-ah, begini... Hamba sungguh tak kuasa menahan diri ketika dia memohon agar Hamba mengisahkan petualangan-petualangan Hamba kepadamu... T-tapi, kisah-kisah itu memang sungguh luar biasa, Hamba berani menjaminnya...! Meski Hamba terpaksa menceritakannya karena dorongan paksaan yang keji, kumohon, dengarkanlah baik-baik!"
+    },
+    {
+      "id": 9,
+      "model": "싱클레어",
+      "content": "Dan seperti yang dikatakan Jia Xichun, dia bisa saja dengan mudah melenyapkan kita jika dia mau. Namun, dia tidak melakukannya."
+    },
+    {
+      "id": 10,
+      "model": "이스마엘",
+      "content": "Ugh... Aku benci ini. Aku benar-benar tidak suka rasanya seolah-olah kita hanyalah mainan di telapak tangannya."
+    },
+    {
+      "id": 11,
+      "model": "싱클레어",
+      "content": "Permisi, Manajer... maksud saya, Dante."
+    },
+    {
+      "id": 12,
+      "content": "Sinclair memanggil saya dengan hati-hati."
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Hm?>"
+    },
+    {
+      "id": 14,
+      "model": "싱클레어",
+      "content": "Saya yakin Anda sudah menyadari hal ini, tapi... saya pikir tidak ada salahnya saya sampaikan. Siapa tahu saja."
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "content": "Misi ini..."
+    },
+    {
+      "id": 16,
+      "content": "Sinclair sempat ragu sejenak, tidak yakin bagaimana harus menyusun kata-katanya, lalu menatapku langsung dengan penuh keyakinan."
+    },
+    {
+      "id": 17,
+      "model": "싱클레어",
+      "content": "... semuanya tentang Don Quixote."
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Dan dia... sama sekali tidak menyadarinya."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Celaka! Sungguh sebuah tragedi, sungguh sebuah tragedi membiarkan Bloodfiend yang keji itu lolos!"
+    },
+    {
+      "id": 20,
+      "model": "로쟈",
+      "content": "Ya, kelihatan sedih banget tuh kamu, pas dengan penuh semangat cerita ke kita soal duel itu."
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "Nngh... tak kusangka permintaan untuk mendengarkan kisahku memiliki daya pikat yang begitu kuat! Sungguh, ini memang salah satu impianku... namun... agh, bagaimana bisa aku membiarkan diriku terbuai seperti ini! Begitu misi ini selesai, aku akan melatih pikiranku sekuat tenaga—"
+    },
+    {
+      "id": 22,
+      "content": "Aku menatap Don Quixote, yang sedang asyik mengobrol bersama para Sinner lainnya dengan kepolosannya yang khas, lalu kembali menatap Sinclair."
+    },
+    {
+      "id": 23,
+      "content": "... Jelas, dia merasa bimbang mengenai hal ini, sama seperti saya."
+    },
+    {
+      "id": 24,
+      "model": "단테",
+      "content": "<... Ya.>"
+    },
+    {
+      "id": 25,
+      "model": "싱클레어",
+      "content": "Dan saya yakin Anda punya alasan bagus untuk tidak memberi tahu kami apa yang Anda ketahui tentang dia."
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<... Selain itu... ya.>"
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "Ingat?"
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "content": "Dulu, saat kita semua pergi ke kampung halamanku... Don Quixote menghajarku habis-habisan."
+    },
+    {
+      "id": 29,
+      "content": "Saya yakin semua orang, termasuk saya sendiri, ingat apa yang terjadi setelah kematian Guido."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Kalau diingat-ingat sekarang, rasanya agak... memalukan, tapi... aku ingat apa yang dikatakan Don Quixote saat aku mulai kehilangan kendali. Dia bilang aku harus kembali sadar."
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "Saya yakin dibutuhkan keberanian dan tekad tertentu untuk mampu menghadapi situasi seperti itu."
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "Namun, demi diriku, ia turun tangan tanpa ragu."
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "Aku ingin menjadi seperti dia. Dan aku sudah berusaha semampuku untuk bisa menjadi seperti dia... Y-yah, mungkin perjalananku masih panjang, tapi tetap saja..."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Tidak berlebihan kan kalau aku berharap begitu?"
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<Tidak, menurut saya itu adalah jenis hal yang baik untuk diharapkan.>"
+    },
+    {
+      "id": 36,
+      "model": "돈키호테",
+      "content": "Katakanlah! 'Jenis harapan yang baik' macam apa yang sedang kau bicarakan itu?!"
+    },
+    {
+      "id": 37,
+      "model": "싱클레어",
+      "content": "AAAUGH?!"
+    },
+    {
+      "id": 38,
+      "model": "돈키호테",
+      "content": "Sepertinya ada sesuatu yang membuatmu lengah! Apa itu?"
+    },
+    {
+      "id": 39,
+      "model": "단테",
+      "content": "<Oh... Kami tadi sedang mengobrol soal kontrak ini.>"
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "Oo!!! Jadi, kau juga sudah sadar akan hal itu?!"
+    },
+    {
+      "id": 41,
+      "content": "... Mustahil."
+    },
+    {
+      "id": 42,
+      "model": "돈키호테",
+      "content": "Sungguh, tidak ada cara lain untuk memandang hal ini. Misi ini... pastilah semuanya berkaitan dengan..."
+    },
+    {
+      "id": 43,
+      "model": "돈키호테",
+      "content": "... Hong Lu muda! Apakah kau melihat apa yang Hamba lihat?"
+    },
+    {
+      "id": 44,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 45,
+      "model": "단테",
+      "content": "<... Hong Lu?>"
+    },
+    {
+      "id": 46,
+      "model": "돈키호테",
+      "content": "Hmm?! Manajer Esquire, sepertinya Anda perlu lebih mengasah kepekaan Anda! Ekspresi Hong Lu muda tampak cukup ganjil hari ini, dan..."
+    },
+    {
+      "id": 47,
+      "model": "싱클레어",
+      "content": "... Aku... tidak melihat apa yang berbeda darinya hari ini?"
+    },
+    {
+      "id": 48,
+      "model": "돈키호테",
+      "content": "... dia bahkan mengalami reuni yang dramatis dengan kerabat sedarah yang sudah lama hilang!"
+    },
+    {
+      "id": 49,
+      "model": "돈키호테",
+      "content": "Ah, dan jangan lupakan pula rentetan nama kerabatnya yang lain yang tiba-tiba bermunculan, serta aroma permusuhan rahasia yang begitu kuat—yang mungkin menandakan sejarah tragis penuh drama keluarga..."
+    },
+    {
+      "id": 50,
+      "model": "돈키호테",
+      "content": "Meskipun saya sendiri tidak memiliki satu pun kerabat sedarah, saya bisa membayangkan bahwa konfrontasi semacam itu pastilah sangat mengerikan."
+    },
+    {
+      "id": 51,
+      "model": "돈키호테",
+      "content": "Begitulah! Tuan Manajer!"
+    },
+    {
+      "id": 52,
+      "model": "단테",
+      "content": "<... Uh?>"
+    },
+    {
+      "id": 53,
+      "model": "돈키호테",
+      "content": "Tolong, jagalah Hong Lu yang masih muda itu dengan baik."
+    },
+    {
+      "id": 54,
+      "model": "돈키호테",
+      "content": "Sesungguhnya, dari sudut pandang tertentu, kita masing-masing sedang mengarungi petualangan kita sendiri—bukankah begitu menurutmu?"
+    },
+    {
+      "id": 55,
+      "model": "단테",
+      "content": "<Itu... benar.>"
+    },
+    {
+      "id": 57,
+      "model": "돈키호테",
+      "content": "Dan sebuah petualangan tak ubahnya perjalanan penuh penderitaan. Sangatlah penting untuk menjaga hatimu tetap teguh dalam menghadapi segala cobaan dan kesulitan sepanjang perjalanan itu."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Izinkan Hamba berbagi kisah tentang petualangan lama saya, sebagai contoh. Kisah ini berlatar di sebuah kedai minuman seperti kedai-kedai lainnya, tempat di mana saya..."
+    },
+    {
+      "id": 59,
+      "content": "Kisah petualangan Don Quixote terus berlanjut sepanjang perjalanan kami menuju Area 3."
+    },
+    {
+      "id": 60,
+      "content": "... Aku dan beberapa Sinner sempat menyimaknya, tetapi tak banyak hal dari kisahnya yang berguna bagi kami."
+    }
+  ]
+}
