@@ -1,0 +1,226 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego – Labirin",
+      "model": "가면키호테",
+      "content": "Betapa senangnya aku kau kembali, Sancho... Dengan kehadiranmu di sisi kita, tempat ini akan menjadi jauh lebih membahagiakan."
+    },
+    {
+      "id": 1,
+      "model": "가면키호테",
+      "content": "Keluargaku... akhirnya telah menemukan kebahagiaan sejati."
+    },
+    {
+      "id": 2,
+      "model": "가면키호테",
+      "content": "Karena mereka telah menderita terlalu lama... mereka layak mendapatkan kebahagiaan ini, lebih daripada siapa pun."
+    },
+    {
+      "id": 3,
+      "model": "가면키호테",
+      "content": "Dengan kembalinya Anda... ke La Manchaland... kita akan membuat tempat ini dipenuhi dengan lebih banyak lagi tawa."
+    },
+    {
+      "id": 4,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Tertawa? Lucu sekali."
+    },
+    {
+      "id": 6,
+      "model": "오티스",
+      "content": "Kami di sini untuk memusnahkan kaummu."
+    },
+    {
+      "id": 7,
+      "model": "가면키호테",
+      "content": "... Kita telah melalui begitu banyak hal bersama-sama, bukan? Sancho."
+    },
+    {
+      "id": 8,
+      "model": "가면키호테",
+      "content": "Mari kita tunjukkan kepada mereka apa yang telah kita lalui... kepada orang-orang luar yang tidak tahu apa-apa ini..."
+    },
+    {
+      "id": 9,
+      "place": "Medan Pertempuran Kuno",
+      "model": "산초",
+      "content": "Kamu... gegabah."
+    },
+    {
+      "id": 10,
+      "model": "가면키호테",
+      "content": "Musuh kami adalah... Bloodfiend yang telah tumbuh hingga seukuran raksasa. Mereka yang telah meminum begitu banyak darah manusia sampai darah itu mendidih, lalu meluap keluar dari tubuh mereka."
+    },
+    {
+      "id": 11,
+      "model": "가면키호테",
+      "content": "Mereka adalah lawan yang tangguh. Pertempuran kami... penuh tantangan."
+    },
+    {
+      "id": 12,
+      "model": "산초",
+      "content": "Bahkan di sana pun, kau masih bermimpi."
+    },
+    {
+      "id": 13,
+      "model": "가면키호테",
+      "content": "Sebuah mimpi hampa... tidak lebih."
+    },
+    {
+      "id": 14,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Dengarlah, wahai rekan-rekan seperjuanganku tercinta! Siapkah kalian menghadapi pertempuran ini?! Sebentar lagi kita akan menggebrak medan laga dengan segenap kekuatan kita; katakanlah jika ada sesuatu yang mengganjal di hatimu!"
+    },
+    {
+      "id": 15,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "……."
+    },
+    {
+      "id": 16,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "\"Sesuatu\" menggangguku."
+    },
+    {
+      "id": 17,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Ehem! Wahai Sancho, kau sudah ketahuan! Ungkapkanlah isi pikiranmu!"
+    },
+    {
+      "id": 18,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Kenapa kamu bicara seperti itu?"
+    },
+    {
+      "id": 19,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Sudah sepatutnya seorang calon Fixer bertutur dengan cara yang selaras dengan kedudukannya."
+    },
+    {
+      "id": 20,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Ah, dan jantungku berdegup dengan penuh tekad setiap kali aku bertutur seperti ini. Oh Sancho, kumohon, mengapa engkau tidak berbicara seperti diriku—"
+    },
+    {
+      "id": 21,
+      "teller": "Bloodfiend Pembangkang",
+      "title": "Relatif",
+      "content": "KEEAAAGGHHH!"
+    },
+    {
+      "id": 22,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Karena itu sangat kekanak-kanakan."
+    },
+    {
+      "id": 23,
+      "model": "가면키호테",
+      "content": "Namun, aku tak bisa tidak mengenang hari itu—saat kita berlari melintasi padang hijau bersama-sama, mengecap kebebasan..."
+    },
+    {
+      "id": 24,
+      "model": "산초",
+      "content": "Anda disergap oleh Bloodfiend yang mematahkan tombak Anda."
+    },
+    {
+      "id": 25,
+      "model": "가면키호테",
+      "content": "Ya. Sebuah tombak... kau telah menciptakanku dari darahmu sendiri."
+    },
+    {
+      "id": 26,
+      "model": "가면키호테",
+      "content": "Itu... sebuah kesalahan. Aku meremehkan lawan-lawanku; suatu kebiasaan yang cukup disayangkan, namun tak bisa kuhilangkan."
+    },
+    {
+      "id": 27,
+      "model": "산초",
+      "content": "Saya ingat pernah meminta Anda untuk berhati-hati terhadap mereka."
+    },
+    {
+      "id": 28,
+      "model": "가면키호테",
+      "content": "Embusan angin yang kuat melontarkan tubuhku ke udara, lalu menghempaskanku ke atas rerumputan..."
+    },
+    {
+      "id": 29,
+      "model": "가면키호테",
+      "content": "... Dan kau bergegas ke sisiku, bukan? Aku ingat wajahmu, napasmu memburu karena cemas."
+    },
+    {
+      "id": 30,
+      "model": "산초",
+      "content": "Saya tidak sampai seputus asa itu."
+    },
+    {
+      "id": 31,
+      "model": "가면키호테",
+      "content": "Saat aku terbaring telentang, terengah-engah menatap langit karena terkejut..."
+    },
+    {
+      "id": 32,
+      "model": "가면키호테",
+      "content": "... Anda muncul dalam pemandangan itu."
+    },
+    {
+      "id": 33,
+      "model": "가면키호테",
+      "content": "Mungkin... momen itulah yang membawa kita pada kemenangan dalam perang tersebut."
+    },
+    {
+      "id": 34,
+      "model": "산초",
+      "content": "Anda sudah yakin akan kemenangan Anda sendiri bahkan sebelum perang dimulai."
+    },
+    {
+      "id": 35,
+      "model": "가면키호테",
+      "content": "Saya jadi bertanya-tanya, mungkinkah itu saat di mana saya mulai berpikir bahwa kita benar-benar bisa berubah."
+    },
+    {
+      "id": 36,
+      "model": "가면키호테",
+      "content": "Melihatmu, yang seumur hidup membenci kegiatan berlari, kini berlari sekuat tenaga hingga terengah-engah menghampiriku..."
+    },
+    {
+      "id": 37,
+      "model": "가면키호테",
+      "content": "... Kupikir mungkin kita semua sedang berubah, sedikit demi sedikit."
+    },
+    {
+      "id": 38,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 39,
+      "place": "Fathoms of Ego – Labirin",
+      "model": "가면키호테",
+      "content": "Namun aku... kita... gagal, Sancho."
+    },
+    {
+      "id": 40,
+      "model": "가면키호테",
+      "content": "Dan segala sesuatu di sekeliling kita... adalah catatan, bukti dari kegagalan-kegagalan kita."
+    },
+    {
+      "id": 41,
+      "model": "가면키호테",
+      "content": "Lihatlah sekeliling sesukamu, Sancho. Pada kehancuran kita ini..."
+    }
+  ]
+}
