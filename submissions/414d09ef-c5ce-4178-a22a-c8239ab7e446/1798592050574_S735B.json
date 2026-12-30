@@ -1,0 +1,346 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Parade Karnaval",
+      "content": "... Puncak acara Parade pasti sudah dekat. Lagunya berganti lagi."
+    },
+    {
+      "id": 1,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend memegang payung.",
+      "content": "♬Dan kita membangunnya♬ ♬Milik kita sendiri♬ (Kerajaan yang bahagia!)"
+    },
+    {
+      "id": 2,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend holding a Parasol",
+      "content": "♬Ucapkan selamat tinggal♬ ♬pada rasa sakit♬(Beristirahatlah dengan tenang, wahai Ayah!)"
+    },
+    {
+      "id": 3,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend holding a Parasol",
+      "content": "♬Mari bersukacita sekarang♬ ♬Di kerajaan penuh sukacita ini♬"
+    },
+    {
+      "id": 4,
+      "model": "돌시부하2",
+      "teller": "Bloodfiend holding a Parasol",
+      "content": "♬Di La Manchaland♬ (Ayo satu, ayo semua!)"
+    },
+    {
+      "id": 5,
+      "model": "단테",
+      "content": "<Apakah dia... Dulcinea...?>"
+    },
+    {
+      "id": 6,
+      "content": "Di bawah payung berwarna ungu yang mencolok, ia berdiri."
+    },
+    {
+      "id": 7,
+      "content": "Dan di bawah kakinya seseorang menggeliat, perlahan sekarat, terjerat dalam tontonan ganjil ini."
+    },
+    {
+      "id": 8,
+      "content": "... Itu Pemburu Bloodfiend yang kita temui di lahan kosong tadi."
+    },
+    {
+      "id": 9,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Bahkan para Pemburu...?"
+    },
+    {
+      "id": 10,
+      "model": "돈키호테",
+      "content": "DENGARKAN!!! Hentikan kejahatanmu saat ini juga!!!"
+    },
+    {
+      "id": 11,
+      "model": "돌시네아",
+      "content": "……."
+    },
+    {
+      "id": 12,
+      "content": "Sang Bloodfiend memimpin parade dengan mengenakan gaun yang indah dan mewah..."
+    },
+    {
+      "id": 13,
+      "content": "... dia diam-diam memperhatikan kami dari balik topengnya, dari bawah payung teduhnya."
+    },
+    {
+      "id": 14,
+      "model": "돌시네아",
+      "content": "Lalu berbicaralah."
+    },
+    {
+      "id": 15,
+      "model": "돌시네아",
+      "content": "Mengapa kita harus berhenti?"
+    },
+    {
+      "id": 16,
+      "model": "돈키호테",
+      "content": "Ini adalah pertanyaan dengan jawaban yang sangat sederhana. Dan jelas."
+    },
+    {
+      "id": 17,
+      "model": "돈키호테",
+      "content": "Karena kejahatanmu itu tidak adil!"
+    },
+    {
+      "id": 18,
+      "model": "돈키호테",
+      "content": "Kami datang untuk menimpakan kehancuran ke atas sarang kejahatan ini, La Manchaland."
+    },
+    {
+      "id": 19,
+      "model": "돈키호테",
+      "content": "Maka, katakanlah dengan terus terang di mana pendirimu berada dan terimalah hukuman yang memang pantas kau terima!"
+    },
+    {
+      "id": 20,
+      "model": "돌시네아",
+      "content": "Jadi begitu."
+    },
+    {
+      "id": 21,
+      "model": "돌시네아",
+      "content": "Jadi, kamu masih memainkan permainan khayalan kekanak-kanakan itu."
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Ini bukan sekadar rekaan! Ini adalah bagian dari petualanganku yang sakral."
+    },
+    {
+      "id": 23,
+      "model": "돌시네아",
+      "content": "Oh, matamu..."
+    },
+    {
+      "id": 24,
+      "model": "돌시네아",
+      "content": "Saya selalu membenci mereka."
+    },
+    {
+      "id": 25,
+      "model": "돌시네아",
+      "content": "Tatapan penuh ketidakpedulian yang angkuh, seolah-olah tidak ada satu pun di hadapanmu yang layak mendapatkan perhatianmu. Seolah-olah dirimu bukanlah bagian dari dunia ini, melainkan sekadar pengamat yang terpisah."
+    },
+    {
+      "id": 26,
+      "model": "돌시네아",
+      "content": "Sudah lama saya bertanya-tanya, kapan kiranya mata Anda akan kembali berbinar begitu hidup..."
+    },
+    {
+      "id": 27,
+      "model": "돌시네아",
+      "content": "... dan sekarang setelah akhirnya aku melihat mereka... ternyata aku masih membenci mereka."
+    },
+    {
+      "id": 28,
+      "model": "돌시네아",
+      "content": "Tetap saja menjijikkan, memuakkan... dan penuh kebencian, terlepas dari segala kilau itu."
+    },
+    {
+      "id": 29,
+      "model": "돌시네아",
+      "content": "... Setiap hari kami berparade dalam sebuah lingkaran, menempuh rute yang persis sama, dengan perasaan yang juga persis sama."
+    },
+    {
+      "id": 30,
+      "model": "돌시네아",
+      "content": "Berharap hari yang baru segera tiba..."
+    },
+    {
+      "id": 31,
+      "model": "돌시네아",
+      "content": "Meskipun Cassetti, yang memerankan Pangeran Parade, telah meninggalkan kita untuk membangun kerajaannya sendiri..."
+    },
+    {
+      "id": 32,
+      "model": "돌시네아",
+      "content": "... seorang Putri yang sendirian semestinya cukup untuk membangunkan para tamu kita."
+    },
+    {
+      "id": 33,
+      "model": "이스마엘",
+      "content": "... Apakah Anda yang menghipnotis orang-orang dengan musik ini?"
+    },
+    {
+      "id": 34,
+      "model": "돌시네아",
+      "content": "Pertanyaan yang keliru. Sebab saya pun sempat terbuai oleh sebuah ilusi."
+    },
+    {
+      "id": 35,
+      "model": "돌시네아",
+      "content": "Semua orang keliru mengira bahwa akulah penguasa parade ini, bahwa akulah yang menentukan arahnya, hanya karena aku berdiri di barisan paling depan."
+    },
+    {
+      "id": 36,
+      "model": "돌시네아",
+      "content": "Karena aku adalah Dulcinea, yang tercantik... yang paling mulia... aku pun diberi peran sebagai Wanita Karnaval."
+    },
+    {
+      "id": 37,
+      "model": "돌시네아",
+      "content": "Saya tidak memimpinnya; saya hanyalah salah satu atraksi lain dalam parade tersebut."
+    },
+    {
+      "id": 38,
+      "model": "료슈",
+      "content": "Hah, sekarang aku mengerti."
+    },
+    {
+      "id": 39,
+      "model": "료슈",
+      "content": "Inilah parade kehancuran, saat mereka saling menggigit dalam lingkaran tak berujung."
+    },
+    {
+      "id": 40,
+      "model": "돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 41,
+      "model": "돌시네아",
+      "content": "Apakah sekarang Anda mengerti?"
+    },
+    {
+      "id": 42,
+      "model": "돌시네아",
+      "content": "La Manchaland adalah tempat kita menghayati kembali awal dan akhir kita."
+    },
+    {
+      "id": 43,
+      "model": "돌시네아",
+      "content": "Sebab konon, taman hiburan tidak memiliki tempat bagi segala sesuatu yang tidak membahagiakan..."
+    },
+    {
+      "id": 44,
+      "model": "돌시네아",
+      "content": "Ditakdirkan untuk terus mengulang awal dan akhir kita tanpa henti—masa-masa saat kita masih bahagia... Saat kita masih... menjadi kita."
+    },
+    {
+      "id": 45,
+      "model": "돌시네아",
+      "content": "Karena hanya saat itulah kenangan kita akan ternoda oleh kebahagiaan."
+    },
+    {
+      "id": 46,
+      "model": "그레고르",
+      "content": "... Para Fixer yang ditugaskan di Area ini... Jadi, mereka semua sudah mati?"
+    },
+    {
+      "id": 47,
+      "model": "혈귀사냥꾼",
+      "content": "Gnnnnhhhh..."
+    },
+    {
+      "id": 48,
+      "model": "로메로다침",
+      "content": "... Hah... ha... lucu, ya? Fixer lain yang ditugaskan di Area yang sama dengan kita... malah menusuk kita dari belakang..."
+    },
+    {
+      "id": 49,
+      "model": "로메로다침",
+      "content": "...dan mencelakai... kita semua."
+    },
+    {
+      "id": 50,
+      "model": "로메로다침",
+      "content": "Betapa... menyedihkan... Segala gaya-gayaan itu... hanya untuk berakhir mati di sini... akibat tusukan pisau di punggungku..."
+    },
+    {
+      "id": 51,
+      "model": "돌시네아",
+      "content": "Mati? Tidak, mereka hanya bergabung dalam Parade. Sebab mereka tidak layak untuk menjadi bagian dari akhir kita."
+    },
+    {
+      "id": 52,
+      "model": "돌시네아",
+      "content": "Manusia, yang dilahap dan didorong oleh kebencian, tidak lagi mencari perbaikan ataupun kebahagiaan."
+    },
+    {
+      "id": 53,
+      "model": "돌시네아",
+      "content": "Tanpa tujuan atau arah lain dalam hidup selain membantai sebanyak mungkin dari kita."
+    },
+    {
+      "id": 54,
+      "model": "돌시네아",
+      "content": "Begitu mengerikan, namun begitu menyedihkan."
+    },
+    {
+      "id": 55,
+      "model": "돌시네아",
+      "content": "Kami hanya ingin menghidupkan kembali kenangan kami."
+    },
+    {
+      "id": 56,
+      "model": "돈키호테",
+      "content": "Aku hampir tidak bisa menahan rasa jijikku terhadap alasan-alasanmu."
+    },
+    {
+      "id": 57,
+      "content": "Don Quixote dengan suara lantang menyela pikiran muram Dulcinea."
+    },
+    {
+      "id": 58,
+      "model": "돈키호테",
+      "content": "Kita tidak perlu terjebak dalam perdebatan mengenai kelayakan untuk menjatuhkan hukuman yang memang pantas kau terima!"
+    },
+    {
+      "id": 59,
+      "model": "돈키호테",
+      "content": "Kaum Bloodfiend! Konon kabarnya, golongan kalian membantai manusia dan melakukan segala macam tindakan amoral yang keji dan bejat, hanya demi setetes darah."
+    },
+    {
+      "id": 60,
+      "model": "돈키호테",
+      "content": "Hanya itukah masalahnya? Hanya karena alasan yang begitu sepele?"
+    },
+    {
+      "id": 61,
+      "model": "돈키호테",
+      "content": "Untuk sesuatu yang begitu kekanak-kanakan, begitu tidak berarti dan sepele?"
+    },
+    {
+      "id": 62,
+      "model": "돈키호테",
+      "content": "Beraninya kau hendak merampas hak manusia untuk hidup, hanya demi kerakusan yang sepele itu!"
+    },
+    {
+      "id": 63,
+      "content": "Dulcinea tetap diam."
+    },
+    {
+      "id": 64,
+      "content": "Dia memalingkan muka ke kejauhan, menatap ke masa lampau yang jauh, lalu memejamkan matanya."
+    },
+    {
+      "id": 65,
+      "model": "돌시네아",
+      "content": "Setelah saya merenungkannya, mungkin perasaan saya terhadap Anda ini adalah rasa iri."
+    },
+    {
+      "id": 66,
+      "model": "돌시네아",
+      "content": "Kamu memiliki segalanya yang selama ini kami inginkan... hanya karena mengklaim nama itu sebagai milikmu."
+    },
+    {
+      "id": 67,
+      "model": "돌시네아",
+      "content": "Mata yang berbinar dan polos itu."
+    },
+    {
+      "id": 68,
+      "model": "돌시네아",
+      "content": "Saya masih membenci mereka."
+    }
+  ]
+}
