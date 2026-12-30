@@ -1,0 +1,1140 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Parade Karnaval",
+      "model": "돈키호테",
+      "content": "Jawab aku sekarang! Apa sebenarnya yang kauklaim aku miliki?"
+    },
+    {
+      "id": 1,
+      "model": "돈키호테",
+      "content": "Seberapa besar bobot namaku?! Katakan!!"
+    },
+    {
+      "id": 2,
+      "model": "돈키호테",
+      "content": "Di mana— Bagaimana— Di mana kau..."
+    },
+    {
+      "id": 3,
+      "model": "돌시네아다침",
+      "content": "... Segalanya. Segala hal yang kami, para Bloodfiend di wilayah ini, inginkan."
+    },
+    {
+      "id": 4,
+      "model": "돌시네아다침",
+      "content": "Hidup dalam ketidaktahuan akan kebenaran bahwa kita sebenarnya hanya berputar-putar di tempat, bukannya melangkah maju menuju apa yang terbentang di depan..."
+    },
+    {
+      "id": 5,
+      "model": "돌시네아다침",
+      "content": "Sesuatu yang kita semua dambakan namun tidak kita miliki, padahal Anda memilikinya..."
+    },
+    {
+      "id": 6,
+      "model": "산손",
+      "content": "Pelupaan."
+    },
+    {
+      "id": 7,
+      "model": "산손",
+      "content": "Sesuatu yang sangat didambakan oleh semua orang yang tersesat di Area ini."
+    },
+    {
+      "id": 8,
+      "model": "산손",
+      "content": "Hak istimewa untuk melarikan diri dari segalanya. Dari hasrat, dari rasa malu."
+    },
+    {
+      "id": 9,
+      "model": "산손",
+      "content": "Anugerah berupa kelupaan, kepolosan, serta kenaifan untuk bertahan dan menjalani hari berikutnya."
+    },
+    {
+      "id": 10,
+      "model": "히스클리프",
+      "content": "Tidak, jangan lagi...!"
+    },
+    {
+      "id": 11,
+      "model": "돈키호테",
+      "content": "…!"
+    },
+    {
+      "id": 12,
+      "model": "산손",
+      "content": "Kupikir sudah saatnya kau merindukanku."
+    },
+    {
+      "id": 13,
+      "model": "산손",
+      "content": "Sudah saatnya Anda menceritakan kisah itu kepada kami, bukan?"
+    },
+    {
+      "id": 14,
+      "model": "산손",
+      "content": "Ceritakan kepada kami bagaimana petualangan agung itu berakhir, petualangan yang membuatmu meninggalkan kami semua."
+    },
+    {
+      "id": 15,
+      "model": "이스마엘",
+      "content": "Apa...?"
+    },
+    {
+      "id": 16,
+      "model": "산손",
+      "content": "Terus berpacu, dan terus berpacu..."
+    },
+    {
+      "id": 17,
+      "model": "산손",
+      "content": "Seperti biasa, Rocinante terus berlari dengan riang dan penuh semangat, membawa Anda di atas pelananya..."
+    },
+    {
+      "id": 18,
+      "model": "로메로다침",
+      "content": "... Ayo... mati saja!"
+    },
+    {
+      "id": 19,
+      "model": "로메로다침",
+      "content": "Hngh..."
+    },
+    {
+      "id": 20,
+      "model": "산손",
+      "content": "... sembari membiarkan kita perlahan menemui ajal dalam kematian yang sangat menyakitkan. Persis seperti jiwa malang ini."
+    },
+    {
+      "id": 21,
+      "model": "돈키호테",
+      "content": "... Cukup."
+    },
+    {
+      "id": 22,
+      "model": "돈키호테",
+      "content": "Tolong... Cukup..."
+    },
+    {
+      "id": 23,
+      "model": "돈키호테",
+      "content": "Kekuatanmu pastilah melampaui kekuatanku; karena itulah hamba terbelenggu oleh sihirmu. Ya..."
+    },
+    {
+      "id": 24,
+      "model": "돈키호테",
+      "content": "Karena itu, Hamba sungguh memohon kepadamu. Hamba tak punya pilihan selain memohon, sebab Hamba tak bisa mengubah lidah Hamba menjadi tombak tajam untuk menusukmu...!"
+    },
+    {
+      "id": 25,
+      "model": "돈키호테",
+      "content": "Hamba akan berdoa kepadamu, meringkuk dan bersujud di hadapanmu... agar kau menghentikan kejahatan ini!"
+    },
+    {
+      "id": 26,
+      "model": "산손",
+      "content": "Nah, mengapa harus berhenti sekarang? Bukankah Anda senang sekali berbagi kisah petualangan Anda dengan semua orang? Bukankah ini justru hal yang selama ini Anda idamkan?"
+    },
+    {
+      "id": 27,
+      "model": "산손",
+      "content": "Di hadapan Anda terdapat audiens yang begitu terpikat, menyimak kisah Anda dengan perhatian yang lebih saksama daripada sebelumnya. Anda tidak akan mendapatkan kesempatan lain seperti ini."
+    },
+    {
+      "id": 28,
+      "model": "돈키호테",
+      "content": "... Aku tidak mau. Tidak lagi."
+    },
+    {
+      "id": 29,
+      "model": "산손",
+      "content": "Tapi kamu akan melakukannya."
+    },
+    {
+      "id": 30,
+      "model": "산손",
+      "content": "Anda akan menceritakan kisah Anda."
+    },
+    {
+      "id": 31,
+      "model": "산손",
+      "content": "Karena itulah peranmu dalam drama ini."
+    },
+    {
+      "id": 32,
+      "place": "Di Tempat yang Takkan Dijamah Siapa Pun",
+      "model": "산손",
+      "content": "Maka engkau, Rocinante, dan sang Ksatria Rembulan Putih memulai petualangan terakhir kalian. Atau, mungkin lebih tepat jika dikatakan bahwa... kalian melarikan diri."
+    },
+    {
+      "id": 33,
+      "model": "기사싱클",
+      "content": "Kita melihat begitu banyak sungai dalam perjalanan ke sini, bukan?"
+    },
+    {
+      "id": 34,
+      "model": "기사돈키",
+      "content": "Semua sungai ini... ternyata selama ini berada di bawah Kota?"
+    },
+    {
+      "id": 35,
+      "model": "기사싱클",
+      "content": "Konon, ketika sebuah pohon yang sedang mekar—yang sejak berupa tunas telah direndam dan dirawat oleh air dari berbagai sungai—berbunga, ia pun dianugerahi suatu kekuatan istimewa."
+    },
+    {
+      "id": 36,
+      "model": "기사싱클",
+      "content": "Saya bahkan tidak bisa membayangkan kekuatan apa yang mungkin dimiliki oleh pohon yang lahir dari sungai tersebut."
+    },
+    {
+      "id": 37,
+      "model": "기사돈키",
+      "content": "Katakanlah, sungai manakah yang sedang kita cari?"
+    },
+    {
+      "id": 38,
+      "model": "기사싱클",
+      "content": "Nah, tidak satu pun sungai yang kita lewati adalah sungai yang kita cari."
+    },
+    {
+      "id": 39,
+      "model": "기사돈키",
+      "content": "... Kalau begitu, yang ini juga bukan?"
+    },
+    {
+      "id": 40,
+      "model": "기사싱클",
+      "content": "Sayangnya, tidak. Mungkin kita harus mencari sungai yang mengalir lebih dalam lagi ke dalam jurang."
+    },
+    {
+      "id": 41,
+      "model": "기사싱클",
+      "content": "Bagian terdalam dari Reruntuhan ini memang berbahaya, bahkan bagi seseorang yang pernah menjelajah ke sini sebelumnya. Tempat ini benar-benar membuatmu kewalahan, bukan?"
+    },
+    {
+      "id": 42,
+      "model": "기사돈키",
+      "content": "... Sungai apa ini...?"
+    },
+    {
+      "id": 43,
+      "model": "기사싱클",
+      "content": "Siapa pun yang meminum air dari sungai ini akan dianugerahi penglihatan tentang... masa depan yang pasti. Air ini menghadirkan bayangan akan apa yang akan terjadi, namun sekaligus membutakan peminumnya terhadap segala hal selain masa depan tersebut, hingga akhirnya menjerumuskan mereka ke dalam kegilaan."
+    },
+    {
+      "id": 44,
+      "model": "기사싱클",
+      "content": "Dan bagi si peminum, hanya satu masa depan yang tersisa: bayangan akan kegilaannya sendiri."
+    },
+    {
+      "id": 45,
+      "model": "기사싱클",
+      "content": "Saya menyebutnya ‘Sungai Mirae-mirae’... atau Sungai Masa Depan-Masa Depan. Mungkin dahulu sungai ini pernah memiliki nama, tetapi nama inilah yang saya berikan kepadanya."
+    },
+    {
+      "id": 46,
+      "model": "기사돈키",
+      "content": "Sungguh sebuah ironi, kalau begitu."
+    },
+    {
+      "id": 47,
+      "model": "기사싱클",
+      "content": "Meskipun tidak akan memperlihatkan momen persis yang ingin Anda lihat, Anda bisa menatap ke dalam sungai untuk mendapatkan sekilas gambaran tentang suatu momen di masa depan. Hal ini mungkin terasa cukup membingungkan, tetapi... apakah Anda tetap ingin mencobanya?"
+    },
+    {
+      "id": 48,
+      "model": "기사돈키",
+      "content": "Sebenarnya Hamba tidak ingin berada begitu dekat dengan perairan, tetapi... akan kulakukan juga."
+    },
+    {
+      "id": 49,
+      "model": "기사싱클",
+      "content": "Apa yang Anda lihat?"
+    },
+    {
+      "id": 50,
+      "model": "기사돈키",
+      "content": "Rantai... sebuah gerbang besar... dan... sebuah penunjuk waktu... Sebuah penunjuk waktu yang menyala...? Dan... sebuah janji..."
+    },
+    {
+      "id": 51,
+      "model": "기사돈키",
+      "content": "Memang seperti yang kau katakan. Hamba telah melihat berbagai penglihatan, namun Hamba gagal memahami makna di balik setiap penglihatan itu."
+    },
+    {
+      "id": 52,
+      "model": "기사싱클",
+      "content": "Benar. Anda tidak akan pernah mendapatkan gambaran yang jelas kecuali Anda sendiri yang mencicipi airnya."
+    },
+    {
+      "id": 53,
+      "model": "기사싱클",
+      "content": "Namun, jika kau memang telah melihat jam itu... serta penglihatan tentang suatu janji...? Hm. Mungkin ini ada kaitannya dengan janji yang kau buat dengannya."
+    },
+    {
+      "id": 54,
+      "model": "기사돈키",
+      "content": "Jam penunjuk waktu yang dijanjikan itu, apakah..."
+    },
+    {
+      "id": 55,
+      "model": "산손",
+      "content": "Setelah melalui berbagai cobaan yang teramat berat, Anda tiba di tempat yang selama ini begitu gigih Anda cari."
+    },
+    {
+      "id": 56,
+      "model": "산손",
+      "content": "Dan di sini, kita kembali ke bab paling awal dari kisah ini."
+    },
+    {
+      "id": 57,
+      "model": "기사돈키",
+      "content": "Ini...?"
+    },
+    {
+      "id": 58,
+      "model": "산손",
+      "content": "Sungai Kelupaan."
+    },
+    {
+      "id": 59,
+      "place": "Lethe, Sungai Kelupaan.",
+      "model": "오티스",
+      "content": "Lethe..."
+    },
+    {
+      "id": 60,
+      "model": "가시춘",
+      "title": "???",
+      "content": "…!"
+    },
+    {
+      "id": 61,
+      "model": "산손",
+      "content": "Demikianlah sabda Ksatria Rembulan Putih."
+    },
+    {
+      "id": 62,
+      "model": "기사싱클",
+      "content": "Apakah Anda yakin?"
+    },
+    {
+      "id": 63,
+      "model": "기사싱클",
+      "content": "Minumlah dari sumur ini, maka kehidupan yang telah kaujalani selama ini akan sirna."
+    },
+    {
+      "id": 64,
+      "model": "기사싱클",
+      "content": "Semuanya, lenyap dalam sekali teguk."
+    },
+    {
+      "id": 65,
+      "model": "산손",
+      "content": "Anda menelan ludah secara refleks."
+    },
+    {
+      "id": 66,
+      "model": "기사돈키",
+      "content": "……."
+    },
+    {
+      "id": 67,
+      "model": "기사돈키",
+      "content": "Saya telah... memutuskan."
+    },
+    {
+      "id": 68,
+      "model": "기사싱클",
+      "content": "Akankah Anda menjawab saya, seandainya saya menanyakan alasannya?"
+    },
+    {
+      "id": 69,
+      "model": "기사돈키",
+      "content": "Hamba masih melihatnya, menembus kegelapan kelopak mataku."
+    },
+    {
+      "id": 70,
+      "model": "기사돈키",
+      "content": "Hamba melihat bayangan hari itu. Jeritan dan teriakan, bau anyir darah, ..."
+    },
+    {
+      "id": 71,
+      "model": "기사돈키",
+      "content": "……."
+    },
+    {
+      "id": 72,
+      "model": "기사돈키",
+      "content": "Semakin sering aku mengenang, semakin aku merasa diriku retak dan runtuh layaknya istana pasir."
+    },
+    {
+      "id": 73,
+      "model": "기사돈키",
+      "content": "Maka, aku ingin melupakan segala yang telah terjadi dan terlelap dalam tidur yang dalam."
+    },
+    {
+      "id": 74,
+      "model": "기사돈키",
+      "content": "Sebab saat aku tidur, tidak akan ada rasa takut, harapan, penderitaan, maupun kemuliaan."
+    },
+    {
+      "id": 75,
+      "model": "기사싱클",
+      "content": "Namun, ada sisi yang kurang menyenangkan dari tidur, bukan? Yaitu..."
+    },
+    {
+      "id": 76,
+      "model": "기사돈키",
+      "content": "Ya. Hal itu sangat mirip dengan kematian. Namun, ada perbedaan-perbedaan penting yang membuatnya lain."
+    },
+    {
+      "id": 77,
+      "model": "기사싱클",
+      "content": "Kamu ingin bermimpi."
+    },
+    {
+      "id": 78,
+      "model": "기사돈키",
+      "content": "Demi kata-kata yang membuat kita meninggalkan segalanya, namun pada akhirnya justru membelenggu kita... aku rindu untuk melanjutkan mimpi yang selama ini hanya kusaksikan dari kejauhan."
+    },
+    {
+      "id": 79,
+      "model": "기사싱클",
+      "content": "Kalau begitu..."
+    },
+    {
+      "id": 80,
+      "model": "기사싱클",
+      "content": "... tidak ada cara lain bagiku untuk membantumu, ya?"
+    },
+    {
+      "id": 81,
+      "model": "산손",
+      "content": "Nama teman ini..."
+    },
+    {
+      "id": 82,
+      "model": "기사싱클",
+      "content": "Lalu... sebelum kelupaan merenggut namaku darimu, izinkan aku memperkenalkan diri untuk terakhir kalinya."
+    },
+    {
+      "id": 83,
+      "model": "기사싱클",
+      "content": "Akulah pencari bunga, seorang pengembara, penjelajah yang melintasi Kota dan Reruntuhan."
+    },
+    {
+      "id": 84,
+      "model": "기사싱클",
+      "content": "Akulah yang menorehkan titik akhir pada petualangan seumur hidup yang tak terlupakan bersamamu ini."
+    },
+    {
+      "id": 85,
+      "model": "기사싱클",
+      "content": "Namaku Bari, Ksatria Rembulan Putih."
+    },
+    {
+      "id": 86,
+      "model": "기사싱클",
+      "content": "Kini aku akan pergi, dan kembali melanjutkan pencarianku akan sungai itu serta bunga yang lahir dari airnya. Seperti yang selalu kulakukan."
+    },
+    {
+      "id": 87,
+      "model": "기사돈키",
+      "content": "... Bahkan seandainya aku meminum air sungai ini... apakah kau tetap akan menceritakan kisah-kisah tentang para Fixer kepadaku?"
+    },
+    {
+      "id": 88,
+      "model": "기사싱클",
+      "content": "... Saya mungkin cukup sering melewati area ini dalam perjalanan saya."
+    },
+    {
+      "id": 89,
+      "model": "기사싱클",
+      "content": "Setiap ada kesempatan, saya akan meninggalkan buku atau suatu barang. Benda-benda yang mungkin bisa membantu Anda."
+    },
+    {
+      "id": 90,
+      "model": "기사돈키",
+      "content": "... Terima kasih."
+    },
+    {
+      "id": 91,
+      "model": "산손",
+      "content": "Maka, Anda mencondongkan tubuh ke arah sungai untuk meminum airnya."
+    },
+    {
+      "id": 92,
+      "model": "산손",
+      "content": "Betapapun gagah beraninya Don Quixote sebagai seorang ksatria, ia tidak bisa menahan diri untuk gemetar karena diliputi rasa takut yang luar biasa dan firasat buruk."
+    },
+    {
+      "id": 93,
+      "model": "기사돈키",
+      "content": "Aku... tidak. Tidak mungkin aku membiarkan rasa takut seperti itu menyentuhku. Aku, yang telah menulis begitu banyak kisah tentang petualangan yang berani..."
+    },
+    {
+      "id": 94,
+      "model": "산손",
+      "content": "Yah, setiap kisah tentu butuh alur menanjak dan klimaks, bukan? Pasang surut itulah yang membuat segalanya tetap menarik."
+    },
+    {
+      "id": 95,
+      "model": "기사돈키",
+      "content": "Hgh, nngh...!"
+    },
+    {
+      "id": 96,
+      "content": "Sansón mengabaikan perjuangan Don Quixote dan terus melanjutkan kisahnya dengan cepat, seolah-olah sedang merapal mantra."
+    },
+    {
+      "id": 97,
+      "model": "산손",
+      "content": "Ketakutan kita yang lazim dan purba terhadap air yang mengalir. Tubuhmu gemetar, bulu kuduk berdiri di sekujur dirimu, sementara jiwamu—kesadaranmu sendiri—dengan keras menolak untuk mendekati permukaan air yang beriak itu. Darah kita, yang lebih kental daripada air, beredar ke seluruh tubuhmu dengan kecepatan yang tidak wajar, sementara jantungmu mulai berdegup kencang layaknya jantung seekor binatang yang mengidap rabies."
+    },
+    {
+      "id": 98,
+      "model": "산손",
+      "content": "Namun, Anda harus menaklukkan ketakutan itu. Anda memang harus melakukannya."
+    },
+    {
+      "id": 99,
+      "model": "산손",
+      "content": "Sesaat sebelum Anda meneguk air sungai itu, sebuah pikiran melintas di benak Anda: bahwa melanjutkan petualangan ini tidaklah bermakna."
+    },
+    {
+      "id": 100,
+      "model": "산손",
+      "content": "Begitulah cara Anda turun dari Rocinante."
+    },
+    {
+      "id": 101,
+      "model": "산손",
+      "content": "Rocinante, yang hanya dipinjam dari pemilik aslinya."
+    },
+    {
+      "id": 102,
+      "content": "Don Quixote menunduk ke arah Rocinante."
+    },
+    {
+      "id": 103,
+      "content": "Aku... setidaknya Faust dan aku tahu apa yang ingin dicapai oleh mantra Sansón."
+    },
+    {
+      "id": 104,
+      "content": "Dia berusaha menarik keluar ingatan-ingatannya dari Sungai Kelupaan..."
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<Don Quixote! Tidak, jangan...!>"
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<Faust! Lakukan sesu—>"
+    },
+    {
+      "id": 107,
+      "model": "파우스트",
+      "content": "... Tidak ada yang bisa dilakukan."
+    },
+    {
+      "id": 108,
+      "model": "파우스트",
+      "content": "Alur ini memang sudah ditakdirkan."
+    },
+    {
+      "id": 109,
+      "model": "히스클리프",
+      "content": "Ada apa... ada apa ini? Kalian berdua tiba-tiba tampak serius sekali."
+    },
+    {
+      "id": 110,
+      "model": "이스마엘",
+      "content": "Tunggu. Jika kita menghubungkan semua kisah ini menjadi satu, maka..."
+    },
+    {
+      "id": 111,
+      "model": "이스마엘",
+      "content": "Tidak mungkin, jangan-jangan dia...?"
+    },
+    {
+      "id": 112,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Tidak. Itu tidak mungkin."
+    },
+    {
+      "id": 113,
+      "model": "홍루",
+      "content": "Apakah ada sesuatu yang kau ketahui, Xichun? Bisakah kau memberitahuku tentang hal itu?"
+    },
+    {
+      "id": 114,
+      "model": "가시춘",
+      "title": "???",
+      "content": "Jangan terlalu bersemangat. Mungkin aku salah. Tapi..."
+    },
+    {
+      "id": 115,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... jika prediksi mengerikan ini ternyata benar, maka Anda akan mengetahuinya, bahkan jika Anda tidak menginginkannya."
+    },
+    {
+      "id": 116,
+      "model": "가시춘",
+      "title": "???",
+      "content": "... Setidaknya, saya akan memuji keberanianmu."
+    },
+    {
+      "id": 117,
+      "place": "Parade Karnaval",
+      "content": "Tulang punggung Don Quixote perlahan membungkuk ke depan."
+    },
+    {
+      "id": 118,
+      "content": "Hal ini tidak bisa dihentikan. Ia pun tidak berusaha menghentikannya. Don Quixote bergerak seolah memang sudah ditakdirkan demikian, seolah semua ini hanyalah bagiannya dalam sebuah sandiwara."
+    },
+    {
+      "id": 119,
+      "content": "Sejenak, ia tampak tenang, bahkan berani. Layaknya seorang ksatria yang untuk sementara turun dari kuda kesayangannya."
+    },
+    {
+      "id": 120,
+      "content": "Namun begitu ia turun, begitu ingatan-ingatan yang terpendam itu kembali..."
+    },
+    {
+      "id": 121,
+      "content": "Para Sinner akan berhadapan langsung dengan cahaya merah yang terpancar dari matanya dan bau amis darah beraroma logam yang menyelimutinya."
+    },
+    {
+      "id": 122,
+      "content": "Begitu kebenarannya terungkap, kami... para Sinner... takkan pernah bisa memandangnya dengan cara yang sama lagi."
+    },
+    {
+      "id": 123,
+      "model": "로쟈",
+      "content": "Dante...?"
+    },
+    {
+      "id": 124,
+      "model": "이상",
+      "content": "... Ini pasti ada kaitannya dengan sepatu lari miliknya yang sudah usang..."
+    },
+    {
+      "id": 125,
+      "content": "Hal yang selama ini kutakutkan sejak insiden di kereta WARP, ketakutan yang terus mencakar-cakar benakku dengan begitu hebat..."
+    },
+    {
+      "id": 126,
+      "content": "Ketakutan bahwa ikatan di antara para Sinner akan terputus secara permanen."
+    },
+    {
+      "id": 127,
+      "content": "Akankah semua orang dapat menerima tipuan ini, meskipun mungkin terjadi secara tidak sengaja?"
+    },
+    {
+      "id": 128,
+      "content": "Bahkan jika kita berhasil bertahan hidup, apakah dia bisa kembali seperti sedia kala, menjadi salah satu dari kita, para Sinner?"
+    },
+    {
+      "id": 129,
+      "content": "Akan tampak seperti apa aku di mata mereka? Aku, yang dengan sengaja menyembunyikan kebenaran dari mereka? Sanggupkah aku benar-benar menghadapi Don Quixote ini, padahal terakhir kali aku gemetar karena ketakutan yang begitu hebat?"
+    },
+    {
+      "id": 130,
+      "content": "... Namun..."
+    },
+    {
+      "id": 131,
+      "content": "Seolah hendak melenyapkan segala pikiran yang berkecamuk di kepalaku..."
+    },
+    {
+      "id": 132,
+      "content": "Don Quixote melepaskan Rocinante..."
+    },
+    {
+      "id": 133,
+      "content": "dan membiarkan kaki telanjangnya menyentuh tanah yang dingin."
+    },
+    {
+      "id": 134,
+      "content": "Tiba-tiba, bayangan masa lalu Don Quixote mulai membanjiri diriku—mentah dan tanpa filter."
+    },
+    {
+      "id": 135,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Pergilah... karena kau harus tetap hidup. Karena kau harus tetap hidup dan meneruskan kisahku."
+    },
+    {
+      "id": 136,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Tapi aku... ... Aku tidak bisa hidup di antara manusia. Aku tidak bisa..."
+    },
+    {
+      "id": 137,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Apakah kau lupa? Dengan Rocinante-ku, tidak ada tempat yang tak bisa kau jangkau."
+    },
+    {
+      "id": 138,
+      "place": "???",
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Rocinante, hentikan! Berhenti berjalan, TIDAK!!!"
+    },
+    {
+      "id": 139,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Aku tidak mau pergi, tidak mau! Mengapa kau menolak untuk mematuhi perintahku...?"
+    },
+    {
+      "id": 140,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Tolong, kumohon! Aku tidak mau petualangan, hentikan! Tolong!"
+    },
+    {
+      "id": 141,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Kumohon, Rocinante..."
+    },
+    {
+      "id": 142,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Jangan bawa aku pergi dari sini..."
+    },
+    {
+      "id": 143,
+      "model": "달기사실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Di The City, terdapat tempat-tempat yang disebut 'taman hiburan'."
+    },
+    {
+      "id": 144,
+      "model": "달기사실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Semua orang merasa bahagia di taman hiburan, hanya dengan berada di sana."
+    },
+    {
+      "id": 145,
+      "model": "달기사실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Hal itu cukup untuk membuat semua orang menari, bernyanyi, dan tertawa."
+    },
+    {
+      "id": 146,
+      "model": "달기사실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Tidak ada perang. Tidak ada perselisihan dalam bentuk apa pun..."
+    },
+    {
+      "id": 147,
+      "place": "Parade Karnaval",
+      "content": "Cairan merah menggenang di mata Don Quixote, persis seperti yang terjadi di kereta dulu. Warna merah darah yang sangat kutakuti, sepasang mata yang tak pernah kuharapkan untuk kulihat lagi."
+    },
+    {
+      "id": 148,
+      "model": "맨발돈키호테",
+      "content": "……."
+    },
+    {
+      "id": 149,
+      "content": "Dia menarik napas dalam-dalam, lalu mengembuskannya."
+    },
+    {
+      "id": 150,
+      "content": "Seolah-olah dia sudah lama sekali tidak bernapas."
+    },
+    {
+      "id": 151,
+      "content": "Dia berbalik dan menatap—bukan, menatap *ke bawah* ke arah Bloodfiend yang mengelilingi kami."
+    },
+    {
+      "id": 152,
+      "content": "Tercermin di matanya hal-hal yang jauh lebih rendah darinya."
+    },
+    {
+      "id": 153,
+      "model": "돌시네아다침",
+      "content": "... Nah, itu dia."
+    },
+    {
+      "id": 154,
+      "model": "돌시네아다침",
+      "content": "Akhirnya, persiapan untuk Karnaval... suasana-suasananya... telah selesai."
+    },
+    {
+      "id": 155,
+      "model": "돌시네아다침",
+      "content": "Aku ingat mata itu... mata yang menatapku saat kau dengan begitu kejam menghancurkan kami. Tanpa secuil pun rasa sesal atau bersalah."
+    },
+    {
+      "id": 156,
+      "model": "돌시네아다침",
+      "content": "Bravo. Kini semua jalan telah terbuka."
+    },
+    {
+      "id": 157,
+      "model": "돌시네아다침",
+      "content": "Parade itu akhirnya selesai."
+    },
+    {
+      "id": 158,
+      "place": "???",
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Sancho, aku telah mengambil keputusan."
+    },
+    {
+      "id": 159,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Ada apa sekarang?"
+    },
+    {
+      "id": 160,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Aku akan menjadi *Fixer* terbaik di Kota ini."
+    },
+    {
+      "id": 161,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Aku akan melindungi yang lemah dan menghukum yang jahat."
+    },
+    {
+      "id": 162,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Menurut kabar yang saya dengar, penduduk Kota membentuk kelompok-kelompok yang disebut 'Asosiasi' karena adanya kebutuhan."
+    },
+    {
+      "id": 163,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Apa kamu dapat ide ini dari si Ksatria Rembulan atau siapa pun itu?"
+    },
+    {
+      "id": 164,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Sudah kubilang sekarang, tujuan barumu itu bakal gagal total dalam waktu kurang dari tiga hari. Berhentilah mencari masalah dan tetaplah di tempatmu."
+    },
+    {
+      "id": 165,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Ingat kegemaran sesaatmu yang terakhir... apa ya namanya? Merajut? Menyulam? Itu cuma bertahan dua hari sebelum akhirnya kamu bosan. Padahal, sebelumnya kamu sudah menyuruh kami mencari berbagai macam benang berkualitas tinggi demi proyek kegemaran kecil-kecilanmu itu."
+    },
+    {
+      "id": 166,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Diamlah, Sancho. Kau terus saja menghalangi hasratku dengan teguran-teguranmu. Sampai di titik ini, aku jadi sulit menentukan siapa di antara kita yang sebenarnya merupakan Kindred dengan kedudukan lebih tinggi."
+    },
+    {
+      "id": 167,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Iya, tapi toh kamu selalu melakukan apa pun yang ingin kamu lakukan."
+    },
+    {
+      "id": 168,
+      "place": -1,
+      "model": "싱클레어",
+      "content": "Don Quixote...?"
+    },
+    {
+      "id": 169,
+      "model": "싱클레어",
+      "content": "D-dia itu Don Quixote, kan...?"
+    },
+    {
+      "id": 170,
+      "model": "로쟈",
+      "content": "Mau ke mana dia sendirian...?"
+    },
+    {
+      "id": 171,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Apakah dia akan datang hari ini? Lagi?"
+    },
+    {
+      "id": 172,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Sudah saatnya Anda mengakhiri persaingan ini, bukan? Atau... Hm. Saya khawatir saat itu mungkin sudah lama berlalu."
+    },
+    {
+      "id": 173,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Ck, memang benar. Tapi... belakangan ini ada sesuatu yang terpikir olehku."
+    },
+    {
+      "id": 174,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Mengapa penting apakah seseorang menang atau kalah?"
+    },
+    {
+      "id": 175,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Yang terpenting adalah aku harus mendengar kelanjutan kisahnya. Beraninya manusia itu memotong ceritanya tepat di bagian puncak!"
+    },
+    {
+      "id": 176,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Aku... tidak punya apa-apa. Aku tidak tahu kenapa kau terus membiarkan manusia itu masuk ke sini jika kau bahkan tidak berniat untuk bertarung."
+    },
+    {
+      "id": 177,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Namun, Sancho... terlepas dari segala kata-kata teguranmu yang bernada tidak setuju itu..."
+    },
+    {
+      "id": 178,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Jangan kira aku tidak sadar kalau kau terus-menerus memasang telinga ke arah kami. Terutama pada bagian saat seorang *Fixer* dari Asosiasi Hana bertemu dengan monster yang menuntut bayaran berupa satu kue beras di jalan perbukitan yang berkelok itu..."
+    },
+    {
+      "id": 179,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Sa-saya sama sekali tidak melakukannya."
+    },
+    {
+      "id": 180,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Tentu saja Anda melakukannya. Ah, ngomong-ngomong soal itu... menurut Anda, apakah Asosiasi Hana pada akhirnya akan keluar sebagai pemenang?"
+    },
+    {
+      "id": 181,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Tidak. Saya percaya bahwa Sang Pemecah Masalah yang berasal dari 'Zwei' ini akan melampaui—"
+    },
+    {
+      "id": 182,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "... Ah."
+    },
+    {
+      "id": 183,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Contohnya."
+    },
+    {
+      "id": 184,
+      "place": "Parade Karnaval",
+      "model": "단테",
+      "content": "<Don Quixote!>"
+    },
+    {
+      "id": 185,
+      "content": "Nama yang kini terasa begitu asing. Bunyi detak jamku. Keduanya tak mampu menghentikan Don Quixote."
+    },
+    {
+      "id": 186,
+      "place": "???",
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Namun, katakanlah, bagaimana caranya Anda sendiri bisa menjadi seorang *Fixer*?"
+    },
+    {
+      "id": 187,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "'Fixer' hanyalah sebuah konsep yang diciptakan oleh manusia."
+    },
+    {
+      "id": 188,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Mereka akan mencoba memburu kita begitu kita berada di dekat mereka."
+    },
+    {
+      "id": 189,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Mungkin. Setidaknya untuk saat ini."
+    },
+    {
+      "id": 190,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Namun, aku memohon kepadamu untuk berpikir, Sancho. Jangan sampai detail-detail kecil membuatmu kehilangan pandangan akan gambaran besarnya. Jika kita mulai merintis jalan menuju perdamaian sekarang, maka..."
+    },
+    {
+      "id": 191,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "... suatu hari nanti, kita akan mendapati diri kita hidup berdampingan dengan manusia, bergandengan tangan."
+    },
+    {
+      "id": 192,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Dan aku akan menjadi Bloodfiend pertama yang pernah ada yang menjadi seorang Fixer. Bukankah itu gagasan yang sungguh luar biasa?"
+    },
+    {
+      "id": 193,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Mungkin mereka bahkan akan membuat 'klub penggemar' ini untuk menghormatiku."
+    },
+    {
+      "id": 194,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Tentu saja, mungkin hanya dalam mimpi besarmu yang kelewat muluk itu."
+    },
+    {
+      "id": 195,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Namun, memang begitulah seharusnya sebuah mimpi. Sangat megah, hingga terasa tidak masuk akal."
+    },
+    {
+      "id": 196
+    },
+    {
+      "id": 197
+    },
+    {
+      "id": 198
+    },
+    {
+      "id": 199
+    },
+    {
+      "id": 200,
+      "model": "실루엣돈키호테",
+      "teller": "Sancho",
+      "title": "???",
+      "content": "……."
+    },
+    {
+      "id": 201,
+      "model": "돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "…!"
+    },
+    {
+      "id": 202
+    },
+    {
+      "id": 203
+    },
+    {
+      "id": 204,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Kau telah kembali kepadaku, Sancho-ku."
+    },
+    {
+      "id": 205,
+      "content": "Sebuah suara, asing namun familier. Bunyi pintu kayu tebal dan rantai-rantai berat."
+    },
+    {
+      "id": 206,
+      "content": "Begitu pintu terbuka sedikit, kami bisa merasakan energi kuat dari Golden Bough yang memancar dari dalam."
+    },
+    {
+      "id": 207,
+      "content": "Apakah ini aroma besi berkarat, atau bau darah yang pekat dan beraroma logam?"
+    },
+    {
+      "id": 208,
+      "content": "Sang pembicara, tubuhnya menyatu dengan pilar tempat asal aroma itu..."
+    },
+    {
+      "id": 209,
+      "content": "... berbicara kepada kita melalui Golden Bough yang menancap di tubuhnya."
+    },
+    {
+      "id": 210,
+      "content": "... Atau, mungkin... dia berbicara kepada Don Quixote."
+    },
+    {
+      "id": 211,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "Sekarang, ceritakan semuanya kepadaku."
+    },
+    {
+      "id": 212,
+      "model": "백발가면혈귀실루엣",
+      "teller": "???",
+      "title": "???",
+      "content": "<color=#cc2424>Mimpiku itu... kau yang memimpikannya untukku...</color>"
+    }
+  ]
+}
