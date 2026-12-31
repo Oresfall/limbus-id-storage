@@ -1,0 +1,281 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Outskirts, Masa Lalu",
+      "model": "바리",
+      "content": "Sepi, ya?"
+    },
+    {
+      "id": 1,
+      "model": "바리",
+      "content": "Namun, tempat ini tidaklah begitu damai. Bahkan sekarang pun, mereka sedang mengawasi kita."
+    },
+    {
+      "id": 2,
+      "model": "바리",
+      "content": "……."
+    },
+    {
+      "id": 3,
+      "model": "바리",
+      "content": "Akan ada lebih banyak perang. Maksud saya, setelah perang antara manusia dan Bloodfiend."
+    },
+    {
+      "id": 4,
+      "model": "바리",
+      "content": "Aku bisa melihatnya. Perang melawan nebula di balik Outskirts itu sudah hampir pasti akan terjadi."
+    },
+    {
+      "id": 5,
+      "model": "바리",
+      "content": "Ketidakmampuan umat manusia untuk menemukan kepuasan adalah rasa lapar itu sendiri yang berujung pada peperangan. Hal tersebut merupakan suatu keniscayaan."
+    },
+    {
+      "id": 6,
+      "model": "바리",
+      "content": "... Lihat aku ini. Malah terus mengoceh pada seseorang yang sebentar lagi akan melupakan segalanya."
+    },
+    {
+      "id": 7,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 8,
+      "model": "바리",
+      "content": "Saya tahu saya sudah mengatakan ini sebelumnya, tetapi izinkan saya mengatakannya sekali lagi."
+    },
+    {
+      "id": 9,
+      "model": "바리",
+      "content": "Kamu tidak akan ingat apa pun begitu meminum air dari sungai ini."
+    },
+    {
+      "id": 10,
+      "model": "바리",
+      "content": "Aku, Ayahmu, keluargamu. Semua kisah yang telah kita bagi, termasuk percakapan ini sendiri."
+    },
+    {
+      "id": 11,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Aku tahu."
+    },
+    {
+      "id": 12,
+      "model": "바리",
+      "content": "Setelah kamu meminum air itu... aku akan mengantarmu ke tempat di mana kamu akan tinggal."
+    },
+    {
+      "id": 13,
+      "model": "바리",
+      "content": "Saya melihat sebuah mercusuar terbengkalai tidak jauh dari sini. Kecil kemungkinan ada orang yang akan menemukanmu di sana."
+    },
+    {
+      "id": 14,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "... Oke."
+    },
+    {
+      "id": 15,
+      "model": "바리",
+      "content": "Jadi, begitu saja?"
+    },
+    {
+      "id": 16,
+      "model": "바리",
+      "content": "Tapi bagaimana kau akan... terus menjalani hidup?"
+    },
+    {
+      "id": 17,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Aku tidak tahu."
+    },
+    {
+      "id": 18,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Aku telah kehilangan segalanya. Dan kini aku bersiap untuk kehilangan bahkan sisa-sisa dari apa yang pernah ada. Apa menurutmu pertanyaan itu ada artinya bagiku?"
+    },
+    {
+      "id": 19,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Anda mengajukan pertanyaan yang lebih tepat ditanyakan setelah saya terlelap."
+    },
+    {
+      "id": 20,
+      "model": "바리",
+      "content": "……."
+    },
+    {
+      "id": 21,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Setelah aku meminum air sungai itu..."
+    },
+    {
+      "id": 22,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Tinggalkan aku."
+    },
+    {
+      "id": 23,
+      "model": "옛산초2",
+      "title": "La Manchaland",
+      "content": "Terima kasih, Bari. Untuk segalanya."
+    },
+    {
+      "id": 24,
+      "model": "산초",
+      "content": "Namun, sungai itu sekadar membuatku melupakan naluriku sebagai seorang Bloodfiend. Sungai itu tidak membebaskanku darinya untuk selamanya."
+    },
+    {
+      "id": 25,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "산초",
+      "content": "Karena kita... selamanya terikat pada sifat-sifat dasar kita."
+    },
+    {
+      "id": 26,
+      "model": "산초",
+      "content": "Melalui Rocinante milik Ayah, aku bisa menyembunyikan setiap aspek dari jati diriku sebagai Bloodfiend dari dunia luar..."
+    },
+    {
+      "id": 27,
+      "model": "산초",
+      "content": "... namun hal itu justru membuatku terombang-ambing dalam mimpi yang konyol."
+    },
+    {
+      "id": 28,
+      "model": "산초",
+      "content": "Kini aku terjaga. Tanpa alas kaki."
+    },
+    {
+      "id": 29,
+      "model": "가면키호테",
+      "content": "Ya. Dengan demikian... hal itu terbuka kembali..."
+    },
+    {
+      "id": 30,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "가면키호테",
+      "content": "Ini ... La Manchaland."
+    },
+    {
+      "id": 33,
+      "model": "산초",
+      "content": "Apa yang terjadi di sini?"
+    },
+    {
+      "id": 34,
+      "model": "가면키호테",
+      "content": "Sebuah kisah setua zaman."
+    },
+    {
+      "id": 35,
+      "model": "가면키호테",
+      "content": "Mereka tidak bisa memaafkan saya... dan saya pun tidak bisa memaafkan mereka."
+    },
+    {
+      "id": 36,
+      "model": "이발사하편",
+      "content": "Buka gerbangnya..."
+    },
+    {
+      "id": 37,
+      "model": "이발사하편",
+      "content": "Ayah, Don Quixote... kumohon! Jangan tinggalkan kami di sini dalam kegelapan! Ampunilah kami!"
+    },
+    {
+      "id": 38,
+      "model": "키호테",
+      "content": "Tetap saja... kau menolak untuk mengikuti kehendakku..."
+    },
+    {
+      "id": 39,
+      "model": "키호테",
+      "content": "Apakah kau masih... gagal paham...? La Manchaland... harus tetap disegel selamanya..."
+    },
+    {
+      "id": 40,
+      "model": "이발사하편",
+      "content": "K-kalau begitu... kita... t-tidak punya pilihan..."
+    },
+    {
+      "id": 41,
+      "model": "이발사하편",
+      "content": "Aku... aku ingin merasakan... aku ingin merasakan kebahagiaan lagi..."
+    },
+    {
+      "id": 42,
+      "model": "이발사하편",
+      "content": "Sekarang... giliranmu, Priest."
+    },
+    {
+      "id": 43,
+      "model": "신부하편",
+      "content": "……."
+    },
+    {
+      "id": 44,
+      "model": "신부하편",
+      "content": "Jangan ampuni dosa-dosa kami, wahai leluhur yang dihormati, Ayah sedarah kami."
+    },
+    {
+      "id": 45,
+      "model": "신부하편",
+      "content": "Dan tolong... tolong..."
+    },
+    {
+      "id": 46,
+      "model": "이발사하편",
+      "content": "Lakukan sekarang... <i>TUSUK DIA!!!!</i>"
+    },
+    {
+      "id": 47,
+      "model": "돌시네아하편",
+      "content": "……."
+    },
+    {
+      "id": 48,
+      "model": "혈귀 3",
+      "teller": "Bloodfiend yang Ketakutan",
+      "title": "La Manchaland",
+      "content": "Ah... ahhh..."
+    },
+    {
+      "id": 49,
+      "model": "혈귀 3",
+      "teller": "Bloodfiend yang Ketakutan",
+      "title": "La Manchaland",
+      "content": "Ma... maafkan kami..."
+    },
+    {
+      "id": 50,
+      "model": "혈귀 3",
+      "teller": "Bloodfiend yang Ketakutan",
+      "title": "La Manchaland",
+      "content": "Tidak, tolong selamatkan kami..."
+    },
+    {
+      "id": 51,
+      "model": "혈귀 3",
+      "teller": "Bloodfiend yang Ketakutan",
+      "title": "La Manchaland",
+      "content": "Jika kau tidak mau..."
+    },
+    {
+      "id": 52,
+      "model": "혈귀 3",
+      "teller": "Bloodfiend yang Ketakutan",
+      "title": "La Manchaland",
+      "content": "Kami akan membuatmu menderita... bersama kami semua...!"
+    }
+  ]
+}
