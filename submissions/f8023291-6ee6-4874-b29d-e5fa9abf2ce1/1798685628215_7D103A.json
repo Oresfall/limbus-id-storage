@@ -1,0 +1,57 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - Labrin",
+      "model": "단테",
+      "content": "<Abnormalities, disini...?>"
+    },
+    {
+      "id": 1,
+      "model": "단테",
+      "content": "<... Hah, iya. Kok bisa ada logo Lobotomy Corp. di dalam La Manchaland?>"
+    },
+    {
+      "id": 2,
+      "model": "이상",
+      "content": "Mungkin..."
+    },
+    {
+      "id": 3,
+      "model": "이상",
+      "content": "Mm, mungkin sekarang bukan saat yang tepat, karena masih terlalu banyak hal yang terselubung misteri untuk bisa diungkapkan dengan penuh kepastian."
+    },
+    {
+      "id": 4,
+      "model": "단테",
+      "content": "<Oh, eh...>"
+    },
+    {
+      "id": 5,
+      "content": "Saya mencoba mendesak Yi Sang—yang pembicaraannya terputus di tengah penjelasan—untuk terus bicara, tetapi..."
+    },
+    {
+      "id": 6,
+      "model": "단테",
+      "content": "<... Oke. Beri tahu saya kalau Anda sudah lebih yakin.>"
+    },
+    {
+      "id": 7,
+      "content": "... Saya yakin dia punya alasan yang bagus untuk tidak membagikan kecurigaannya saat ini. Saya mengangguk."
+    },
+    {
+      "id": 8,
+      "model": "이상",
+      "content": "Mm, akan kulakukan."
+    },
+    {
+      "id": 9,
+      "model": "단테",
+      "content": "<Baiklah kalau begitu... mari kita kembali ke jalur yang benar dan terus ikuti Sancho.>"
+    },
+    {
+      "id": 10,
+      "content": "Entah itu suatu Abnormality atau bukan, kita tetap punya tugas yang harus diselesaikan."
+    }
+  ]
+}
