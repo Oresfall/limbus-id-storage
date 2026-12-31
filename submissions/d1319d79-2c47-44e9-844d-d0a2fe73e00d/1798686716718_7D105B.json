@@ -1,0 +1,76 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - labirin",
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Aku tidak... Aku sama sekali tidak menyangka ada sesuatu yang bisa terasa begitu lezat...!"
+    },
+    {
+      "id": 1,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Bagaimana mungkin kita bisa bertahan begitu lama tanpa mencicipi sesuatu yang senikmat ini? Bagaimana mungkin kita bisa melupakan sensasi seperti ini?"
+    },
+    {
+      "id": 2,
+      "model": "히스클리프",
+      "content": "Sial, para Bloodfiend menemukan kita."
+    },
+    {
+      "id": 3,
+      "model": "뫼르소",
+      "content": "Mereka terkorosi akibat suatu Abnormality."
+    },
+    {
+      "id": 4,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "K-kau... darah yang telah kau tumpahkan sejauh ini... Kami mengikuti jejak darahmu..."
+    },
+    {
+      "id": 5,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Oh... aku sangat merindukannya..."
+    },
+    {
+      "id": 6,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Hari saat kami mengalami kecelakaan pertama di La Manchaland..."
+    },
+    {
+      "id": 7,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Darah yang menetes dari salah satu tamu kita..."
+    },
+    {
+      "id": 8,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Kami merangkak dengan tangan dan lutut di lantai hanya untuk mencicipinya..."
+    },
+    {
+      "id": 9,
+      "model": "장미침식혈귀",
+      "teller": "Bloodfiend Terkorosi",
+      "title": "La Manchaland",
+      "content": "Oh, betapa gembiranya perasaan saya saat itu..."
+    },
+    {
+      "id": 10,
+      "model": "산초",
+      "content": "Ya. Di situlah semuanya mulai berantakan."
+    }
+  ]
+}
