@@ -1,0 +1,253 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "산초",
+      "content": "Mengapa Anda terus bertahan?"
+    },
+    {
+      "id": 1,
+      "model": "산초",
+      "content": "Kalian semua sudah berulang kali menyuruhku untuk sadar, bukan?"
+    },
+    {
+      "id": 2,
+      "model": "산초",
+      "content": "Lantas, mengapa ada kemunafikan ini? Mengapa terus melanjutkan pertarungan yang sia-sia dan tidak masuk akal ini?"
+    },
+    {
+      "id": 3,
+      "model": "산초",
+      "content": "Bangunlah... Aku... bukan lagi orang yang dulu kau kenal."
+    },
+    {
+      "id": 4,
+      "content": "Rasanya seolah jarum jam dalam diriku telah berkarat; aku tak bisa bicara. Aku tak mampu mengatakan apa pun."
+    },
+    {
+      "id": 5,
+      "content": "Apa yang harus saya lakukan?"
+    },
+    {
+      "id": 6,
+      "content": "Kami mengikutinya ke sini demi melanjutkan impiannya, tetapi aku tidak punya apa pun untuk ditawarkan kepadanya. Tidak ada impian milikku sendiri. Tidak ada kenangan milikku sendiri. Aku tidak memiliki apa pun untuk dibagikan dengannya."
+    },
+    {
+      "id": 7,
+      "content": "Kemudian..."
+    },
+    {
+      "id": 8,
+      "model": "히스클리프",
+      "content": "Kau memang selalu jadi pembuat onar, Nak... tapi aku selalu menyukai gagasanmu tentang keadilan, kehormatan... dan kesetiaan. Lagipula... aku jadi makin sayang padamu..."
+    },
+    {
+      "id": 9,
+      "model": "히스클리프",
+      "content": "... Terus sekarang, setelah semua aksi pamer itu, kau malah mau pergi begitu saja sambil pasang muka masam dan cemberut? Kau pikir kami bakal diam saja duduk santai dan menerima begitu saja?"
+    },
+    {
+      "id": 10,
+      "model": "산초",
+      "content": "Omong kosong apa yang sedang kamu—"
+    },
+    {
+      "id": 11,
+      "model": "이상",
+      "content": "Cukup. Aku tidak ingin meninggalkan satu pun orang terkasihku lagi."
+    },
+    {
+      "id": 12,
+      "model": "로쟈",
+      "content": "Kau tahu, kan, betapa suramnya suasana bus tanpa dirimu, Nak? Ayolah."
+    },
+    {
+      "id": 13,
+      "content": "Para Sinner itu pun mulai ikut angkat bicara."
+    },
+    {
+      "id": 14,
+      "content": "Meskipun mereka sudah melihat sifat aslinya."
+    },
+    {
+      "id": 15,
+      "model": "싱클레어",
+      "content": "Bukankah masih banyak lagi kisah petualangan yang bisa Anda bagikan kepada kami?"
+    },
+    {
+      "id": 16,
+      "model": "싱클레어",
+      "content": "Ayo, ceritakan lebih banyak lagi. Banyak cerita yang terputus di tengah jalan saat kita naik bus, ingat?"
+    },
+    {
+      "id": 17,
+      "content": "Mereka melanjutkan kisah itu tanpa ragu, tanpa ada secuil pun rasa takut dalam suara mereka."
+    },
+    {
+      "id": 18,
+      "place": "Di Atas Dek Mephistopheles, Masa Lalu",
+      "model": "돈키호테",
+      "content": "Khaaaa! Sungguh mendebarkan!!! Nah, inilah petualangan yang sesungguhnya!!!"
+    },
+    {
+      "id": 19,
+      "place": "Gregor's Fathoms, Masa Lalu",
+      "model": "돈키호테",
+      "content": "Tidak ada alasan untuk ragu! Seorang pahlawan sejati tidak menyerah pada kesulitan apa pun!"
+    },
+    {
+      "id": 20,
+      "place": "K Corp. Laboratory, Masa Lalu",
+      "model": "돈키호테",
+      "content": "Hentikan mereka sekarang juga...! Sungguh mengerikan membayangkan seseorang harus terus-menerus menyaksikan pemandangan penuh keputusasaan dalam kurungan demi kepentingan banyak orang..."
+    },
+    {
+      "id": 21,
+      "place": "Pegadaian, Masa Lalu",
+      "model": "돈키호테",
+      "content": "Kekuatan jahat harus segera ditumpas hingga ke akar-akarnya agar panji keadilan dapat berkibar tinggi!"
+    },
+    {
+      "id": 22,
+      "place": "Pintu Masuk Kapal Pengebor Lobotomy Corp. Masa Lalu",
+      "model": "돈키호테",
+      "content": "Bernegosiasi dengan penjahat seperti dia...? Bagaimana caranya..."
+    },
+    {
+      "id": 23,
+      "place": "Backstreets Distrik 10, Masa Lalu",
+      "model": "돈키호테",
+      "content": "Maka, mari kita terus berjuang!"
+    },
+    {
+      "id": 24,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "홍루",
+      "content": "Mendengar seruan-seruanmu yang lantang, Don Quixote... sungguh membuatku merasa seolah-olah angin berembus dari belakang kita."
+    },
+    {
+      "id": 25,
+      "model": "히스클리프",
+      "content": "Yah, biasanya itu benar-benar membuatku kehabisan napas, tapi... wah, aku justru menikmati beberapa di antaranya."
+    },
+    {
+      "id": 26,
+      "model": "이스마엘",
+      "content": "Kamu telah mengacaukan banyak situasi karena langsung menerjang tanpa menengok ke kanan dan ke kiri terlebih dahulu, tetapi..."
+    },
+    {
+      "id": 27,
+      "model": "이스마엘",
+      "content": "... setidaknya itu lebih baik daripada bersikap plin-plan dan terus-menerus mengubah pendirian."
+    },
+    {
+      "id": 28,
+      "model": "료슈",
+      "content": "Saya menyukai T.T.B.B. Anda."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "Ya. Kamu selalu jadi yang pertama mengambil Tindakan, Tanpa Basa Basi... Kamu tidak pernah membiarkan ketidakjelasan menghalangimu."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Jadi kali ini, bukankah sebaiknya kita..."
+    },
+    {
+      "id": 31,
+      "model": "싱클레어",
+      "content": "...jadilah pihak yang mengambil inisiatif, untuk memastikan bahwa petualangan Don Quixote tidak berakhir..."
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "... agar kisahnya terus berlanjut?"
+    },
+    {
+      "id": 33,
+      "model": "뫼르소",
+      "content": "Pertanyaannya tampaknya adalah 'bagaimana'."
+    },
+    {
+      "id": 34,
+      "model": "로쟈",
+      "content": "Apa, kamu mau memukulinya supaya dia kembali sadar seperti dulu lagi?"
+    },
+    {
+      "id": 35,
+      "model": "싱클레어",
+      "content": "Tidak."
+    },
+    {
+      "id": 36,
+      "model": "싱클레어",
+      "content": "Aku tidak... ingin Don Quixote 'menjadi sadar kembali'."
+    },
+    {
+      "id": 37,
+      "model": "단테",
+      "content": "<...... >"
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "Manajer Eksekutif. Kita... tidak punya cara untuk mengetahui berapa banyak orang yang telah ia bunuh di masa lalu, hanya dengan keberadaannya saja."
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Apakah kau... masih akan menerimanya dengan tangan terbuka?"
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<Saya akan melakukannya.>"
+    },
+    {
+      "id": 41,
+      "model": "단테",
+      "content": "<Aku akan menentukan waktu untuk menyadarkannya kembali.>"
+    },
+    {
+      "id": 42,
+      "model": "오티스",
+      "content": "Tak peduli apa pun yang tersembunyi di masa lalu kami, para Sinner...?"
+    },
+    {
+      "id": 43,
+      "model": "오티스",
+      "content": "Bahkan... jika mereka telah membunuh ratusan, ribuan—bukan, puluhan ribu orang yang tidak bersalah? Apakah Anda masih akan... menerima mereka?"
+    },
+    {
+      "id": 44,
+      "content": "Saya menatap Outis."
+    },
+    {
+      "id": 45,
+      "content": "Dia tidak hanya berbicara tentang Don Quixote. Dia sedang—"
+    },
+    {
+      "id": 46,
+      "model": "단테",
+      "content": "<Saya akan melakukannya.>"
+    },
+    {
+      "id": 47,
+      "model": "단테",
+      "content": "<Selama mereka memiliki keinginan untuk berubah, untuk melangkah maju, saya akan hadir untuk mereka.>"
+    },
+    {
+      "id": 48,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 49,
+      "model": "오티스",
+      "content": "Saya akan mengingat apa yang telah Anda sampaikan di sini hari ini."
+    }
+  ]
+}
