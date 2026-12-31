@@ -1,0 +1,689 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "model": "산초",
+      "content": "Saat kami menciptakan La Manchaland, Ayah mengatakan kepada kami bahwa terlalu banyak aturan justru akan membelenggu kami. Beliau memberi kami kebebasan untuk menikmatinya dengan cara apa pun yang kami inginkan."
+    },
+    {
+      "id": 1,
+      "model": "산초",
+      "content": "Namun, ada satu aturan yang tidak akan pernah ia maafkan jika kami melanggarnya."
+    },
+    {
+      "id": 2,
+      "model": "산초",
+      "content": "Bahwa kita tidak boleh menyakiti manusia."
+    },
+    {
+      "id": 3,
+      "model": "산초",
+      "content": "Hemobar dapat memuaskan rasa lapar kita."
+    },
+    {
+      "id": 4,
+      "model": "산초",
+      "content": "Kita bisa hidup berdampingan dengan manusia."
+    },
+    {
+      "id": 5,
+      "model": "산초",
+      "content": "Jadi, tetaplah kuat melalui masa sulit ini."
+    },
+    {
+      "id": 6,
+      "model": "산초",
+      "content": "Kita tidak akan menyerah. Kita tidak boleh menyerah."
+    },
+    {
+      "id": 7,
+      "place": "Desa Para Gembala, Masa Lalu",
+      "model": "키호테",
+      "content": "Tidak akan ada lagi Sindikat yang berani menyerang desamu setelah aku menunjukkan kekuatanku. Bukankah saat tiba di sini aku telah menyatakan bahwa tidak ada tugas yang mustahil bagi kita?"
+    },
+    {
+      "id": 8,
+      "model": "마을주민1",
+      "teller": "Penduduk kota",
+      "title": "Peternakan Para Gembala",
+      "content": "Dan ternyata Anda tidak bercanda! Terima kasih banyak, Don Quixote dan Sancho."
+    },
+    {
+      "id": 9,
+      "model": "마을주민1",
+      "teller": "Penduduk kota",
+      "title": "Peternakan Para Gembala",
+      "content": "Tapi, um... bagaimana kami bisa membalas kebaikan Anda...? Kami tidak punya banyak uang..."
+    },
+    {
+      "id": 10,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Sepatu larimu itu sepertinya bisa laku dengan harga yang lumayan..."
+    },
+    {
+      "id": 11,
+      "model": "키호테",
+      "content": "Sialan kau! Seorang Fixer tidak menegakkan keadilan berdasarkan janji imbalan berupa uang."
+    },
+    {
+      "id": 12,
+      "model": "키호테",
+      "content": "Namun, jika engkau sungguh ingin membantu, maka... sudikah engkau melihat selebaran ini? Tolong sebarkanlah kabar ini, serta ajaklah rekan-rekan dan keluargamu untuk datang ke tempat ini."
+    },
+    {
+      "id": 13,
+      "model": "키호테",
+      "content": "Sancho, pengawal setiaku, akan memberikan penjelasan yang lebih baik kepadamu."
+    },
+    {
+      "id": 14,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 15,
+      "model": "키호테",
+      "content": "Ehem, khm..."
+    },
+    {
+      "id": 16,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 17,
+      "model": "키호테",
+      "content": "Jangan cuma berdiri di situ, Sancho. Katakan sesuatu."
+    },
+    {
+      "id": 18,
+      "model": "키호테",
+      "content": "Kau seharusnya menjadi... semacam asisten setiaku di sini."
+    },
+    {
+      "id": 19,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Saya... menolak untuk berbicara dengan cara seperti itu."
+    },
+    {
+      "id": 20,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Itu kekanak-kanakan sekali."
+    },
+    {
+      "id": 21,
+      "model": "키호테",
+      "content": "Justru kekanak-kanakan yang sangat konyol itulah yang memberi warna pada kehidupan, Sancho."
+    },
+    {
+      "id": 22,
+      "model": "키호테",
+      "content": "Lagipula, dengan cara apa lagi manusia bisa benar-benar memandang kita sebagai Fixer yang adil dan gagah berani?"
+    },
+    {
+      "id": 23,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Saya masih belum paham bagaimana cara bicara yang memalukan seperti ini ada hubungannya dengan peran sebagai seorang Fixer."
+    },
+    {
+      "id": 24,
+      "model": "키호테",
+      "content": "Baik, baik. Mari kita coba ini sekali lagi. Ya?"
+    },
+    {
+      "id": 25,
+      "model": "키호테",
+      "content": "Dengarkan aku, Sancho! Pengawal setiaku!"
+    },
+    {
+      "id": 26,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "... Haaaah..."
+    },
+    {
+      "id": 27,
+      "model": "키호테",
+      "content": "Dengar, San—"
+    },
+    {
+      "id": 28,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "S-sungguh!"
+    },
+    {
+      "id": 29,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Kau tak boleh menyerah, tidak... bagaimanapun beratnya kesulitan yang ada."
+    },
+    {
+      "id": 30,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Jangan perlambat langkah larimu sebelum tiba di tujuan; meski mungkin tampak tersembunyi, ketekunan akan mengantarkanmu sampai ke sana."
+    },
+    {
+      "id": 31,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Menuju ke... La Manchaland... tempatnya... eh, m-mimpi... dan... harapan..."
+    },
+    {
+      "id": 32,
+      "model": "이발사하편",
+      "content": "Namun... wahai leluhur yang kami muliakan, Kindred Pertama, Ayah kami, Don Quixote..."
+    },
+    {
+      "id": 33,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "이발사다침2",
+      "content": "Maaf. Kami tidak mungkin bisa menyamai para ksatria dalam kisah-kisahmu itu... haha... ha... ha...!"
+    },
+    {
+      "id": 34,
+      "model": "산초",
+      "content": "Nicolina, the Barber..."
+    },
+    {
+      "id": 35,
+      "model": "이발사다침2",
+      "content": "Saat mata Ayah tertuju pada kami, ia sebenarnya tidak sedang menatap kami. Pandangannya melampaui tempat kami berdiri, tertuju ke negeri-negeri yang jauh..."
+    },
+    {
+      "id": 36,
+      "model": "이발사다침2",
+      "content": "Jadi... jadi... kami menyuruhnya untuk pergi menjalani petualangan yang sangat ingin ia ikuti."
+    },
+    {
+      "id": 37,
+      "model": "산초",
+      "content": "Kita seharusnya menyayanginya. Lebih daripada siapa pun."
+    },
+    {
+      "id": 38,
+      "model": "이발사다침2",
+      "content": "Aku tahu! Aku pun menyayanginya! Aku mengaguminya, aku memujinya, aku terus menuturkan kehebatannya di setiap helaan napasku!"
+    },
+    {
+      "id": 39,
+      "model": "이발사다침2",
+      "content": "Apakah menurutmu kau adalah satu-satunya anaknya? Aku juga! Kita semua! Kita semua berasal dari garis keturunannya yang mulia!"
+    },
+    {
+      "id": 40,
+      "model": "산초",
+      "content": "Apa yang telah kamu lakukan... adalah tindakan durhaka kepada orang tua."
+    },
+    {
+      "id": 41,
+      "model": "산초",
+      "content": "Kami mencium aroma pembantaian saat kembali ke La Manchaland setelah petualangan kami berakhir."
+    },
+    {
+      "id": 42,
+      "model": "이발사다침2",
+      "content": "Ya... Dengan murka yang berkobar, ia turun ke La Manchaland di tengah perhelatan yang sedang berlangsung, demi menjatuhkan hukuman setimpal atas segala pelanggaran kita."
+    },
+    {
+      "id": 43,
+      "model": "이발사다침2",
+      "content": "Haha... haha...! Tapi itu sungguh menyenangkan. Rasa puas itu, perasaan terpenuhi itu..."
+    },
+    {
+      "id": 44,
+      "model": "이발사다침2",
+      "content": "Ayah tidak sanggup memaafkan kami. Namun, kami sudah siap untuk itu! Lagipula, justru karena itulah kami memberitahunya mengenai keberadaan Relik tersebut."
+    },
+    {
+      "id": 45,
+      "place": "Gua, Past",
+      "model": "키호테",
+      "content": "Lihatlah, Sancho."
+    },
+    {
+      "id": 46,
+      "model": "키호테",
+      "content": "Relik legendaris, Helm Mambrino, yang begitu gigih kami cari kini ada di hadapan kita. Kita patut berterima kasih kepada the Barber, the Priest, dan Dulcinea karena telah memberi tahu kita di mana benda itu berada."
+    },
+    {
+      "id": 47,
+      "model": "키호테",
+      "content": "But why..."
+    },
+    {
+      "id": 48,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Apa itu?"
+    },
+    {
+      "id": 49,
+      "model": "키호테",
+      "content": "... Bukan apa-apa."
+    },
+    {
+      "id": 50,
+      "model": "키호테",
+      "content": "Ada apa dengan ekspresimu itu, Sancho? Apakah akhir dari petualangan kita benar-benar begitu mengecewakan?"
+    },
+    {
+      "id": 51,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Saya jadi bertanya-tanya bagaimana... keadaan keluarga kita di La Manchaland."
+    },
+    {
+      "id": 52,
+      "model": "키호테",
+      "content": "Mereka pasti baik-baik saja. Mereka adalah pribadi yang lebih baik hati dan lebih lembut daripada kebanyakan orang."
+    },
+    {
+      "id": 53,
+      "model": "키호테",
+      "content": "Mari kita segera kembali. Bari pasti sedang menunggu kedatangan kita. Dia selalu selangkah lebih maju dari kita."
+    },
+    {
+      "id": 54,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "이발사다침2",
+      "content": "Ah, Sancho... kau pasti akan mengerti seandainya kau ada di sini bersama kami."
+    },
+    {
+      "id": 55,
+      "model": "이발사다침2",
+      "content": "Rasa darah manusia yang begitu nikmat, nyaris membuat mabuk kepayang, setelah sekian lama mengalami kekeringan. Cita rasanya sungguh menggila."
+    },
+    {
+      "id": 56,
+      "model": "산초",
+      "content": "Tidak, itu pemandangan yang mengerikan."
+    },
+    {
+      "id": 57,
+      "model": "이발사다침2",
+      "content": "Aneh sekali, ya."
+    },
+    {
+      "id": 58,
+      "model": "이발사다침2",
+      "content": "Bahwa engkau, yang merupakan anak paling setia dari Ayah kita... justru menjadi yang pertama melarikan diri."
+    },
+    {
+      "id": 59,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 60,
+      "model": "산초",
+      "content": "Saya tidak melarikan diri."
+    },
+    {
+      "id": 61,
+      "model": "산초",
+      "content": "Dia memaksakan Rocinante ke atas kakiku, dan..."
+    },
+    {
+      "id": 62,
+      "place": "La Manchaland, Masa Lalu",
+      "model": "키호테",
+      "content": "... Apakah kau mengerti? Kau harus melanjutkan petualangan ini menggantikanku."
+    },
+    {
+      "id": 63,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "T-tidak..."
+    },
+    {
+      "id": 64,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Izinkan aku bertarung bersamamu. Aku akan bertarung di sisimu, bahkan jika—"
+    },
+    {
+      "id": 65,
+      "model": "키호테",
+      "content": "Ikuti Bari. Dia akan membawamu pergi dari sini."
+    },
+    {
+      "id": 66,
+      "model": "옛산초",
+      "content": "Rocinante, hentikan! Berhenti berjalan, TIDAK!!!"
+    },
+    {
+      "id": 67,
+      "model": "옛산초",
+      "content": "Aku tidak mau pergi, tidak mau! Mengapa kau menolak untuk mematuhi perintahku...?"
+    },
+    {
+      "id": 68,
+      "model": "옛산초",
+      "content": "Tolong, kumohon! Aku tidak mau petualangan, hentikan! Tolong!"
+    },
+    {
+      "id": 69,
+      "model": "옛산초",
+      "content": "Kumohon, Rocinante..."
+    },
+    {
+      "id": 70,
+      "model": "옛산초",
+      "content": "Jangan bawa aku pergi dari sini..."
+    },
+    {
+      "id": 71,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "이발사다침2",
+      "content": "Ha ha... jadi <i>begitu</i> kejadiannya! Itulah sebabnya Ayah kita menjadi begitu lemah, dan mengapa kami tidak bisa menemukan jejakmu sedikit pun di mana pun di La Manchaland setelah keadaan mereda."
+    },
+    {
+      "id": 72,
+      "model": "이발사다침2",
+      "content": "Selalu menempel erat padanya, menatap kami dengan pandangan angkuh dan merendahkan setiap kali kami mendekat..."
+    },
+    {
+      "id": 73,
+      "model": "산초",
+      "content": "Saya... tidak pernah berniat merendahkan Anda."
+    },
+    {
+      "id": 74,
+      "model": "이발사다침2",
+      "content": "Bohong! Kamu tidak pernah mengenakan pakaian yang kubuat untukmu..."
+    },
+    {
+      "id": 75,
+      "model": "산초",
+      "content": "......"
+    },
+    {
+      "id": 76,
+      "model": "이발사다침2",
+      "content": "Apa... kenapa kamu menatapku seperti itu?"
+    },
+    {
+      "id": 77,
+      "model": "이발사다침2",
+      "content": "Menjijikkan, bukan? Kita telah menjadi begitu buruk rupa, bukan?"
+    },
+    {
+      "id": 78,
+      "model": "산초",
+      "content": "Topeng-topeng yang dijahit pada wajah setiap Bloodfiend di sini..."
+    },
+    {
+      "id": 79,
+      "model": "산초",
+      "content": "Apakah ini perbuatanmu?"
+    },
+    {
+      "id": 80,
+      "model": "이발사다침2",
+      "content": "Hahahaha! Tentu saja begitu!"
+    },
+    {
+      "id": 81,
+      "model": "이발사다침2",
+      "content": "Siapa lagi di antara kita yang mampu mengerjakan sulaman serumit itu?"
+    },
+    {
+      "id": 82,
+      "model": "이발사다침2",
+      "content": "Aku menjahit topeng-topeng itu ke wajah mereka, jarum demi jarum! Agar mereka bisa lebih bahagia! Agar mereka bisa tampil lebih mencolok!"
+    },
+    {
+      "id": 83,
+      "model": "이발사다침2",
+      "content": "Jadi mereka tidak akan pernah... harus melepasnya lagi..."
+    },
+    {
+      "id": 84,
+      "model": "산초",
+      "content": "Yang ingin saya ketahui..."
+    },
+    {
+      "id": 85,
+      "model": "산초",
+      "content": "...adalah apa yang terjadi di sini, di La Manchaland, selama dua ratus tahun kepergian saya."
+    },
+    {
+      "id": 86,
+      "model": "산초",
+      "content": "Apa yang kami temukan di akhir petualangan kami bukanlah Relik dari legenda... melainkan sebuah Relik terkutuk."
+    },
+    {
+      "id": 87,
+      "model": "산초",
+      "content": "Pasti itu memang rencanamu sejak awal."
+    },
+    {
+      "id": 88,
+      "model": "산초",
+      "content": "Karena menentang Ayah kita itu sungguh... menakutkan dan begitu <i>tidak wajar</i> bagi kita..."
+    },
+    {
+      "id": 89,
+      "model": "산초",
+      "content": "Kamu butuh dia untuk pergi sementara waktu. Untuk meredam rasa jijik yang muncul secara alami itu."
+    },
+    {
+      "id": 90,
+      "model": "산초",
+      "content": "Apakah hanya dengan cara itulah kamu bisa mengumpulkan keberanian untuk memberontak terhadapnya?"
+    },
+    {
+      "id": 91,
+      "model": "이발사다침2",
+      "content": "Berapa lama..."
+    },
+    {
+      "id": 92,
+      "model": "이발사다침2",
+      "content": "... apa kau benar-benar mengira La Manchaland sudah pergi?"
+    },
+    {
+      "id": 93,
+      "model": "이발사다침2",
+      "content": "Pemberontakan...? Pembangkangan...? Hal itu tidak sesederhana itu."
+    },
+    {
+      "id": 94,
+      "model": "이발사다침2",
+      "content": "Sementara kau sedang melamun, berlenggak-lenggok bersama Ksatria Rembulan Putih itu..."
+    },
+    {
+      "id": 95,
+      "model": "이발사다침2",
+      "content": "...kami mengalami kematian yang lambat, menyakitkan, dan tak tertahankan."
+    },
+    {
+      "id": 96,
+      "model": "이발사다침2",
+      "content": "'Oh tidak, seorang Bloodfiend tidak mati semudah itu,' ujarnya."
+    },
+    {
+      "id": 97,
+      "model": "이발사다침2",
+      "content": "Tidak, kami tidak melakukannya. Namun, keberadaan seperti itu tidak ada bedanya dengan kematian!"
+    },
+    {
+      "id": 98,
+      "model": "이발사다침2",
+      "content": "Tidak ada makna dalam hidup tanpa darah manusia! Tidak ada sama sekali!"
+    },
+    {
+      "id": 99,
+      "model": "이발사다침2",
+      "content": "Tidak ada hari esok yang bisa dinantikan, tidak ada apa pun yang mampu memantik kebahagiaan kita."
+    },
+    {
+      "id": 100,
+      "model": "이발사다침2",
+      "content": "Meski begitu, kami pun tertawa! Karena kami memang pasti akan mengasihi Ayah kami!"
+    },
+    {
+      "id": 101,
+      "model": "이발사다침2",
+      "content": "Selama dua ratus tahun kami tertawa dan terus tertawa!!!"
+    },
+    {
+      "id": 102,
+      "model": "이발사다침2",
+      "content": "Padahal... padahal... yang selama ini kuinginkan hanyalah hidup sebagaimana mestinya seorang Bloodfiend!"
+    },
+    {
+      "id": 103,
+      "model": "돌시네아다침",
+      "content": "... Cukup."
+    },
+    {
+      "id": 104,
+      "model": "돌시네아다침",
+      "content": "Dia tidak akan pernah mengerti kita."
+    },
+    {
+      "id": 105,
+      "model": "돌시네아다침",
+      "content": "Lagipula, Ayah kita akhirnya terbangun dari delusinya dan kembali sadar."
+    },
+    {
+      "id": 106,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 107,
+      "model": "돌시네아다침",
+      "content": "Jelas, dari raut wajahmu itu..."
+    },
+    {
+      "id": 108,
+      "model": "돌시네아다침",
+      "content": "Petualanganmu tidak terlalu memuaskan, bukan?"
+    },
+    {
+      "id": 109,
+      "model": "돌시네아다침",
+      "content": "Saya hampir lebih menyukai tampilan naif dari sebelumnya itu."
+    },
+    {
+      "id": 110,
+      "model": "돌시네아다침",
+      "content": "Aku tetap membenci matamu, entah sedang berbinar atau tidak, tapi..."
+    },
+    {
+      "id": 111,
+      "model": "돌시네아다침",
+      "content": "Setidaknya penampilan mereka masih bisa ditoleransi untuk dilihat."
+    },
+    {
+      "id": 112,
+      "model": "산초",
+      "content": "Apa maksudmu... Ayah kita terbangun dari delusinya?"
+    },
+    {
+      "id": 113,
+      "model": "돌시네아다침",
+      "content": "Saat Anda memulai perjalanan impian yang telah lama dinanti, dengan menunggangi Rocinante..."
+    },
+    {
+      "id": 114,
+      "model": "돌시네아다침",
+      "content": "... kami tetap terjebak di sini bersama Ayah."
+    },
+    {
+      "id": 115,
+      "model": "돌시네아다침",
+      "content": "Tentu saja, dia sangat marah kepada kami yang gagal melihat seperti yang dia lihat..."
+    },
+    {
+      "id": 116,
+      "model": "산초",
+      "content": "... Dengan demikian, ia mengurung La Manchaland."
+    },
+    {
+      "id": 117,
+      "model": "신부다침2",
+      "content": "Dan yang tersisa hanyalah dua ratus tahun kegelapan."
+    },
+    {
+      "id": 118,
+      "model": "신부다침2",
+      "content": "Bahkan saat kami menggunakan kekuatan Relik itu untuk menyimpangkan hukum alam kami, untuk menekan tabu kami..."
+    },
+    {
+      "id": 119,
+      "model": "신부다침2",
+      "content": "... kalian tidak akan pernah memahami penderitaan kami karena harus menusuk dada ayah kami sendiri."
+    },
+    {
+      "id": 120,
+      "model": "이발사다침2",
+      "content": "Kau ingat? The Priest itu, si bodoh itu, mencoba bunuh diri! Hahaha!"
+    },
+    {
+      "id": 121,
+      "model": "이발사다침2",
+      "content": "Air mata mengalir deras di wajahnya, dia menangis terisak-isak... kamu tidak tahu betapa lucunya kejadian itu!"
+    },
+    {
+      "id": 122,
+      "model": "신부다침2",
+      "content": "Hukuman yang memang pantas kita terima."
+    },
+    {
+      "id": 123,
+      "model": "신부다침2",
+      "content": "Kita bukan hanya telah menentang keinginan Ayah kita, tetapi juga melakukan dosa besar dengan mencelakakan beliau."
+    },
+    {
+      "id": 124,
+      "model": "이발사다침2",
+      "content": "Apakah kami... benar-benar salah?"
+    },
+    {
+      "id": 125,
+      "model": "이발사다침2",
+      "content": "Selama dua ratus tahun, terkurung di dalam La Manchaland... kami tidak memiliki apa-apa..."
+    },
+    {
+      "id": 126,
+      "model": "이발사다침2",
+      "content": "Bloodfiend terpaksa menggali tanah demi mencari bangkai binatang yang telah membusuk..."
+    },
+    {
+      "id": 127,
+      "model": "이발사다침2",
+      "content": "Aku terjebak di sini, hanya ditemani oleh jeritan penuh penderitaan mereka—mereka yang lebih mendambakan kematian daripada menjalani keberadaan yang menyiksa ini..."
+    },
+    {
+      "id": 128,
+      "model": "이발사다침2",
+      "content": "Dari tangisan, ke tawa gila, hingga ratapan penuh keputusasaan... hahahahahaha!"
+    },
+    {
+      "id": 129,
+      "model": "산초",
+      "content": "Minggir dari jalanku."
+    },
+    {
+      "id": 130,
+      "model": "산초",
+      "content": "Saya harus berbicara dengannya sendiri."
+    },
+    {
+      "id": 131,
+      "model": "이발사다침2",
+      "content": "Kau? Kau, yang menelantarkan kami dan kabur bersama Rocinante? Sekarang kau ingin bicara dengannya?"
+    }
+  ]
+}
