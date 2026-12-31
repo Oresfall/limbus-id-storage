@@ -1,0 +1,170 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "단테",
+      "content": "<Don Quixote...>"
+    },
+    {
+      "id": 1,
+      "model": "산초",
+      "content": "Sebuah nama yang dulunya merupakan penyelamatku."
+    },
+    {
+      "id": 2,
+      "model": "산초",
+      "content": "Bangsa kami sendiri telah menyangkal kami. Manusia menganggap kami menjijikkan."
+    },
+    {
+      "id": 3,
+      "model": "산초",
+      "content": "Harus kuakui. Kami semua tersenyum dan tertawa saat mulai meletakkan fondasi La Manchaland."
+    },
+    {
+      "id": 4,
+      "model": "산초",
+      "content": "Karena kami benar-benar memercayai delusi bahwa kami bisa bertahan hidup dengan sedikit tetesan darah dan beberapa 'hemobar'."
+    },
+    {
+      "id": 5,
+      "place": "Sebuah Kastel, Masa Lalu",
+      "model": "키호테",
+      "content": "Berkumpullah, semuanya. Akhirnya, kami punya prototipe dari 'benda' yang selama bertahun-tahun kukerjakan bersama the Barber."
+    },
+    {
+      "id": 6,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Apa ini, batu bata?"
+    },
+    {
+      "id": 7,
+      "model": "키호테",
+      "content": "Darah yang membeku."
+    },
+    {
+      "id": 8,
+      "model": "키호테",
+      "content": "Di dalamnya terkandung semua nutrisi yang kita butuhkan untuk bertahan hidup."
+    },
+    {
+      "id": 9,
+      "model": "돌시네아하편",
+      "content": "……."
+    },
+    {
+      "id": 10,
+      "model": "돌시네아하편",
+      "content": "Rasanya seperti... pasta pastel."
+    },
+    {
+      "id": 11,
+      "model": "이발사하편",
+      "content": "Cita rasa adalah sebuah kemewahan, Lady Dulcinea!"
+    },
+    {
+      "id": 12,
+      "model": "이발사하편",
+      "content": "Ini adalah hasil terbaik yang bisa kami capai terkait rasanya."
+    },
+    {
+      "id": 13,
+      "model": "키호테",
+      "content": "Selama kita bisa memperoleh pasokan darah dalam jumlah kecil secara stabil yang disumbangkan secara sukarela oleh manusia, kita dapat terus memproduksi hemobar ini secara massal."
+    },
+    {
+      "id": 14,
+      "model": "신부하편",
+      "content": "Oh... sungguh luar biasa."
+    },
+    {
+      "id": 15,
+      "model": "키호테",
+      "content": "Saya berencana untuk menyediakan pasokan barang ini secara berkelanjutan bagi keluarga kita di sini, di La Manchaland."
+    },
+    {
+      "id": 16,
+      "model": "키호테",
+      "content": "Ingatlah. Selama La Manchaland tetap bertahan, kita akan menjadi kebanggaan dan sukacita bagi seluruh Bloodfiend."
+    },
+    {
+      "id": 17,
+      "model": "키호테",
+      "content": "Karena kita akan menjadi bukti nyata bahwa... kita tidak perlu membunuh—tidak perlu mengonsumsi darah—untuk hidup berdampingan dengan manusia. Bahwa jati diri kita tidak harus ditentukan oleh kodrat kita."
+    },
+    {
+      "id": 18,
+      "model": "키호테",
+      "content": "Dan saya jamin, kita akan kedatangan banyak tamu di sini."
+    },
+    {
+      "id": 19,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Bagaimana Anda bisa begitu yakin?"
+    },
+    {
+      "id": 20,
+      "model": "키호테",
+      "content": "Karena dunia di luar sana sama suram dan kerasnya dengan dunia tempat saya selama ini tinggal."
+    },
+    {
+      "id": 21,
+      "model": "키호테",
+      "content": "Saya cukup yakin bahwa jauh di lubuk hati, bahkan manusia pun..."
+    },
+    {
+      "id": 22,
+      "model": "키호테",
+      "content": "... sangat mendambakan sesuatu yang dapat menghadirkan sukacita ke dalam hidup mereka."
+    },
+    {
+      "id": 23,
+      "model": "키호테",
+      "content": "Hal ini membawa saya pada poin berikutnya. Bagaimana jika saya hadir secara langsung di akhir parade? Bagaimana menurut Anda?"
+    },
+    {
+      "id": 24,
+      "model": "키호테",
+      "content": "Hal itu pasti akan membuat penonton antusias dengan tepuk tangan dan sorak-sorai, bukan begitu menurutmu?"
+    },
+    {
+      "id": 25,
+      "model": "이발사하편",
+      "content": "Tentu saja! Aku akan membuatkanmu pakaian yang begitu memukau, sampai-sampai kamu bisa bersinar lebih terang daripada siapa pun."
+    },
+    {
+      "id": 26,
+      "model": "돌시네아하편",
+      "content": "Saya ragu kamu akan melampaui popularitas saya."
+    },
+    {
+      "id": 27,
+      "model": "돌시네아하편",
+      "content": "Lagipula, kalau soal kecantikan, tidak ada yang bisa menandingi saya."
+    },
+    {
+      "id": 28,
+      "model": "키호테",
+      "content": "Tentu saja tidak, Dulcinea. Tak seorang pun akan mengklaim kecantikan yang lebih besar darimu, yang bersinar seperti emas. Sekalipun begitu—"
+    },
+    {
+      "id": 29,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Jika rapat ini akan kembali menjurus ke arah hal-hal yang tidak serius, saya akan pamit sekarang."
+    },
+    {
+      "id": 30,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "산초",
+      "content": "Ya. Persis seperti yang ia duga..."
+    },
+    {
+      "id": 31,
+      "model": "산초",
+      "content": "... La Manchaland mulai dipenuhi oleh tamu-tamu manusia."
+    }
+  ]
+}
