@@ -1,0 +1,1102 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "content": "Pintu itu tertutup."
+    },
+    {
+      "id": 1,
+      "content": "Ada sesuatu yang baru saja terpikir oleh saya."
+    },
+    {
+      "id": 2,
+      "content": "Bahwa sebuah pintu berat dari adamantine berdiri di antara Sancho dan diriku, tertutup rapat."
+    },
+    {
+      "id": 3,
+      "content": "Apa pun yang saya katakan tidak akan sampai kepadanya, dan dia pun tidak berniat membuka pintu. Kami berdiri di sana dalam situasi jalan buntu."
+    },
+    {
+      "id": 4,
+      "content": "Para sinner itu akan menyembunyikan masalah mereka, menghindar saat ada upaya untuk memahami mereka, namun... pada akhirnya, mereka semua menginginkan <i>sesuatu</i>."
+    },
+    {
+      "id": 5,
+      "content": "Ada keyakinan tertentu bahwa saya, selaku manajer mereka, akan mampu melakukan sesuatu untuk mereka."
+    },
+    {
+      "id": 6,
+      "content": "Atau setidaknya, keinginan mereka akan terpenuhi di penghujung setiap alur yang mereka jalani."
+    },
+    {
+      "id": 7,
+      "content": "Ya. Mereka semua punya impian."
+    },
+    {
+      "id": 8,
+      "content": "Dia tidak lagi ingin menjadi orang yang dikucilkan. Dia ingin menjadi istimewa. Dia ingin menghadapi masa lalunya."
+    },
+    {
+      "id": 9,
+      "content": "Dia ingin berubah. Dia ingin terus berlayar tanpa terikat pada apa pun. Dia ingin menyatukan kembali dua hati yang telah terpisah."
+    },
+    {
+      "id": 10,
+      "content": "Dan setiap kali, saya mengulurkan tangan. Saya menyuarakan impian mereka masing-masing dengan lantang kepada mereka, dan, dengan sedikit keberuntungan, berhasil menjauhkan mereka dari tepi jurang."
+    },
+    {
+      "id": 11,
+      "content": "Namun... bagi Don Quixote, yang mimpinya telah usai... Baru kini kusadari bahwa aku tak punya apa pun untuk kuberikan padanya, tak ada apa pun yang bisa kukatakan padanya."
+    },
+    {
+      "id": 12,
+      "content": "Peranku hanya sebatas menerobos penghalang di dalam diri setiap Sinner untuk mengambil kembali mimpi-mimpi mereka yang hilang, menyelinap melewati pintu menuju hati mereka yang masih terbuka, betapapun sempit celahnya."
+    },
+    {
+      "id": 13,
+      "content": "Saya belum pernah memberi mereka sesuatu yang baru untuk diimpikan."
+    },
+    {
+      "id": 14,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "단테",
+      "content": "<Don... Quixote...>"
+    },
+    {
+      "id": 15,
+      "model": "산초",
+      "content": "Akan kukatakan sekali lagi. Itu bukan diriku."
+    },
+    {
+      "id": 16,
+      "model": "산초",
+      "content": "Si bodoh yang dahulu menatapmu dengan mata berbinar, sambil menyodorkan gagasan konyol tentang sebuah mimpi kepadamu, kini telah mati."
+    },
+    {
+      "id": 17,
+      "content": "... Apakah mimpi Don Quixote telah berakhir?"
+    },
+    {
+      "id": 18,
+      "content": "Apakah mimpi Don Quixote yang lain, yang terbaring di sana dengan tubuh tertusuk oleh begitu banyak pancang... sudah berakhir?"
+    },
+    {
+      "id": 19,
+      "content": "Aku..."
+    },
+    {
+      "id": 20,
+      "model": "싱클레어",
+      "content": "Bagaimana jika mimpi itu masih... berlanjut?"
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Sinclair...?>"
+    },
+    {
+      "id": 22,
+      "model": "산초",
+      "content": "Impianku..."
+    },
+    {
+      "id": 23,
+      "model": "산초",
+      "content": "Buah itu terus matang hingga akhirnya membusuk. Lalu, ia jatuh ke tanah dan pecah."
+    },
+    {
+      "id": 24,
+      "model": "산초",
+      "content": "Itu telah hancur. Yang tersisa hanyalah bangkai impian yang kian membusuk."
+    },
+    {
+      "id": 25,
+      "content": "Mata Sancho yang tak bernyawa menatap ke arah kehampaan yang jauh, tak melihat apa pun di tengah kesia-siaan yang membentang jauh melampaui cakrawala."
+    },
+    {
+      "id": 26,
+      "content": "Namun... Sinclair mengalihkan tatapannya ke arah dirinya sendiri."
+    },
+    {
+      "id": 27,
+      "model": "싱클레어",
+      "content": "La Manchaland muncul untuk memangsa manusia, ya... tapi pada akhirnya ia menghilang kembali."
+    },
+    {
+      "id": 28,
+      "model": "싱클레어",
+      "content": "Dengar, di satu sisi, ia berusaha mencelakai kita manusia. Namun di sisi lain... ia juga terus berusaha untuk bersembunyi."
+    },
+    {
+      "id": 29,
+      "model": "싱클레어",
+      "content": "Bahkan saat ia terbaring di sana, dengan tubuh yang tercabik-cabik oleh ribuan pasak... ia terus berusaha."
+    },
+    {
+      "id": 30,
+      "model": "싱클레어",
+      "content": "Mungkin 'Ayah'-mu... bahkan dia— Mungkin dia—"
+    },
+    {
+      "id": 31,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 32,
+      "model": "싱클레어",
+      "content": "Ini... adalah apa yang menurut saya harus kita lakukan."
+    },
+    {
+      "id": 33,
+      "model": "싱클레어",
+      "content": "... Kita harus kembali."
+    },
+    {
+      "id": 34,
+      "model": "싱클레어",
+      "content": "Menuju tempat lahirnya impian itu."
+    },
+    {
+      "id": 35,
+      "model": "단테",
+      "content": "<…!>"
+    },
+    {
+      "id": 36,
+      "content": "Pintu yang tertutup rapat itu tiba-tiba berguncang."
+    },
+    {
+      "id": 37,
+      "content": "Dan di depannya berdiri Sinclair."
+    },
+    {
+      "id": 38,
+      "content": "Sebuah tanda merah yang tak asing, meski belum utuh, sempat berpendar sesaat di dahinya..."
+    },
+    {
+      "id": 39,
+      "content": "... dan cahaya putih yang menyilaukan mengelilinginya. Sinclair..."
+    },
+    {
+      "id": 40,
+      "model": "단테",
+      "content": "<Ksatria Rembulan Putih.>"
+    },
+    {
+      "id": 41,
+      "model": "산초",
+      "content": "... Bari."
+    },
+    {
+      "id": 42,
+      "model": "가면키호테",
+      "content": "Ba...ri..."
+    },
+    {
+      "id": 43,
+      "model": "가면키호테",
+      "content": "Sudah lama sekali... aku tidak... menyebut nama itu."
+    },
+    {
+      "id": 44,
+      "place": "Sebuah Kastel, Masa Lalu",
+      "model": "키호테",
+      "content": "……."
+    },
+    {
+      "id": 45,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Seorang manusia. Di rumah besar saya."
+    },
+    {
+      "id": 46,
+      "teller": "Bloodfiend yang Bersujud",
+      "title": "Keluarga",
+      "content": "M-mohon maaf, Yang Mulia. Seharusnya kami tidak membiarkannya lewat, tetapi dia... dia menggunakan berbagai macam senjata yang luar biasa. Dia bersikeras untuk bisa menghadap Anda, Ayah."
+    },
+    {
+      "id": 47,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Jadi, kau seorang Pemburu Bloodfiend? Dan kau berhasil menembus penjagaan Anak-Anakku?"
+    },
+    {
+      "id": 48,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Aku memuji keahlianmu, manusia. Pasti tidak mudah melakukannya."
+    },
+    {
+      "id": 49,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Jadi, apa sebenarnya yang Anda cari dari audiens ini?"
+    },
+    {
+      "id": 50,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Apakah keinginanmu... untuk dilenyapkan tanpa meninggalkan jejak? Atau apakah keinginanmu untuk bergabung dengan Keluargaku?"
+    },
+    {
+      "id": 51,
+      "model": "바리",
+      "content": "... Tidak juga."
+    },
+    {
+      "id": 52,
+      "model": "바리",
+      "content": "Saya di sini untuk menantang Anda berduel."
+    },
+    {
+      "id": 53,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Sebuah duel."
+    },
+    {
+      "id": 54,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Aku tidak seperti Bloodfiend lainnya; aku tidak tertarik membunuh manusia demi kesenangan."
+    },
+    {
+      "id": 55,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Akan tetapi, aku juga bukan Bloodfiend yang begitu murah hati hingga membiarkan seorang manusia—yang dengan berani melangkah menuju ajalnya sendiri—pergi begitu saja tanpa konsekuensi."
+    },
+    {
+      "id": 56,
+      "model": "바리",
+      "content": "Manusia dan Bloodfiend sedang berperang di luar sana. Apa kau tahu soal itu?"
+    },
+    {
+      "id": 57,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Sekadar pertarungan di arena antara para Bloodfiend yang dahaganya tak pernah terpuaskan, melawan manusia-manusia yang telah belajar mengubah kebencian mereka menjadi kenikmatan."
+    },
+    {
+      "id": 58,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Aku tidak peduli dengan kemerosotan semacam itu."
+    },
+    {
+      "id": 59,
+      "model": "바리",
+      "content": "Mengapa Anda menolak untuk memihak?"
+    },
+    {
+      "id": 60,
+      "model": "바리",
+      "content": "Jika keluarga Anda sampai memihak... itu akan menandai berakhirnya perang secara tuntas."
+    },
+    {
+      "id": 61,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Bukankah sudah kukatakan padamu? Atau apakah kehidupan manusiamu yang singkat itu memerlukan penjelasan yang lebih sederhana?"
+    },
+    {
+      "id": 62,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Saya lebih memilih untuk tidak mengotori pakaian saya dalam perkelahian di dalam lubang. Saya menolak untuk merendahkan diri sampai ke tingkat seperti itu."
+    },
+    {
+      "id": 63,
+      "model": "바리",
+      "content": "... Begitukah."
+    },
+    {
+      "id": 64,
+      "model": "바리",
+      "content": "Aku... di sini untuk melakukan salah satu dari dua hal. Pertama, meyakinkanmu. Atau kedua, jika pilihan pertama ternyata tidak bisa dilakukan, menghabisimu."
+    },
+    {
+      "id": 65,
+      "model": "바리",
+      "content": "Karena kau lebih berbahaya daripada mereka berdua saat kau duduk di sini dan tidak melakukan apa-apa."
+    },
+    {
+      "id": 66,
+      "model": "바리",
+      "content": "Jadi, berduel-lah denganku."
+    },
+    {
+      "id": 67,
+      "model": "바리",
+      "content": "Kamu tidak akan mendapatkan kesempatan seperti ini lagi."
+    },
+    {
+      "id": 68,
+      "model": "바리",
+      "content": "Karena aku tahu persis apa yang kamu cari."
+    },
+    {
+      "id": 69,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Aha..."
+    },
+    {
+      "id": 70,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Bahkan saya pun tidak mengetahui hal itu..."
+    },
+    {
+      "id": 71,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... namun seorang manusia, yang tidak mengenal saya, yang baru pertama kali bertemu dengan saya hari ini, mengaku mengetahui hal itu?"
+    },
+    {
+      "id": 72,
+      "model": "바리",
+      "content": "Aku kenal kalian, Bloodfiend."
+    },
+    {
+      "id": 73,
+      "model": "바리",
+      "content": "Mereka yang dianugerahi umur lebih panjang daripada manusia, namun dikutuk untuk menjalani penderitaan yang jauh lebih besar di setiap detik dari umur yang lebih panjang itu."
+    },
+    {
+      "id": 74,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "……."
+    },
+    {
+      "id": 75,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Saya baru saja mengganti karpet di aula ini. Saya tidak ingin mengotorinya dengan darah manusia yang hina."
+    },
+    {
+      "id": 76,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Pergilah, dan anak-anakku di luar rumah besar ini akan berurusan denganmu."
+    },
+    {
+      "id": 77,
+      "model": "바리",
+      "content": "Jika Anda mengerahkan anak-anak Anda untuk membunuh saya..."
+    },
+    {
+      "id": 78,
+      "model": "바리",
+      "content": "Kau takkan pernah mengetahui sumber penderitaanmu. Kau akan terus seperti ini, tak berubah, terjebak dalam keadaan yang stagnan, tenggelam dalam kesengsaraanmu sendiri..."
+    },
+    {
+      "id": 79,
+      "model": "바리",
+      "content": "... sampai suatu hari, kenangan akan momen ini kembali kepadamu sebagai penyesalan."
+    },
+    {
+      "id": 80,
+      "model": "옛산초",
+      "title": "Ayah",
+      "content": "... Ayah."
+    },
+    {
+      "id": 81,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Jika Anda mengizinkan, saya akan menyingkirkan penyusup ini secara diam-diam.Jika Anda mengizinkan, saya akan menyingkirkan penyusup ini secara diam-diam."
+    },
+    {
+      "id": 82,
+      "model": "바리",
+      "content": "Ambil senjatamu."
+    },
+    {
+      "id": 83,
+      "model": "바리",
+      "content": "Terima tantangan duelku..."
+    },
+    {
+      "id": 84,
+      "model": "바리",
+      "content": "... dan saya berjanji kepada Anda, demi kehormatan saya sebagai seorang Fixer, bahwa saya akan memberikan apa yang sungguh-sungguh Anda cari."
+    },
+    {
+      "id": 85,
+      "model": "바리",
+      "content": "Saya bisa... memberikan Anda..."
+    },
+    {
+      "id": 86,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "……."
+    },
+    {
+      "id": 87,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Tidak ada manusia, apalagi Bloodfiend, yang pernah mampu mengimbangi kekuatanku."
+    },
+    {
+      "id": 88,
+      "model": "바리",
+      "content": "Kalau begitu, sepertinya saya akan mendapat kehormatan menjadi manusia pertama yang melakukannya."
+    },
+    {
+      "id": 89,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Menarik sekali."
+    },
+    {
+      "id": 90,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "……."
+    },
+    {
+      "id": 91,
+      "model": "산초",
+      "content": "Duel itu berlangsung selama tiga hari."
+    },
+    {
+      "id": 92,
+      "model": "산초",
+      "content": "Tiga hari tanpa pemenang."
+    },
+    {
+      "id": 93,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "……."
+    },
+    {
+      "id": 94,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "... Mengapa tidak beristirahat sejenak?"
+    },
+    {
+      "id": 95,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Sudah tiga hari berlalu."
+    },
+    {
+      "id": 96,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Tiga hari?"
+    },
+    {
+      "id": 97,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Ya, sudah terjadi tiga kali matahari terbit dan terbenam. Saya cukup yakin itu berarti sudah tiga hari."
+    },
+    {
+      "id": 98,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Namun, kita belum menentukan pemenangnya."
+    },
+    {
+      "id": 99,
+      "model": "바리",
+      "content": "... Sayang sekali."
+    },
+    {
+      "id": 100,
+      "model": "바리",
+      "content": "Di saat-saat seperti ini, kita masing-masing harus beristirahat yang cukup untuk memulihkan diri..."
+    },
+    {
+      "id": 101,
+      "model": "바리",
+      "content": "... dan berduel lagi di kemudian hari. Aku akan kembali."
+    },
+    {
+      "id": 102,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Anda akan menghentikan pertempuran sebelum berakhir, membiarkan musuh Anda beristirahat... bahkan berjanji untuk bertemu kembali di lain waktu?"
+    },
+    {
+      "id": 103,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Siapa yang menetapkan aturan-aturan aneh ini hingga menjadi hukum?"
+    },
+    {
+      "id": 104,
+      "model": "바리",
+      "content": "Fixers."
+    },
+    {
+      "id": 105,
+      "model": "바리",
+      "content": "Itu adalah hukum para Fixer."
+    },
+    {
+      "id": 106,
+      "model": "산초",
+      "content": "... Ayah membiarkan manusia itu pergi. Beliau bahkan tidak menyuruh kami, anak-anak-Nya, untuk menyerangnya, dan begitu saja urusannya selesai."
+    },
+    {
+      "id": 107,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Apakah kau benar-benar akan membiarkannya pergi, begitu saja? Seorang manusia yang dengan begitu lancang memperingatkan <i>kau</i>, dari antara semua Bloodfiend—bahwa ia akan kembali?"
+    },
+    {
+      "id": 108,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "……."
+    },
+    {
+      "id": 109,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Katanya, itu adalah 'hukum' mereka."
+    },
+    {
+      "id": 110,
+      "place": "Beberapa hari kemudian...",
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Itu dia lagi, Sancho. Pergilah katakan padanya bahwa ayahmu hari ini sedang tidak sehat dan tidak punya waktu untuk meladeni duel."
+    },
+    {
+      "id": 111,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Katakan sendiri padanya."
+    },
+    {
+      "id": 112,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Saya mulai lelah dengan ini."
+    },
+    {
+      "id": 113,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Apa kesenangan yang didapat wanita itu dari pertikaian ini? Setidaknya dia bisa bersikap sopan dengan datang ke gerbang kita sambil membawa aneka hidangan..."
+    },
+    {
+      "id": 114,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Mana saya tahu?"
+    },
+    {
+      "id": 115,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Satu hal yang saya yakini adalah penyusup ini tidak akan pernah membiarkan kita tenang sampai kita membuka gerbang kita."
+    },
+    {
+      "id": 116,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Omong-omong... kenapa aku sampai setuju dengan sesuatu yang begitu menjengkelkan?"
+    },
+    {
+      "id": 117,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Sudah saatnya kita mengakhiri ini, Ayah."
+    },
+    {
+      "id": 118,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Saya sama sekali tidak senang menyampaikan ini kepada Anda, tetapi..."
+    },
+    {
+      "id": 119,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "... Tidak pantas bagi reputasimu untuk terlibat dalam duel melawan manusia biasa selama ini."
+    },
+    {
+      "id": 120,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Anak-anak yang lain... mengatakan sesuatu."
+    },
+    {
+      "id": 121,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Kamu akan memahami betapa sulitnya menghadapi anak-anak saat kamu memiliki keturunan sendiri."
+    },
+    {
+      "id": 122,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Sudah berapa kali saya katakan padamu? Saya menolak melakukan hal semacam itu."
+    },
+    {
+      "id": 123,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Kau sungguh tega."
+    },
+    {
+      "id": 124,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Jangan khawatir. Saya berniat untuk mengakhiri ini hari ini. Saya sudah merencanakannya sejak lama."
+    },
+    {
+      "id": 125,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Apakah Anda yakin tidak memerlukan bantuan saya?"
+    },
+    {
+      "id": 126,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Saya seharusnya cukup untuk membuat keadaan berbalik menguntungkan Anda."
+    },
+    {
+      "id": 127,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Tidak apa-apa."
+    },
+    {
+      "id": 128,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Ini adalah sebuah duel, bukan? Sebuah duel haruslah adil dan jujur."
+    },
+    {
+      "id": 129,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "……."
+    },
+    {
+      "id": 130,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Bukankah itu yang dia katakan terakhir kali, kata demi kata?"
+    },
+    {
+      "id": 131,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Ada sesuatu mengenai... hukum para Fixer."
+    },
+    {
+      "id": 132,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "... Jadi, apa sebenarnya yang dimaksud dengan Fixer?"
+    },
+    {
+      "id": 133,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Saya tidak tahu."
+    },
+    {
+      "id": 134,
+      "model": "산초",
+      "content": "Duel konyol itu terus berlanjut tanpa ada tanda-tanda akan berakhir."
+    },
+    {
+      "id": 135,
+      "model": "산초",
+      "content": "Dan saya mendapati diri saya mengukur waktu, layaknya seorang... wasit."
+    },
+    {
+      "id": 136,
+      "place": "Beberapa hari kemudian...",
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Sudah waktunya."
+    },
+    {
+      "id": 137,
+      "model": "바리",
+      "content": "Fiuh~ Hampir saja. Kukira akhirnya akan ada pemenang dalam duel ini."
+    },
+    {
+      "id": 138,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Saya ingin menanyakan sesuatu kepada Anda."
+    },
+    {
+      "id": 139,
+      "model": "바리",
+      "content": "Ya?"
+    },
+    {
+      "id": 140,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Katakanlah... apa itu seorang Fixer?"
+    },
+    {
+      "id": 141,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Apa sebenarnya 'Fixer' ini, yang membuatmu begitu gigih dan... keras kepala?"
+    },
+    {
+      "id": 142,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Anda juga sempat menyinggung soal hukum mereka saat pertemuan pertama kita... Apakah kehormatan para Fixer begitu penting, sampai-sampai Anda rela mempertaruhkan nyawa karenanya?"
+    },
+    {
+      "id": 143,
+      "model": "바리",
+      "content": "... Saya bisa beri tahu Anda jika Anda mau."
+    },
+    {
+      "id": 144,
+      "model": "산초",
+      "content": "Lalu keduanya secara bersamaan menurunkan senjata mereka."
+    },
+    {
+      "id": 145,
+      "place": "Beberapa hari kemudian...",
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Sekarang kamu menantikan kedatangannya, bukan? Kamu sedang <i>menunggu</i> dirinya."
+    },
+    {
+      "id": 146,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Kesalahannya ada pada manusia itu. Beraninya dia memotong ceritanya begitu saja tepat di bagian puncak!"
+    },
+    {
+      "id": 147,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Ah, dia sudah datang. Dia sudah datang! Biarkan dia masuk, ya?"
+    },
+    {
+      "id": 148,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "……."
+    },
+    {
+      "id": 149,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Lantas, apa yang terjadi pada orang bodoh yang talinya putus tepat pada saat itu?"
+    },
+    {
+      "id": 150,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Tidak, saya harus tahu dulu apa yang terjadi pada kakak-beradik itu."
+    },
+    {
+      "id": 151,
+      "model": "바리",
+      "content": "Si bodoh yang berpegangan pada seutas tali lapuk jatuh ke tanah, dan kakak beradik itu pun hidup bahagia selamanya."
+    },
+    {
+      "id": 152,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Sungguh kisah yang mendebarkan. Kedua tanganku sampai basah kuyup karena ketegangan yang luar biasa."
+    },
+    {
+      "id": 153,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Sancho."
+    },
+    {
+      "id": 154,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Kapan kamu menyelinap mendekat ke dalam percakapan kami?"
+    },
+    {
+      "id": 155,
+      "place": "Beberapa hari kemudian, sekali lagi...",
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Bari, apakah kau ingat tempat yang kau ceritakan kepadaku saat kita terakhir bertemu?"
+    },
+    {
+      "id": 156,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "'Taman hiburan' ini."
+    },
+    {
+      "id": 157,
+      "model": "바리",
+      "content": "Mhm."
+    },
+    {
+      "id": 158,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Akankah Anda membicarakannya lagi dengan saya?"
+    },
+    {
+      "id": 159,
+      "model": "옛산초",
+      "content": "Haah... Ayah, ini sudah yang ketujuh kalinya—"
+    },
+    {
+      "id": 160,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Namun, tidak ada buku mengenai kisah-kisah kepahlawanan yang pernah menyebutkan perihal 'taman hiburan'."
+    },
+    {
+      "id": 161,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Jadi, bagaimana? Katakan padaku, gambarkan pemandangan itu."
+    },
+    {
+      "id": 162,
+      "place": -1,
+      "model": "바리",
+      "content": "Anak-anak masuk ke sana sambil menggenggam erat tangan orang tua mereka."
+    },
+    {
+      "id": 163,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Bagaimana dengan ekspresi mereka?"
+    },
+    {
+      "id": 164,
+      "model": "바리",
+      "content": "Tampak begitu berseri-seri dengan senyuman paling bahagia dan paling cerah di dunia."
+    },
+    {
+      "id": 165,
+      "model": "바리",
+      "content": "Semuanya mengenakan bando cantik atau topeng yang rumit."
+    },
+    {
+      "id": 166,
+      "model": "바리",
+      "content": "Dan mereka memainkan musik yang begitu menarik dan seru sepanjang tahun."
+    },
+    {
+      "id": 167,
+      "model": "바리",
+      "content": "Orang-orang juga menari mengikuti musik."
+    },
+    {
+      "id": 168,
+      "model": "바리",
+      "content": "Para tamunya bebas melakukan apa pun yang mereka inginkan."
+    },
+    {
+      "id": 169,
+      "model": "바리",
+      "content": "Ikuti permainan adu ketepatan menembak di lapangan tembak. Jelajahi rumah besar yang menyeramkan dan berhantu."
+    },
+    {
+      "id": 170,
+      "place": "Beberapa hari kemudian, sekali lagi...",
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Aku... aku tidak paham apa maksud dari semua ini."
+    },
+    {
+      "id": 171,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Bagaimana dengan... 'wahana' ini?"
+    },
+    {
+      "id": 172,
+      "model": "바리",
+      "content": " Ini disebut komidi putar. Para pengunjung masing-masing menaiki seekor kuda yang bergerak berputar-putar."
+    },
+    {
+      "id": 173,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Mereka menunggang kuda hanya untuk berputar-putar? Sungguh sama sekali tidak bermakna."
+    },
+    {
+      "id": 174,
+      "model": "바리",
+      "content": "Nah, yang satu ini disebut 'kincir Ria'. Manusia menggunakannya untuk melihat pemandangan dari ketinggian."
+    },
+    {
+      "id": 175,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Bukan hanya menciptakan sesosok raksasa yang ukurannya ribuan kali lipat dari manusia, mereka bahkan berani masuk ke dalam tubuhnya? Sungguh cara yang luar biasa untuk menaklukkan rasa takut."
+    },
+    {
+      "id": 176,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "Anda benar-benar salah paham mengenai apa ini sebenarnya."
+    },
+    {
+      "id": 177,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Saya telah mencetuskan sebuah gagasan yang sangat cerdas."
+    },
+    {
+      "id": 178,
+      "model": "옛산초",
+      "title": "Keluarga",
+      "content": "... Dan di sinilah Anda berhenti mendengarkannya."
+    },
+    {
+      "id": 179,
+      "model": "바리",
+      "content": "Begitu katanya. Haruskah aku?"
+    },
+    {
+      "id": 180,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Kalian berdua jadi makin mirip dalam hal-hal yang paling buruk."
+    },
+    {
+      "id": 181,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "... Saya ingin membuatnya sendiri."
+    },
+    {
+      "id": 182,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Sebuah 'taman hiburan', tempat manusia dan Bloodfiend dapat hidup berdampingan dengan bahagia."
+    },
+    {
+      "id": 183,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Akan kusebut itu..."
+    },
+    {
+      "id": 184,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "La Manchaland."
+    },
+    {
+      "id": 185,
+      "model": "산초",
+      "content": "Selangkah demi selangkah."
+    },
+    {
+      "id": 186,
+      "model": "산초",
+      "content": "Satu."
+    },
+    {
+      "id": 187,
+      "model": "산초",
+      "content": "Dua."
+    },
+    {
+      "id": 188,
+      "model": "산초",
+      "content": "Tiga. Saya mendapati diri saya perlahan-lahan larut dalam kisah-kisahnya."
+    },
+    {
+      "id": 189,
+      "model": "산초",
+      "content": "Begitulah impiannya... menjadi impianku..."
+    },
+    {
+      "id": 190,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "산초",
+      "content": "Namun tidak lama kemudian..."
+    },
+    {
+      "id": 191,
+      "model": "산초",
+      "content": "... sebelum benda itu rusak dan disingkirkan."
+    },
+    {
+      "id": 192,
+      "model": "산초",
+      "content": "Seperti Ayahku."
+    },
+    {
+      "id": 193,
+      "model": "이상",
+      "content": "Namun, ada pemahaman yang melampaui penglihatan."
+    },
+    {
+      "id": 194,
+      "model": "이상",
+      "content": "Mengapa, mengapa La Manchaland tidak ada untuk selamanya, melainkan justru hendak lenyap hanya dalam hitungan jam setelah kemunculannya?"
+    },
+    {
+      "id": 195,
+      "model": "이상",
+      "content": "Ini tak lain adalah penyampaian terakhir dari Ayahmu, sebuah pesan yang terus membekas mengenai kehendak beliau."
+    },
+    {
+      "id": 196,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 197,
+      "model": "산초",
+      "content": "Ayah memberiku Rocinante agar aku bisa memulai petualanganku sendiri."
+    },
+    {
+      "id": 198,
+      "model": "산초",
+      "content": "Namun, tak satu pun dari kisah-kisahku itu nyata. Semuanya... palsu."
+    },
+    {
+      "id": 199,
+      "model": "산초",
+      "content": "Dulu aku pernah minum dari Sungai Kelupaan... dulu aku pernah mengurung diriku dalam sel yang kubuat sendiri... hari demi hari kuhabiskan dengan tenggelam dalam buku-buku karya para 'Fixer' ini."
+    },
+    {
+      "id": 200,
+      "model": "산초",
+      "content": "Dan hal itu telah menodai kisah saya dengan kebohongan kosong serta hiperbola."
+    },
+    {
+      "id": 201,
+      "model": "산초",
+      "content": "Apa yang selama ini selalu kamu katakan kepadaku?"
+    },
+    {
+      "id": 202,
+      "model": "산초",
+      "content": "Bahwa sudah saatnya saya terbangun dari delusi saya."
+    },
+    {
+      "id": 203,
+      "model": "산초",
+      "content": "Ya. Kurasa sekaranglah saatnya aku sadar kembali."
+    }
+  ]
+}
