@@ -1,0 +1,343 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "La Manchaland, Masa Lalu",
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 1,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Semakin banyak Bloodfiend yang mulai menderita."
+    },
+    {
+      "id": 2,
+      "model": "돌시네아하편",
+      "content": "Sancho."
+    },
+    {
+      "id": 3,
+      "model": "돌시네아하편",
+      "content": "Betapa tidak sopannya Anda mencoba menceramahi Ayah kami?"
+    },
+    {
+      "id": 4,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Saya hanya memberitahukan kepadanya mengenai apa yang saya lihat di luar sana."
+    },
+    {
+      "id": 5,
+      "model": "키호테",
+      "content": "Ah, Sancho. Aku telah berdiskusi dengan Dulcinea mengenai rute untuk parade tersebut."
+    },
+    {
+      "id": 6,
+      "model": "키호테",
+      "content": "Sepertinya Wilayahmu adalah yang paling populer di antara semuanya, Dulcinea."
+    },
+    {
+      "id": 7,
+      "model": "돌시네아하편",
+      "content": "Tentu saja. Sudah menjadi sifat segala sesuatu untuk tertarik pada keindahan tanpa kuasa untuk menolaknya."
+    },
+    {
+      "id": 8,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 9,
+      "model": "돌시네아하편",
+      "content": "……."
+    },
+    {
+      "id": 10,
+      "model": "키호테",
+      "content": "Kalau dipikir-pikir, sepertinya aku belum pernah melihat kalian berdua saling bertukar lebih dari tiga kalimat."
+    },
+    {
+      "id": 11,
+      "model": "키호테",
+      "content": "Kalian berdua adalah Kindred Kedua milikku, bukan? Kalian bersaudara. Sancho, maukah kau menjadi 'kakak perempuan'?"
+    },
+    {
+      "id": 12,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Sama sekali tidak. Saya sangat tidak menyukai gagasan ini."
+    },
+    {
+      "id": 13,
+      "model": "키호테",
+      "content": "Kalau begitu, mungkin saya akan menyarankan 'adik perempuan'—"
+    },
+    {
+      "id": 14,
+      "model": "돌시네아하편",
+      "content": "Kini aku akan pamit, wahai Ayah."
+    },
+    {
+      "id": 15,
+      "model": "돌시네아하편",
+      "content": "... Juga."
+    },
+    {
+      "id": 16,
+      "model": "돌시네아하편",
+      "content": "Mohon pertimbangkan saran kami terkait Relik tersebut."
+    },
+    {
+      "id": 17,
+      "model": "키호테",
+      "content": "Ya, saya akan melakukannya."
+    },
+    {
+      "id": 18,
+      "place": "Sebuah Kastel, Masa Lalu",
+      "model": "키호테",
+      "content": "Kau datang pada saat yang paling tepat, Sancho. Lihatlah, kemarin aku telah menemukan sebuah Relik untuk kita."
+    },
+    {
+      "id": 19,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Kamu masih mencari mereka...?"
+    },
+    {
+      "id": 20,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Kupikir kau sudah menyerah dengan gagasan itu. Kesatria Rembulan Putih telah mengungkap bahwa benda terakhir yang susah payah kau dapatkan itu ternyata hanyalah barang palsu."
+    },
+    {
+      "id": 21,
+      "model": "키호테",
+      "content": "Namun, pedagang itu mengeklaim bahwa barang yang satu ini memiliki kualitas asli."
+    },
+    {
+      "id": 22,
+      "model": "키호테",
+      "content": "Perhatikan pola arsiran di sini; polanya identik dengan penggambaran helm yang dikenakan oleh Fixer pendiri Asosiasi Hana."
+    },
+    {
+      "id": 23,
+      "model": "키호테",
+      "content": "Bandingkan dengan ilustrasi ini. Apakah Anda melihat kemiripannya?"
+    },
+    {
+      "id": 24,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 25,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Mereka menipumu. Lagi."
+    },
+    {
+      "id": 26,
+      "model": "키호테",
+      "content": "... Sialan, aku sudah punya firasat. Biar pedagang itu masuk neraka saja."
+    },
+    {
+      "id": 27,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Mengapa Anda begitu gigih mencari pernak-pernik ini?"
+    },
+    {
+      "id": 28,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Kamu sudah cukup kuat tanpa bantuan dari Relik-relik ini."
+    },
+    {
+      "id": 29,
+      "model": "키호테",
+      "content": "Bukan karena kekuatannya aku mencari benda-benda itu. Yang sungguh kucari adalah aroma tubuh para Fixer yang pernah mengenakannya, riwayat hidup mereka, serta kisah-kisah yang mereka simpan..."
+    },
+    {
+      "id": 30,
+      "model": "키호테",
+      "content": "... Kamu tampak seperti sedang menatap orang gila."
+    },
+    {
+      "id": 31,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Syukurlah. Setidaknya penglihatanmu dalam kondisi baik."
+    },
+    {
+      "id": 32,
+      "model": "키호테",
+      "content": "Ini tidak bisa dibiarkan. Jauh lebih baik jika aku sendiri yang pergi ke sana untuk mendapatkan Relik-relik itu."
+    },
+    {
+      "id": 33,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Itu semua memang bagus, tapi apakah Anda mendengar apa yang harus saya sampaikan tadi? Yaitu..."
+    },
+    {
+      "id": 34,
+      "model": "키호테",
+      "content": "... Bahwa Bloodfiend sedang menderita?"
+    },
+    {
+      "id": 35,
+      "model": "키호테",
+      "content": "Saya tidak menyangka jalan yang kita tempuh ini akan menjadi jalan yang mudah dan beraspal."
+    },
+    {
+      "id": 36,
+      "model": "키호테",
+      "content": "Namun, kita akan mengatasi ini bersama-sama, selama kita mampu menyesuaikan diri dengan keadaan ini."
+    },
+    {
+      "id": 37,
+      "model": "키호테",
+      "content": "Anda sendiri tampaknya cukup berhasil, lho."
+    },
+    {
+      "id": 38,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "……."
+    },
+    {
+      "id": 39,
+      "model": "키호테",
+      "content": "Oh, dan Sancho... aku telah mencetuskan sebuah gagasan yang sungguh jenius."
+    },
+    {
+      "id": 40,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Ada apa lagi kali ini...?"
+    },
+    {
+      "id": 41,
+      "model": "키호테",
+      "content": "Kali ini benar-benar jenius, jadi saya akan membiarkan Anda menarik napas dalam-dalam sebelum saya mengatakan apa pun. Apakah Anda siap?"
+    },
+    {
+      "id": 42,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Ya..."
+    },
+    {
+      "id": 43,
+      "model": "키호테",
+      "content": "Maukah kau memulai petualangan di sisiku?"
+    },
+    {
+      "id": 44,
+      "place": "Bilik Pengakuan, Masa Lalu",
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Bagaimana jalannya konsultasi tersebut?"
+    },
+    {
+      "id": 45,
+      "model": "신부하편",
+      "content": "……."
+    },
+    {
+      "id": 46,
+      "model": "신부하편",
+      "content": "Semuanya damai. Tenang, seperti biasanya."
+    },
+    {
+      "id": 47,
+      "model": "신부하편",
+      "content": "Ngomong-ngomong, apakah Anda sudah mengonsumsi dosis harian hemobar Anda hari ini?"
+    },
+    {
+      "id": 48,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Ya."
+    },
+    {
+      "id": 49,
+      "model": "신부하편",
+      "content": "Sangat bagus."
+    },
+    {
+      "id": 50,
+      "model": "신부하편",
+      "content": "Ah, aku dengar-dengar kamu sedang bersiap untuk memulai sebuah 'petualangan' bersama Ayah."
+    },
+    {
+      "id": 51,
+      "model": "신부하편",
+      "content": "Memikirkan hal itu saja..."
+    },
+    {
+      "id": 52,
+      "model": "신부하편",
+      "content": "... Saya sudah tidak sabar lagi."
+    },
+    {
+      "id": 53,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Kamu... Tidak, bukan apa-apa. Sekarang, silakan tinggalkan aku."
+    },
+    {
+      "id": 54,
+      "place": -1,
+      "model": "산초",
+      "content": "Saya tidak begitu dekat dengannya sampai-sampai bisa begitu saja memanggilnya dan menanyakan apa maksud sebenarnya di balik jeda tersebut."
+    },
+    {
+      "id": 55,
+      "model": "산초",
+      "content": "Jadi, aku membiarkannya pergi."
+    },
+    {
+      "id": 56,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "산초",
+      "content": "Kami tidak akan pernah bisa terbiasa dengannya."
+    },
+    {
+      "id": 57,
+      "model": "산초",
+      "content": "Kekurangan darah... itu tidak sebanding dengan saat seseorang kehilangan makanan favoritnya."
+    },
+    {
+      "id": 58,
+      "model": "산초",
+      "content": "Hal itu merenggut segala sesuatu yang membuat kami bahagia."
+    },
+    {
+      "id": 59,
+      "model": "산초",
+      "content": "Diliputi kesengsaraan, dengan naif terus berpegang pada keyakinan bahwa segalanya akan baik-baik saja. Perlahan, kami..."
+    },
+    {
+      "id": 60,
+      "model": "산초",
+      "content": "Kami tumbuh dalam kekurangan."
+    },
+    {
+      "id": 61,
+      "model": "이스마엘",
+      "content": "Jadi, itulah..."
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "... saat kalian berdua meninggalkan La Manchaland untuk pergi bertualang."
+    }
+  ]
+}
