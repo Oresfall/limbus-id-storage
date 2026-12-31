@@ -1,0 +1,334 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "산초",
+      "content": "Kamu tidak pernah lari dari berbagai hal. Kamu hanya sempat mengalami saat-saat kehilangan kendali sesaat."
+    },
+    {
+      "id": 1,
+      "model": "산초",
+      "content": "Kau, yang nasibnya memang terkutuk oleh penyakit ini..."
+    },
+    {
+      "id": 2,
+      "model": "산초",
+      "content": "... mampu merasakan cinta. Bahkan saat pikiranmu menderita akibat dahaga yang menyesakkan dan membuat kering ini..."
+    },
+    {
+      "id": 3,
+      "model": "산초",
+      "content": "Itulah sebabnya kau menyelamatkan hidupku dari ambang kematian... mencoba membagikan kasih sayangmu..."
+    },
+    {
+      "id": 4,
+      "place": "Terkubur dalam Abu, Di Suatu Tempat, Masa Lalu",
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Katakan padaku. Mengapa kau mencari kematian?"
+    },
+    {
+      "id": 5,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Karena aku ingin menjauh dari rasa sakit itu."
+    },
+    {
+      "id": 6,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Aneh sekali. Bukankah kebanyakan manusia menimpakan penderitaan kepada orang lain agar mereka sendiri terbebas dari penderitaan mereka sendiri?"
+    },
+    {
+      "id": 7,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Bagaimana mungkin menyakiti orang lain bisa membantu... padahal rasa sakitku ini berasal dari... hawa dingin yang tak berujung?"
+    },
+    {
+      "id": 8,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Di mana keluargamu? Saudara-saudaramu?"
+    },
+    {
+      "id": 9,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "Aku tidak pernah memiliki siapa pun, bahkan sejak hari aku dilahirkan. Yang aku kenal hanyalah... dingin... kesepian..."
+    },
+    {
+      "id": 10,
+      "teller": "Sancho",
+      "title": "???",
+      "content": "... Jadi, aku ingin membakar diriku hingga menjadi abu, seolah-olah aku tidak pernah ada di sini."
+    },
+    {
+      "id": 11,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Kemudian..."
+    },
+    {
+      "id": 12,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "... izinkan aku menganugerahimu keinginan untuk hidup."
+    },
+    {
+      "id": 13,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Keluarga yang akan kuberikan kepadamu akan senantiasa berada di sisimu. Ikutlah denganku."
+    },
+    {
+      "id": 14,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Anda mungkin mengenal nama saya sebagai Quixote."
+    },
+    {
+      "id": 15,
+      "model": "키호테",
+      "title": "Bloodfiend",
+      "content": "Atau Don Quixote; 'Don' sebagai penanda kebangsawanan saya."
+    },
+    {
+      "id": 16,
+      "place": -1,
+      "model": "산초",
+      "content": "... Dan..."
+    },
+    {
+      "id": 17,
+      "model": "산초",
+      "content": "... membuat jantungku berdetak sekali lagi..."
+    },
+    {
+      "id": 18,
+      "place": "Desa Para Gembala, Masa Lalu.",
+      "model": "키호테",
+      "content": "Sancho. Demikianlah petualangan kita dimulai."
+    },
+    {
+      "id": 19,
+      "model": "키호테",
+      "content": "Kita tidak akan mendapatkan bantuan apa pun, entah itu dari Bloodfiend atau bukan! Hanya kita berdua melawan dunia."
+    },
+    {
+      "id": 20,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Aku tahu."
+    },
+    {
+      "id": 21,
+      "model": "키호테",
+      "content": "Kurasa kita akan menjumpai banyak ksatria dalam perjalanan kita; banyak di antara mereka yang mungkin akan menantangku berduel. Kau akan menjagaku saat saat itu tiba, bukan? Kau harus menyerang musuh-musuh kita dengan hati yang tidak mengenal rasa takut."
+    },
+    {
+      "id": 22,
+      "model": "키호테",
+      "content": "Ah, dan bagaimana bisa aku melupakannya? Mulai saat ini, kita juga harus menanggalkan identitas kita sebagai Bloodfiend."
+    },
+    {
+      "id": 23,
+      "model": "키호테",
+      "content": "Dengan kata lain, kita harus tampil dan berperilaku sebagaimana manusia pada umumnya."
+    },
+    {
+      "id": 24,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "... Aku pun tahu hal itu. Itulah sebabnya kau mengubah Rocinante-mu menjadi berwujud seekor kuda, betapapun janggal kelihatannya."
+    },
+    {
+      "id": 25,
+      "model": "키호테",
+      "content": "Dulu ia memiliki surai yang begitu indah dan menjuntai, berwarna darah..."
+    },
+    {
+      "id": 26,
+      "model": "로시난테",
+      "teller": "Rocinante",
+      "content": "<i>Iii-hi-hi...</i>"
+    },
+    {
+      "id": 27,
+      "model": "키호테",
+      "content": "Sayang sekali. Bahkan Rocinante merasa penampilan ini tidak menyenangkan. Ia menghela napas panjang, sesuatu yang sangat tidak seperti biasanya..."
+    },
+    {
+      "id": 28,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Apa kau bahkan tahu di mana letak 'kedai' yang sulit ditemukan itu?"
+    },
+    {
+      "id": 29,
+      "model": "키호테",
+      "content": "Bukankah itu tanggung jawab Anda untuk mengetahuinya?"
+    },
+    {
+      "id": 30,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Aku sudah mendekam di kastil itu selama kurun waktu yang kurang lebih sama dengan lamanya kau berada di sana, jika diukur dengan tolok ukur yang berarti. Bagaimana mungkin aku tahu?"
+    },
+    {
+      "id": 31,
+      "model": "키호테",
+      "content": "Kau benar-benar keterlaluan. Belum pernah sekalipun aku melihat atau mendengar seorang Anak berbicara begitu kurang ajar kepada Kindred yang lebih tinggi."
+    },
+    {
+      "id": 32,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Bukankah kita seharusnya tampil dan berperilaku layaknya manusia? Lagipula, ini kan seharusnya menjadi sebuah petualangan."
+    },
+    {
+      "id": 33,
+      "model": "키호테",
+      "content": "Omong-omong, Sancho tersayang. Tadi aku sempat mendengar percakapan para pengembara itu, dan katanya ada sebuah gua yang dihuni oleh seekor beruang pemakan manusia yang mengerikan."
+    },
+    {
+      "id": 34,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Serius, seekor <i>beruang</i>?"
+    },
+    {
+      "id": 35,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Aku bisa menghabisi hewan malang itu dalam waktu kurang dari tiga—"
+    },
+    {
+      "id": 36,
+      "model": "키호테",
+      "content": "Ah, ayolah. Di mana letak keseruannya kalau begitu? Kita akan melawan makhluk buas ini layaknya pertempuran yang pernah dihadapi dengan begitu gagah berani oleh para Fixer dalam buku-buku itu!"
+    },
+    {
+      "id": 37,
+      "place": -1,
+      "model": "산초",
+      "content": "Petualangan kami saat itu... penuh dengan kesalahan amatiran dan kepercayaan diri yang nekat, namun..."
+    },
+    {
+      "id": 38,
+      "place": "Desa Para Gembala, Masa Lalu.",
+      "model": "키호테",
+      "content": "Kita juga akan menyantap daging beruang!"
+    },
+    {
+      "id": 39,
+      "model": "키호테",
+      "content": "Bayangkan saja raut terkejut di wajah Dulcinea saat kita menceritakan kisah ini kepadanya."
+    },
+    {
+      "id": 40,
+      "model": "옛산초",
+      "title": "La Manchaland",
+      "content": "Ekspresi jijik akan lebih tepat."
+    },
+    {
+      "id": 41,
+      "place": -1,
+      "model": "산초",
+      "content": "Itu adalah masa-masa ketika jantungku berdetak lebih hidup daripada kapan pun sebelumnya."
+    },
+    {
+      "id": 42,
+      "place": "Sebuah Kastel, Masa Lalu",
+      "model": "키호테",
+      "content": "Malam kian mendekat dengan sangat cepat;"
+    },
+    {
+      "id": 43,
+      "model": "키호테",
+      "content": "Namun, engkau akan meretas jalan, membelah bayang-bayang menjadi dua."
+    },
+    {
+      "id": 44,
+      "model": "키호테",
+      "content": "Dengan restu dan persetujuan dari keluarga kami yang tiada duanya,"
+    },
+    {
+      "id": 45,
+      "model": "키호테",
+      "content": "Tantang dan taklukkan segala hal yang berbahaya."
+    },
+    {
+      "id": 46,
+      "model": "키호테",
+      "content": "Dan pada akhirnya—raihlah kebahagiaan sejati."
+    },
+    {
+      "id": 47,
+      "model": "키호테",
+      "content": "Demikianlah, sungguh tak terbantahkan."
+    },
+    {
+      "id": 48,
+      "model": "키호테",
+      "content": "Betapa megahnya petualangan-petualangan cerdik yang akan kulakukan hari ini."
+    },
+    {
+      "id": 49,
+      "model": "바리",
+      "content": "Yang juga merupakan... petualangan kita."
+    },
+    {
+      "id": 50,
+      "model": "바리",
+      "content": "Kau masih ingat kata-kata itu, bukan? Seorang Fixer harus menjaga pikirannya tetap jernih dari segala keburukan, tutur katanya bebas dari tipu daya, dan tindakannya senantiasa dilandasi belas kasih."
+    },
+    {
+      "id": 51,
+      "model": "바리",
+      "content": "Tunjukkan keberanian dalam petualangan, dan hadapi rasa sakit dalam penderitaan."
+    },
+    {
+      "id": 52,
+      "model": "바리",
+      "content": "Dan ingatlah, jangan lupakan belas kasih bagi mereka yang tertindas..."
+    },
+    {
+      "id": 53,
+      "model": "바리",
+      "content": "... dan yang terakhir namun tidak kalah pentingnya..."
+    },
+    {
+      "id": 54,
+      "model": "키호테",
+      "content": "... Kejarlah impianmu, meskipun itu berarti mempertaruhkan nyawamu dalam pengejarannya."
+    },
+    {
+      "id": 55,
+      "model": "바리",
+      "content": "Dan kita akan kembali ke sini lalu membahas semuanya, tidak peduli berapa banyak bulan yang harus berlalu."
+    },
+    {
+      "id": 56,
+      "model": "바리",
+      "content": "Tentang semua petualangan luar biasa yang telah kita jalani."
+    },
+    {
+      "id": 57,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "산초",
+      "content": "Sekalipun aku sampai kehilangan akal sehatku..."
+    },
+    {
+      "id": 58,
+      "model": "산초",
+      "content": "Meskipun semua ini hanyalah kuda tiruan yang berlari berputar-putar di atas komidi putar… aku tidak ingin berhenti..."
+    },
+    {
+      "id": 59,
+      "model": "키호테빛",
+      "content": "Meskipun itu berarti Anda harus berjuang melawan penyakit yang tak dapat disembuhkan ini? Meskipun Anda harus menentang darah daging Anda sendiri, yaitu Ayah Anda?"
+    }
+  ]
+}
