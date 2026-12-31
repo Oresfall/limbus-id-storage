@@ -1,0 +1,460 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego",
+      "model": "가시춘",
+      "content": "Apa... apa itu benar-benar gadis yang sama yang mempermalukan dirinya sendiri dalam duel melawan anggota Cinq Fixer? Bagaimana bisa dia menghabisi begitu banyak Bloodfiend dengan usaha yang begitu minim...?"
+    },
+    {
+      "id": 1,
+      "content": "Setiap kali Bloodbag atau Bloodfiend mendekat ke arahnya, Don Quixote melumpuhkan mereka dengan serangan kilat yang menyilaukan."
+    },
+    {
+      "id": 2,
+      "model": "로쟈",
+      "content": "Apakah dia menyembunyikan kekuatannya...? Tidak, sepertinya bukan begitu. Tapi..."
+    },
+    {
+      "id": 3,
+      "model": "로쟈",
+      "content": "... Dia itu Bloodfiend...?"
+    },
+    {
+      "id": 4,
+      "model": "오티스",
+      "content": "Sungguh konyol. Makhluk itu, yang menipu kita dengan nama palsu Don Quixote, ternyata adalah seorang Bloodfiend selama ini?"
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Bersembunyi dan mengintai, berpura-pura menjadi manusia..."
+    },
+    {
+      "id": 6,
+      "model": "그레고르",
+      "content": "Sudah cukup. Tidakkah menurutmu itu berlebihan?"
+    },
+    {
+      "id": 7,
+      "model": "오티스",
+      "content": "Saya bisa saja bersikap jauh lebih buruk jika saya mau. Namun, saya cukup tahu diri untuk menahan diri di hadapan Manajer Eksekutif."
+    },
+    {
+      "id": 8,
+      "content": "Outis tidak menyembunyikan rasa jijiknya. Ia menatap ke arah Faust dengan ekspresi yang sama persis."
+    },
+    {
+      "id": 9,
+      "model": "오티스",
+      "content": "Para petinggi perusahaan itu pastinya sudah tahu soal ini. Tentang si Bloodfiend ini—yang bersembunyi di tengah barisan kita layaknya seekor ular, menunggu saat yang tepat untuk menancapkan taringnya ke tubuh kita..."
+    },
+    {
+      "id": 10,
+      "model": "로쟈",
+      "content": "Tapi... cerita-cerita yang kita lihat tadi..."
+    },
+    {
+      "id": 11,
+      "model": "로쟈",
+      "content": "Dia tidak menyembunyikannya. Dia benar-benar percaya bahwa dirinya adalah manusia, bahwa namanya adalah Don Quixote."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "\"Berdasarkan cerita-cerita yang kita lihat tadi\", semua yang telah ia sampaikan kepada kita sejauh ini adalah kebohongan. Segala hal yang kita ketahui tentang dirinya adalah kebohongan."
+    },
+    {
+      "id": 13,
+      "model": "오티스",
+      "content": "Menurutmu, sudah berapa banyak manusia yang dibunuh oleh Bloodfiend ini di masa lalu?"
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "Saya memahami sifat munafik perusahaan ini, ya. Namun, menempatkan saya dan Manajer Eksekutif dalam situasi berisiko tinggi seperti itu, dan membiarkannya terjadi begitu saja adalah—"
+    },
+    {
+      "id": 15,
+      "model": "파우스트",
+      "content": "Kami tidak pernah 'membiarkannya begitu saja terjadi'."
+    },
+    {
+      "id": 16,
+      "model": "오티스",
+      "content": "Baiklah. Lalu sekarang bagaimana?"
+    },
+    {
+      "id": 17,
+      "model": "오티스",
+      "content": "Sepertinya kita tidak berada di sini untuk melenyapkan La Manchaland; karena dari sudut pandang saya, justru tampak seolah-olah kita malah membantu tempat itu untuk bersatu!"
+    },
+    {
+      "id": 18,
+      "model": "싱클레어",
+      "content": "Don Quixote..."
+    },
+    {
+      "id": 19,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 20,
+      "model": "산초",
+      "content": "Itu bukan nama saya."
+    },
+    {
+      "id": 21,
+      "model": "산초",
+      "content": "Itu nama Ayahku."
+    },
+    {
+      "id": 22,
+      "content": "Mata merah Don Quixote berkilat dengan mengancam ke arah Sinclair."
+    },
+    {
+      "id": 23,
+      "content": "... Sepasang mata yang sama persis, yang tak pernah ingin kulihat lagi."
+    },
+    {
+      "id": 24,
+      "model": "가면키호테",
+      "content": "……."
+    },
+    {
+      "id": 25,
+      "model": "가면키호테",
+      "content": "Sancho. Kau..."
+    },
+    {
+      "id": 26,
+      "model": "가면키호테",
+      "content": "……."
+    },
+    {
+      "id": 27,
+      "model": "가면키호테",
+      "content": "Jadi begitu..."
+    },
+    {
+      "id": 28,
+      "model": "가면키호테",
+      "content": "... Bahkan kau pun tak bisa berubah. Sedikit pun tidak."
+    },
+    {
+      "id": 29,
+      "model": "산초",
+      "content": "Tidak. Saya belum."
+    },
+    {
+      "id": 30,
+      "model": "산초",
+      "content": "Tidak ada... tidak ada yang berubah."
+    },
+    {
+      "id": 31,
+      "model": "산초",
+      "content": "Lihat aku."
+    },
+    {
+      "id": 32,
+      "model": "산초",
+      "content": "Rocinante-mu hanya menahanku untuk sesaat saja. Aku tetaplah Bloodfiend pengisap darah yang sama, yang tak bisa bertahan hidup tanpa membuat orang lain berdarah."
+    },
+    {
+      "id": 33,
+      "model": "산초",
+      "content": "Persis seperti bagaimana La Manchaland milikmu merosot hingga hanya menjadi tempat berburu bagi kami untuk memangsa manusia."
+    },
+    {
+      "id": 34,
+      "model": "가면키호테",
+      "content": "... Ya, memang begitu."
+    },
+    {
+      "id": 35,
+      "model": "가면키호테",
+      "content": "Saya salah..."
+    },
+    {
+      "id": 36,
+      "model": "가면키호테",
+      "content": "Manusia... tidak bisa berubah."
+    },
+    {
+      "id": 37,
+      "model": "가면키호테",
+      "content": "Kita tidak punya pilihan... selain hidup terbelenggu pada jalan yang ditentukan oleh <i>penyakit</i> ini."
+    },
+    {
+      "id": 38,
+      "model": "가면키호테",
+      "content": "Keluargaku, yang sangat kusayangi... telah mencoba meyakinkanku, untuk mengajakku memihak kepada mereka..."
+    },
+    {
+      "id": 39,
+      "model": "가면키호테",
+      "content": "... namun aku terlalu lambat. Akulah satu-satunya yang tidak mengerti, sampai semuanya sudah terlambat."
+    },
+    {
+      "id": 40,
+      "model": "산초",
+      "content": "Nicolina, Curiambro, Dulcinea... apakah ini ulah mereka? Apakah mereka telah menyiksamu sedemikian rupa?"
+    },
+    {
+      "id": 41,
+      "model": "가면키호테",
+      "content": "Ya. Takhta yang sangat cocok untuk penguasa yang begitu menyedihkan, bukan begitu...?"
+    },
+    {
+      "id": 42,
+      "model": "가면키호테",
+      "content": "Sancho... Kukira hatiku akan meluap oleh sukacita dan kebahagiaan saat kembali menatapmu..."
+    },
+    {
+      "id": 43,
+      "model": "가면키호테",
+      "content": "Namun, yang ada hanyalah... kesedihan..."
+    },
+    {
+      "id": 44,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 45,
+      "model": "가면키호테",
+      "content": "Kupikir kau... setidaknya kau akan menjelajahi dunia luar menggantikanku, mengalami petualangan yang jauh lebih indah daripada yang pernah kudengar..."
+    },
+    {
+      "id": 46,
+      "model": "가면키호테",
+      "content": "Namun, jiwa malang yang kulihat di hadapanku ini..."
+    },
+    {
+      "id": 47,
+      "model": "가면키호테",
+      "content": "Tidak ada bedanya denganku... ataupun keluargaku..."
+    },
+    {
+      "id": 48,
+      "place": "Fathoms of Ego - Labirin",
+      "model": "가면키호테",
+      "content": "... Just a blood-starved, red-eyed victim of this sickness..."
+    },
+    {
+      "id": 49,
+      "model": "단테",
+      "content": "<Ruang tempat kita berada... ruang ini... sedang berubah...>"
+    },
+    {
+      "id": 50,
+      "model": "싱클레어",
+      "content": "Emosinya pasti memengaruhi Golden Bough..."
+    },
+    {
+      "id": 51,
+      "model": "이스마엘",
+      "content": "Di dalam tubuh Paus Pucat yang kita temui di Great Lake..."
+    },
+    {
+      "id": 52,
+      "model": "이스마엘",
+      "content": "... itu adalah Golden Bough, bukan?"
+    },
+    {
+      "id": 53,
+      "model": "그레고르",
+      "content": "Ya... menyusup jauh ke dalam jantungnya."
+    },
+    {
+      "id": 54,
+      "model": "뫼르소",
+      "content": "Suatu bentuk keberadaan yang menyerupai parasitisme."
+    },
+    {
+      "id": 55,
+      "model": "히스클리프",
+      "content": "Jadi... sekarang bagaimana?"
+    },
+    {
+      "id": 56,
+      "model": "단테",
+      "content": "<…….>"
+    },
+    {
+      "id": 57,
+      "model": "오티스",
+      "content": "Manajer Eksekutif. Meskipun pria dengan Golden Bough yang tertancap di tubuhnya itu mungkin pernah menjadi sosok yang sangat kuat di masa lalu, tampaknya kekuatannya telah melemah drastis karena alasan yang tidak diketahui. Beri saja perintah, dan saya akan—"
+    },
+    {
+      "id": 58,
+      "model": "료슈",
+      "content": "Konyol. Bukan dia masalahnya di sini. Melainkan perempuan itu—aromanya berbeda."
+    },
+    {
+      "id": 59,
+      "content": "Ryōshū mengarahkan jarinya ke arah Don Quixote."
+    },
+    {
+      "id": 60,
+      "model": "료슈",
+      "content": "Beri tahu aku kalau kau berniat meminta kami melawannya, Jam. Aku ingin punya kesempatan untuk menghabiskan satu batang rokok terakhir sebelum berangkat."
+    },
+    {
+      "id": 61,
+      "model": "단테",
+      "content": "<Aku... akan mencoba bicara dengannya terlebih dahulu.>"
+    },
+    {
+      "id": 62,
+      "model": "이스마엘",
+      "content": "Aku akan ikut denganmu, Dante. Semuanya, lewat sini."
+    },
+    {
+      "id": 63,
+      "content": "Saya perlahan mendekati Don Quixote yang menatap saya dengan mata gelapnya; binar yang biasanya ada di matanya kini terasa seperti kenangan yang jauh."
+    },
+    {
+      "id": 64,
+      "model": "산초",
+      "content": "Mundur."
+    },
+    {
+      "id": 65,
+      "model": "산초",
+      "content": "Kau membawaku, seorang Kindred Kedua, ke sini dengan tujuan yang jelas."
+    },
+    {
+      "id": 66,
+      "model": "산초",
+      "content": "Agar aku dapat menghukum para Bloodfiend yang telah melakukan dosa sedemikian rupa terhadap Ayahku. Agar aku dapat mengakhiri keberadaannya yang menyesakkan dan tanpa makna."
+    },
+    {
+      "id": 67,
+      "model": "싱클레어",
+      "content": "Tapi kami... kami tidak tahu sama sekali. Bukan niat kami untuk—"
+    },
+    {
+      "id": 68,
+      "model": "파우스트",
+      "content": "Ya, itulah tepatnya niat kami."
+    },
+    {
+      "id": 69,
+      "content": "... Faust melangkah maju."
+    },
+    {
+      "id": 70,
+      "model": "파우스트",
+      "content": "Hanya aku dan Dante, yang tetap sadar selama peristiwa di kereta WARP, yang mengetahui hal ini."
+    },
+    {
+      "id": 71,
+      "model": "싱클레어",
+      "content": "Apa... yang kamu katakan?"
+    },
+    {
+      "id": 72,
+      "model": "파우스트",
+      "content": "... Kelalaian ini... tidak dapat dihindari. Faust dilarang menjadi pihak pertama yang mengungkapkan masa lalu seorang Sinner."
+    },
+    {
+      "id": 73,
+      "model": "료슈",
+      "content": "S.P.R."
+    },
+    {
+      "id": 74,
+      "model": "이스마엘",
+      "content": "Namun, itu bukan hanya demi Don Quixote. Ia menyembunyikan masa lalu Gregor. Masa lalu Sinclair. Ia tidak membahas keduanya sampai mereka sendiri siap untuk membicarakannya... atau sampai mereka terpaksa melakukannya."
+    },
+    {
+      "id": 75,
+      "model": "오티스",
+      "content": "... Menurut saya, menyamakan hal ini dengan kasus-kasus tersebut merupakan penyetaraan yang keliru, karena jelas sekali bahwa ini adalah bentuk tipu muslihat. Dia adalah musuh di tengah-tengah kita, yang membuat perbandingan Anda menjadi tidak relevan."
+    },
+    {
+      "id": 76,
+      "model": "히스클리프",
+      "content": "Sialan... apa kau tidak paham? Reaksimu inilah alasan kenapa mereka tidak memberi tahu kita!"
+    },
+    {
+      "id": 77,
+      "model": "가시춘",
+      "content": "... Berantakan."
+    },
+    {
+      "id": 78,
+      "model": "홍루",
+      "content": "Ahh... itu karena kita semua sangat peduli satu sama lain."
+    },
+    {
+      "id": 79,
+      "model": "이상",
+      "content": "Tolong, hentikan ini. Saya khawatir situasinya bisa menjadi tidak pantas jika kita terus terjerumus lebih jauh."
+    },
+    {
+      "id": 80,
+      "model": "로쟈",
+      "content": "Ya. Adik perempuan Hong Lu ada di sini memperhatikan kita, teman-teman."
+    },
+    {
+      "id": 81,
+      "content": "Don Quixote memperhatikan pertengkaran kami tanpa sepatah kata pun..."
+    },
+    {
+      "id": 82,
+      "content": "... sampai pertengkaran di antara para Sinner mulai mereda."
+    },
+    {
+      "id": 83,
+      "content": "Selama mereka terus bertengkar, saya memutar otak untuk mencari jalan keluar. Namun..."
+    },
+    {
+      "id": 84,
+      "model": "단테",
+      "content": "<Aku hanya berharap kamu... mengerti...>"
+    },
+    {
+      "id": 85,
+      "model": "단테",
+      "content": "<... dan kembalilah ke pihak kami. Menjadi salah satu dari kami lagi.>"
+    },
+    {
+      "id": 86,
+      "content": "... yang berhasil kusampaikan hanyalah harapan naif nan menyedihkan yang selama ini terus bersemayam di benakku."
+    },
+    {
+      "id": 87,
+      "model": "산초",
+      "content": "Menjadi salah satu dari kalian...?"
+    },
+    {
+      "id": 88,
+      "model": "산초",
+      "content": "Namun, kau tidak tahu tentang penderitaan kami selama berzaman-zaman. Kau tidak tahu tentang pertempuran kami, perjuangan kami, penderitaan hebat kami, serta kemenangan-kemenangan kami. Kurasa kau tidak akan pernah tahu."
+    },
+    {
+      "id": 89,
+      "model": "산초",
+      "content": "Saya akan menelaah satu per satu momen yang menyiksa itu secara perlahan dan membangkitkan kembali kenangan yang telah terkubur."
+    },
+    {
+      "id": 90,
+      "model": "산초",
+      "content": "Dan seiring dengan setiap ingatan, semuanya akan kembali muncul ke permukaan. Kemurkaan itu, kebencian itu, rasa muak itu."
+    },
+    {
+      "id": 91,
+      "model": "산초",
+      "content": "Jadi..."
+    },
+    {
+      "id": 92,
+      "model": "산초",
+      "content": "... aku tidak bisa lagi menjadi salah satu dari kalian."
+    }
+  ]
+}
