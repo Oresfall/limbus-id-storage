@@ -1,0 +1,679 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "산초",
+      "content": "Petualangan itu... telah berakhir."
+    },
+    {
+      "id": 1,
+      "model": "산초",
+      "content": "Dan dengan demikian, begitu pula impianku."
+    },
+    {
+      "id": 2,
+      "model": "싱클레어",
+      "content": "Ini belum berakhir."
+    },
+    {
+      "id": 3,
+      "model": "싱클레어",
+      "content": "Kami juga merupakan karakter yang cukup penting dalam petualanganmu, lho."
+    },
+    {
+      "id": 4,
+      "model": "싱클레어",
+      "content": "Kamu tidak bisa begitu saja... mengakhiri cerita ini tanpa bertanya kepada para pemerannya."
+    },
+    {
+      "id": 5,
+      "model": "산초",
+      "content": "Bodoh sekali..."
+    },
+    {
+      "id": 6,
+      "content": "Kata-kata penyangkalannya diwarnai oleh sesuatu yang baru, sesuatu yang sudah lama sekali tidak kami dengar."
+    },
+    {
+      "id": 7,
+      "content": "Antisipasi."
+    },
+    {
+      "id": 8,
+      "content": "Pintu terbuka sedikit."
+    },
+    {
+      "id": 9,
+      "content": "Sebuah celah sempit, namun tetap merupakan kesempatan yang diberikan oleh Sinclair... dan para Sinner kepadaku."
+    },
+    {
+      "id": 10,
+      "content": "Saya mengulurkan tangan dan meraih kesempatan itu melalui celah tersebut."
+    },
+    {
+      "id": 11,
+      "content": "Seperti yang selalu kulakukan."
+    },
+    {
+      "id": 12,
+      "content": "Persis seperti saat aku memutar balik waktu berulang kali agar tidak kehilangan mereka."
+    },
+    {
+      "id": 13,
+      "content": "Panggung. Narasi."
+    },
+    {
+      "id": 14,
+      "content": "Dan La Manchaland, dengan setiap gerak-geriknya yang terikat pada petunjuk panggungnya."
+    },
+    {
+      "id": 15,
+      "content": "Aku tahu apa yang harus kulakukan. Aliran itu harus kutemukan, aliran yang harus kujadikan tumpuan bagi diriku."
+    },
+    {
+      "id": 16,
+      "place": -1,
+      "model": "단테",
+      "content": "<Namun...>"
+    },
+    {
+      "id": 17,
+      "model": "단테",
+      "content": "<Don Quixote, yang merasa putus asa karena momen ini akan menjadi akhir dari kisahnya...>"
+    },
+    {
+      "id": 18,
+      "model": "단테",
+      "content": "<Masih menolak untuk menyerah.>"
+    },
+    {
+      "id": 19,
+      "model": "파우스트",
+      "content": "……."
+    },
+    {
+      "id": 20,
+      "model": "산초",
+      "content": "Hentikan."
+    },
+    {
+      "id": 21,
+      "model": "산초",
+      "content": "Saya telah kembali sadar, terbangun dari delusi saya."
+    },
+    {
+      "id": 22,
+      "model": "산초",
+      "content": "Mungkin dulu kau pernah menyebutku Don Quixote... namun kini, akulah Sancho."
+    },
+    {
+      "id": 23,
+      "model": "싱클레어",
+      "content": "... Akan tetapi, Don Quixote belum pernah menjalani petualangan seorang diri. Bagaimana mungkin ia menyerah, padahal ia tahu mereka semua mengandalkannya?"
+    },
+    {
+      "id": 24,
+      "model": "로쟈",
+      "content": "Wah! ... Siapa sangka, dia bisa melupakan sesuatu yang begitu penting—bahwa di dalam ceritanya, dia punya dua belas rekan sekaligus!"
+    },
+    {
+      "id": 25,
+      "model": "로쟈"
+    },
+    {
+      "id": 26,
+      "model": "그레고르",
+      "content": "Yah, tidak semua pertarungan berakhir dengan kemenangan gemilang."
+    },
+    {
+      "id": 27,
+      "model": "이스마엘",
+      "content": "Tapi setiap kali mereka berada di ambang kekalahan, dia pasti akan berteriak... 'Kita tidak akan pernah menyerah...!'... atau semacam itulah, kan?"
+    },
+    {
+      "id": 28,
+      "model": "이스마엘"
+    },
+    {
+      "id": 29,
+      "model": "이상",
+      "content": "Bersamaan dengan setiap keputusasaan, dengan setiap momen kemurungan dari rekan-rekannya..."
+    },
+    {
+      "id": 30,
+      "model": "이상",
+      "content": "... kekosongan akibat keputusasaan dipulihkan oleh kisah-kisah penuh keajaiban dari Don Quixote, sehingga pandangan mereka tidak melenceng dari perjalanan yang menuju impian mereka."
+    },
+    {
+      "id": 31,
+      "model": "이상",
+      "content": "Kisah-kisah tersebut begitu luar biasa cerdas dan brilian, hingga... memberikan tekad yang dibutuhkan banyak orang untuk bangkit kembali di saat-saat tergelap mereka."
+    },
+    {
+      "id": 32,
+      "model": "이상"
+    },
+    {
+      "id": 33,
+      "model": "히스클리프",
+      "content": "……."
+    },
+    {
+      "id": 34,
+      "model": "히스클리프",
+      "content": "Yah... eh... benar. Dan kita menghajar habis-habisan banyak sekali bajingan gila... atau sebut saja 'penjahat'."
+    },
+    {
+      "id": 35,
+      "model": "히스클리프",
+      "content": "Sempat melawan beberapa orang malang yang berubah menjadi serangga... juga menghadapi berbagai macam monster..."
+    },
+    {
+      "id": 36,
+      "model": "이스마엘",
+      "content": "Juga ikut tertelan oleh seekor Paus raksasa."
+    },
+    {
+      "id": 37,
+      "model": "료슈",
+      "content": "A.R.T."
+    },
+    {
+      "id": 38,
+      "model": "오티스",
+      "content": "Ya."
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Petualangan di atas kereta itu pun bisa menjadi kisah yang menarik."
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "Oh, dan ada juga orang-orang jahat yang berusaha merampas harta benda kita."
+    },
+    {
+      "id": 41,
+      "model": "홍루",
+      "content": "Kita benar-benar sering nyaris celaka."
+    },
+    {
+      "id": 42,
+      "model": "홍루"
+    },
+    {
+      "id": 43,
+      "model": "뫼르소",
+      "content": "Tidak ada tujuan yang bebas dari risiko semacam itu."
+    },
+    {
+      "id": 44,
+      "model": "로쟈",
+      "content": "Tapi ya, pada akhirnya, nama mereka benar-benar terpampang di mana-mana dalam surat kabar. Nama mereka jadi dikenal luas, layaknya bintang besar."
+    },
+    {
+      "id": 45,
+      "model": "로쟈"
+    },
+    {
+      "id": 46,
+      "model": "파우스트",
+      "content": "Dan mungkin... dia memiliki lebih dari dua belas pendamping..."
+    },
+    {
+      "id": 47,
+      "model": "파우스트",
+      "content": "... yang menyemangatinya."
+    },
+    {
+      "id": 48,
+      "model": "파우스트"
+    },
+    {
+      "id": 49,
+      "place": "Di Dalam Mercusuar Terbengkalai",
+      "model": "옛돈키",
+      "content": "Untuk... Fixer paling agung... dari Cinq..."
+    },
+    {
+      "id": 50,
+      "model": "옛돈키",
+      "content": "Kisahmu adalah sebuah cerita... yang sungguh mengharukan, sebuah cerita yang mampu menggerakkan gunung..."
+    },
+    {
+      "id": 51,
+      "model": "옛돈키",
+      "content": "Aku akan... mengenang kisahmu di antara setiap embusan napas... dalam keberadaanku..."
+    },
+    {
+      "id": 52,
+      "model": "옛돈키",
+      "content": "Dan aku... bercita-cita untuk menjadi... seorang penegak keadilan yang lurus... persis seperti dirimu."
+    },
+    {
+      "id": 53,
+      "model": "산초",
+      "content": "Ya..."
+    },
+    {
+      "id": 54,
+      "model": "산초",
+      "content": "... Entah bagaimana, surat-surat saya selalu mendapat balasan... Padahal saya bahkan tidak menuliskan alamat yang lengkap pada surat-surat tersebut."
+    },
+    {
+      "id": 55,
+      "model": "옛돈키",
+      "content": "Ooooh! Akhirnya datang juga balasannya!"
+    },
+    {
+      "id": 56,
+      "model": "옛돈키",
+      "content": "Hm hm, mari kita lihat..."
+    },
+    {
+      "id": 57,
+      "model": "옛돈키",
+      "content": "Wahai Don Quixote, yang bermimpi untuk menjadi seorang Fixer yang hebat."
+    },
+    {
+      "id": 58,
+      "model": "옛돈키",
+      "content": "Bertekunlah dan cerahkan dirimu sampai engkau memahami berbagai kebajikan. Maka engkau akan menjadi seorang Fixer yang paling berani, paling luar biasa!"
+    },
+    {
+      "id": 59,
+      "model": "옛돈키",
+      "content": "Maka, engkau tidak boleh menyerah."
+    },
+    {
+      "id": 60,
+      "model": "옛돈키",
+      "content": "Demi impianmu..."
+    },
+    {
+      "id": 61,
+      "model": "옛돈키",
+      "content": "... kelak akan terwujud, bahkan di dunia nyata..."
+    },
+    {
+      "id": 62,
+      "place": "Di Atas Mephistopheles",
+      "model": "돈키호테",
+      "content": "Manager Esquire!"
+    },
+    {
+      "id": 63,
+      "model": "돈키호테",
+      "content": "Apakah kau memiliki sebuah mimpi, Tuan Manajer? Tentu saja... Hamba memilikinya!!!!!"
+    },
+    {
+      "id": 64,
+      "place": "Di Dalam Mercusuar Terbengkalai",
+      "model": "산초",
+      "content": "Ternyata itu kamu, Bari. Semua Fixer yang menulis berbagai balasan untukku itu... ternyata adalah kamu."
+    },
+    {
+      "id": 65,
+      "model": "산초",
+      "content": "Kamulah yang mengantarkan semua buku itu ke kamarku."
+    },
+    {
+      "id": 66,
+      "model": "바리",
+      "content": "Ingat? Kita berjanji untuk bertemu lagi setelah petualangan kita masing-masing selesai..."
+    },
+    {
+      "id": 67,
+      "model": "산초",
+      "content": "... dan saling bercerita tentang petualangan kita."
+    },
+    {
+      "id": 68,
+      "place": "Sebuah Kastel, Masa Lalu",
+      "model": "바리",
+      "content": "Terima tantangan duelku..."
+    },
+    {
+      "id": 69,
+      "model": "바리",
+      "content": "... dan aku berjanji kepadamu, demi kehormatanku sebagai seorang Fixer, bahwa aku akan memberikan apa yang sungguh-sungguh kau cari."
+    },
+    {
+      "id": 70,
+      "model": "바리",
+      "content": "Aku bisa... memberimu 'hari esok'."
+    },
+    {
+      "id": 71,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Kau berbicara dalam teka-teki, manusia."
+    },
+    {
+      "id": 72,
+      "model": "바리",
+      "content": "Apakah saya bisa anggap itu sebagai jawaban 'ya'?"
+    },
+    {
+      "id": 73,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Tentu saja tidak."
+    },
+    {
+      "id": 74,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Esok hari adalah sebuah janji yang tidak bergantung pada restumu."
+    },
+    {
+      "id": 75,
+      "model": "바리",
+      "content": "Bukan, bukan. Bukan 'hari esok' itu yang saya maksud. Maksud saya adalah 'hari esok' yang Anda cari."
+    },
+    {
+      "id": 76,
+      "model": "바리",
+      "content": "Selama ini, hari-harimu kau jalani dalam kungkungan kehampaan, perlahan-lahan merana dari dalam diri."
+    },
+    {
+      "id": 77,
+      "model": "바리",
+      "content": "Meminum darah manusia, bukan karena kehendakmu sendiri melainkan karena penyakitmu. Dalam keberadaanmu selama bertahun-tahun yang tak terhitung jumlahnya..."
+    },
+    {
+      "id": 78,
+      "model": "바리",
+      "content": "... kau tidak pernah punya alasan untuk ada, bukan?"
+    },
+    {
+      "id": 79,
+      "model": "바리",
+      "content": "Namun penyakitmu... dan ini berlaku bagi semua golonganmu... adalah kesepian."
+    },
+    {
+      "id": 80,
+      "model": "바리",
+      "content": "Ini adalah jenis penderitaan yang tidak bisa diatasi hanya dengan berhimpit bersama keluarga di tengah kegelapan."
+    },
+    {
+      "id": 81,
+      "model": "바리",
+      "content": "Jadi, saya tawarkan ini kepada Anda."
+    },
+    {
+      "id": 82,
+      "model": "바리",
+      "content": "Antisipasi terhadap apa yang akan terjadi esok hari."
+    },
+    {
+      "id": 83,
+      "model": "바리",
+      "content": "Dengan kata lain... sebuah <i>mimpi</i>."
+    },
+    {
+      "id": 84,
+      "model": "바리",
+      "content": "Aku bisa membuatmu bermimpi."
+    },
+    {
+      "id": 85,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "……."
+    },
+    {
+      "id": 86,
+      "model": "바리",
+      "content": "Sebutkan namamu dengan lantang jika... jika kau menerima tawaranku. Mari kita kerahkan seluruh kemampuan kita, dan biarlah petarung terbaik yang meraih kemenangan dalam duel tunggal ini."
+    },
+    {
+      "id": 87,
+      "model": "키호테",
+      "title": "Ayah",
+      "content": "Nama saya... adalah Don Quixote."
+    },
+    {
+      "id": 88,
+      "model": "바리",
+      "content": "Nama saya Bari!"
+    },
+    {
+      "id": 89,
+      "model": "바리"
+    },
+    {
+      "id": 90,
+      "place": "Di Dalam Mercusuar Terbengkalai",
+      "model": "베르길리우스2",
+      "content": "Kau harus ikut denganku, sebab perjalanan ini menuntut kehadiranmu. Sebagai imbalannya..."
+    },
+    {
+      "id": 91,
+      "model": "베르길리우스2",
+      "content": "... saat waktunya tiba, penunjuk waktu yang pernah dijanjikan kepadamu itu akan hadir di sisimu."
+    },
+    {
+      "id": 92,
+      "model": "베르길리우스2",
+      "content": "Bahkan saat kamu merasa ingin menyerah pada dirimu sendiri."
+    },
+    {
+      "id": 93,
+      "model": "베르길리우스2",
+      "content": "Jadi, saya berjanji kepadamu soal ini."
+    },
+    {
+      "id": 94,
+      "model": "베르길리우스2",
+      "content": "Bahwa suatu hari nanti, engkau akan kembali ke permulaan segala sesuatu..."
+    },
+    {
+      "id": 95,
+      "model": "베르길리우스2",
+      "content": "... dan ceritakan kepada mereka semua tentang petualangan yang telah kamu alami."
+    },
+    {
+      "id": 96,
+      "place": "Di Atas Mephistopheles",
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "... Ah."
+    },
+    {
+      "id": 97,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Anda..."
+    },
+    {
+      "id": 98,
+      "model": "단테",
+      "content": "<Don Quixote…>"
+    },
+    {
+      "id": 99,
+      "model": "단테",
+      "content": "<Kalau begitu, kau menyebutku sebagai 'penunjuk waktu yang dijanjikan'.>"
+    },
+    {
+      "id": 100,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Memang... kau pastilah penunjuk waktu yang dijanjikan itu..."
+    },
+    {
+      "id": 101,
+      "model": "단테",
+      "content": "<Dan saya di sini untuk memenuhi janji tersebut.>"
+    },
+    {
+      "id": 102,
+      "model": "단테",
+      "content": "<Don Quixote…>"
+    },
+    {
+      "id": 103,
+      "model": "단테",
+      "content": "<Janji untuk melanjutkan petualanganmu.>"
+    },
+    {
+      "id": 104,
+      "model": "실루엣돈키호테",
+      "teller": "Don Quixote?",
+      "title": "???",
+      "content": "Apakah petualangan ini... sudah berakhir...?"
+    },
+    {
+      "id": 105,
+      "model": "단테",
+      "content": "<Tidak...>"
+    },
+    {
+      "id": 106,
+      "model": "단테",
+      "content": "<Menurutku tidak... Menurutku ini belum berakhir...>"
+    },
+    {
+      "id": 107,
+      "model": "산초",
+      "content": "Apakah itu... benar?"
+    },
+    {
+      "id": 108,
+      "model": "산초",
+      "content": "Dan petualangan pun berlanjut...?"
+    },
+    {
+      "id": 109,
+      "model": "단테",
+      "content": "<Hal itu terus berlanjut.>"
+    },
+    {
+      "id": 110,
+      "model": "단테",
+      "content": "<Bahkan sekarang, pada saat ini juga.>"
+    },
+    {
+      "id": 111,
+      "place": "Fathoms of Ego - La Mancha Eye",
+      "model": "가면키호테",
+      "content": "Sancho... mengapa kau kembali tanpa membunuh mereka...?"
+    },
+    {
+      "id": 112,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 113,
+      "model": "산초",
+      "content": "Wahai Ayah."
+    },
+    {
+      "id": 114,
+      "model": "가면키호테",
+      "content": "Kau selalu menjadi anak yang pemberontak... tidak seperti anak-anakku yang lain..."
+    },
+    {
+      "id": 115,
+      "model": "가면키호테",
+      "content": "Bahkan sebelum kau menjadi Kindred-ku, kau... tak pernah sekalipun memohon kepadaku agar nyawamu diampuni. Bahkan... saat cahaya kehidupan mulai meredup dari matamu..."
+    },
+    {
+      "id": 116,
+      "model": "가면키호테",
+      "content": "Dan bahkan setelah aku merangkulmu sebagai anakku... kau sama sekali tidak pernah menunjukkan kepadaku keterikatan pada kehidupan itu."
+    },
+    {
+      "id": 117,
+      "model": "산초",
+      "content": "……."
+    },
+    {
+      "id": 118,
+      "model": "산초",
+      "content": "Karena... tidak ada apa pun untuk dicintai dalam kehidupan itu."
+    },
+    {
+      "id": 119,
+      "model": "가면키호테",
+      "content": "Kalau begitu... kamu pasti suka tempat ini, kan?"
+    },
+    {
+      "id": 120,
+      "model": "가면키호테",
+      "content": "Mereka telah melalui pengalaman yang sangat berat, mencoba segala cara untuk mematahkan delusi orang gila ini, demi membawaku pulang ke tempat yang memang menjadi milikku..."
+    },
+    {
+      "id": 121,
+      "model": "가면키호테",
+      "content": "Maka... bagiku, penderitaan yang kualami ini adalah cintaku, pasak-pasak yang menusuk tubuhku adalah penopangku, dan darah manusia yang mereka berikan sebagai santapanku adalah... kemuliaanku."
+    },
+    {
+      "id": 122,
+      "model": "산초",
+      "content": "Jika kau memang gila, maka kegilaan yang sama itu pastilah telah merasuki diriku."
+    },
+    {
+      "id": 123,
+      "model": "산초",
+      "content": "Gagasan dan keyakinanmu, yang pada mulanya tak bisa dibedakan dari kegilaan yang nyata—perlahan berakar di tanah gersang nan retak yang merupakan hatiku, lalu mulai tumbuh."
+    },
+    {
+      "id": 124,
+      "model": "산초",
+      "content": "Waktu yang telah kau habiskan, omong kosong yang kau ocehkan kepadaku saat kita bertualang bersama, justru kian menyuburkan taman tanpa harapan itu."
+    },
+    {
+      "id": 125,
+      "model": "가면키호테",
+      "content": "Namun impianku... berakhir dengan kegagalan total, Sancho."
+    },
+    {
+      "id": 126,
+      "model": "가면키호테",
+      "content": "Anda pasti telah melihatnya sendiri, dalam perjalanan Anda ini."
+    },
+    {
+      "id": 127,
+      "model": "가면키호테",
+      "content": "Apakah dunia yang kau alami di luar sana... benar-benar adil dan benar, seperti yang selalu kukatakan? Seperti yang pernah kita impikan bersama?"
+    },
+    {
+      "id": 128,
+      "model": "가면키호테",
+      "content": "Apakah seperti yang dikatakan Bari...? Apakah para Fixer merupakan pahlawan yang terhormat, benteng keadilan, yang rela mengorbankan nyawa demi mereka yang lemah dan tertindas? Benarkah bahwa pada akhirnya, kebaikan akan menang melawan kejahatan?"
+    },
+    {
+      "id": 129,
+      "model": "산초",
+      "content": "... Tidak."
+    },
+    {
+      "id": 130,
+      "model": "가면키호테",
+      "content": "Itulah sebabnya... semua kisah hanyalah rekaan belaka."
+    },
+    {
+      "id": 131,
+      "model": "가면키호테",
+      "content": "Aku terjatuh dari tungganganku, Sancho. Dan guncangan itu menyadarkanku ke dalam dunia nyata yang dingin..."
+    },
+    {
+      "id": 132,
+      "model": "가면키호테",
+      "content": "Dan aku... terlalu terluka... terlalu hancur... untuk bermimpi lagi..."
+    },
+    {
+      "id": 133,
+      "model": "가면키호테",
+      "content": "Jadi... impianku... telah berakhir..."
+    }
+  ]
+}
