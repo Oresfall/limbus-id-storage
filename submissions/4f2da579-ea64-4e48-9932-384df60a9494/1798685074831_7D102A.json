@@ -1,0 +1,374 @@
+{
+  "dataList": [
+    {
+      "id": 0,
+      "place": "Fathoms of Ego - Labirin",
+      "content": "Sancho..."
+    },
+    {
+      "id": 1,
+      "content": "... melangkah masuk ke dalam labirin yang mewujud di hadapan kami, seolah menuruti perkataan Don Quixote untuk mengamati kehancuran tersebut."
+    },
+    {
+      "id": 2,
+      "model": "가시춘",
+      "content": "……."
+    },
+    {
+      "id": 3,
+      "model": "가시춘",
+      "content": "Jadi, Bloodfiend itu... orang yang sama dengan temanmu yang menyelamatkan nyawaku tadi?"
+    },
+    {
+      "id": 4,
+      "model": "홍루",
+      "content": "Ya. Orang yang sama."
+    },
+    {
+      "id": 5,
+      "model": "오티스",
+      "content": "Apa kau sudah gila? Apa tidak ada satu pun dari semua ini yang bisa kau pahami? Hal-hal yang selama ini dia katakan? \"Don Quixote\" ini sama sekali bukan—"
+    },
+    {
+      "id": 6,
+      "model": "홍루",
+      "content": "Hmm... tapi menurut pandanganku, dia tetap orang yang sama."
+    },
+    {
+      "id": 7,
+      "content": "Hong Lu menjawab dengan penuh keyakinan."
+    },
+    {
+      "id": 8,
+      "content": "Atau... mungkin memang begitulah cara dia biasa berbicara. Bahkan saat kami mulai curiga, bahkan saat kami berada di persimpangan jalan, suaranya selalu memancarkan keyakinan yang tenang. Saking tenangnya, hal itu hampir terasa konyol."
+    },
+    {
+      "id": 9,
+      "content": "Tapi... kalau dipikir-pikir lagi, dia lebih sering benar daripada salah."
+    },
+    {
+      "id": 10,
+      "content": "... Dan saya harap hal itu terjadi lagi hari ini."
+    },
+    {
+      "id": 11,
+      "content": "Saya mencoba menaruh keyakinan saya pada harapan itu."
+    },
+    {
+      "id": 12,
+      "model": "오티스",
+      "content": "Sialan... sialan semuanya...! Dasar pengecut dan penakut...! Jika makhluk itu tiba-tiba menjadi ganas terhadap kita seperti binatang buas yang tak terduga, kita akan—"
+    },
+    {
+      "id": 13,
+      "model": "단테",
+      "content": "<Outis.>"
+    },
+    {
+      "id": 14,
+      "model": "오티스",
+      "content": "... Ya."
+    },
+    {
+      "id": 15,
+      "content": "Outis menegakkan tubuh dan menoleh ke arahku dengan sikap kaku yang mencerminkan gaya militer seperti biasanya. Namun, aku bisa menangkap kecemasan dan ketidakpercayaan yang samar, yang menyelinap di balik ekspresi wajahnya yang stoik."
+    },
+    {
+      "id": 16,
+      "content": "Hal itu tak terelakkan. Apa pun alasannya, saya memang menyembunyikan berbagai hal dari para Sinner."
+    },
+    {
+      "id": 17,
+      "content": "Dan Outis sangat sensitif terhadap orang yang menyembunyikan informasi, jadi tidak mengherankan jika ia merasa begitu kesal mengenai hal ini."
+    },
+    {
+      "id": 18,
+      "content": "Namun, karena sosok yang sedang saya ajak bicara adalah Outis..."
+    },
+    {
+      "id": 19,
+      "model": "단테",
+      "content": "<Kita akan mengikuti Don Quixote... maksud saya, Sancho.>"
+    },
+    {
+      "id": 20,
+      "model": "오티스",
+      "content": "Tapi itu—"
+    },
+    {
+      "id": 21,
+      "model": "단테",
+      "content": "<Maaf, biarkan saya selesaikan dulu.>"
+    },
+    {
+      "id": 22,
+      "model": "오티스",
+      "content": "... Ya. Mohon maaf."
+    },
+    {
+      "id": 23,
+      "model": "단테",
+      "content": "<Saya tidak bisa tahu persis apa yang sedang Anda pikirkan. Saya tidak bisa membaca pikiran, Anda tahu. Namun, saya tahu bahwa Anda merasa tidak senang mengenai hal ini.>"
+    },
+    {
+      "id": 24,
+      "model": "오티스",
+      "content": "……."
+    },
+    {
+      "id": 25,
+      "model": "단테",
+      "content": "<Saya seharusnya bisa menjelaskan semuanya kepada Anda pada waktunya nanti. Jadi...>"
+    },
+    {
+      "id": 26,
+      "model": "단테",
+      "content": "<... Saya ingin Anda memercayai dan mengikuti saya melalui jalan ini, yang saya yakini sebagai jalan kita menuju kemenangan.>"
+    },
+    {
+      "id": 27,
+      "content": "Keluhan Outis mungkin lebih dalam daripada apa yang sudah terucap dari mulutnya."
+    },
+    {
+      "id": 28,
+      "content": "Bukan sekadar pengabaian informasi intelijen yang membuatnya resah... Kekhawatiran utamanya adalah bahwa pengabaian tersebut dapat membahayakan diriku, dirinya sendiri, dan operasi itu sendiri. Memang seperti itulah sosok Sinner."
+    },
+    {
+      "id": 29,
+      "content": "Kalau begitu, solusinya adalah dengan menangani hal tersebut. Memberitahunya bahwa semuanya berjalan sesuai rencana."
+    },
+    {
+      "id": 30,
+      "model": "단테",
+      "content": "<Ingat bagaimana setiap misi yang telah kita jalankan sejauh ini berujung pada resonansiku dengan Golden Bough? Dan bagaimana hal itu menjadi kunci untuk menyelesaikannya?>"
+    },
+    {
+      "id": 31,
+      "model": "단테",
+      "content": "<Kali ini tidak akan ada bedanya, mung— Tidak, tidak akan ada bedanya, aku yakin sekali.>"
+    },
+    {
+      "id": 32,
+      "model": "오티스",
+      "content": "... Jika itu keinginan Anda..."
+    },
+    {
+      "id": 33,
+      "model": "오티스",
+      "content": "... kalau begitu, ini adalah perintah saya."
+    },
+    {
+      "id": 34,
+      "model": "단테",
+      "content": "<Maaf ya karena sudah memaksamu ikut...>"
+    },
+    {
+      "id": 35,
+      "model": "오티스",
+      "content": "... Terlepas dari bagaimana hasil operasi ini, dan terlepas dari seberapa tepat penalaran Anda... saya, Outis, tidak tunduk di hadapan wewenang yang diberikan kepada Anda melalui pangkat Anda."
+    },
+    {
+      "id": 36,
+      "model": "오티스",
+      "content": "Keputusan saya untuk mengikuti Anda didasarkan pada upaya Anda dalam memahami dan menjelaskan potensi risiko yang telah saya tunjukkan kepada Anda. Oleh karena itu... kini saya mengikuti kebijaksanaan Anda."
+    },
+    {
+      "id": 37,
+      "model": "오티스",
+      "content": "Atau, mungkin kenangan masa lalu Anda memengaruhi perilaku Anda saat ini secara tidak sadar."
+    },
+    {
+      "id": 38,
+      "model": "단테",
+      "content": "<Tapi, aku tidak ingat apa pun...>"
+    },
+    {
+      "id": 39,
+      "model": "오티스",
+      "content": "Don Quixote... Manajer Eksekutif... Amnesia benar-benar membuat segalanya jadi sulit bagi banyak dari kita, bukan?"
+    },
+    {
+      "id": 40,
+      "model": "홍루",
+      "content": "Lagipula, ada begitu banyak cara untuk menghapus ingatan orang-orang di the City."
+    },
+    {
+      "id": 41,
+      "model": "가시춘",
+      "content": "... Ya. Ada banyak cara untuk menghapus ingatan seseorang, dan itu pun baru menghitung cara-cara yang diketahui publik."
+    },
+    {
+      "id": 42,
+      "model": "가시춘",
+      "content": "Metode yang paling umum adalah memindahkan ingatan seseorang ke dalam objek lain, atau ke dalam diri orang lain. Di beberapa bagian the City, hal ini bahkan dijual sebagai produk lokal."
+    },
+    {
+      "id": 43,
+      "model": "가시춘",
+      "content": "Cara lainnya adalah dengan menghancurkan ingatan sepenuhnya. Biayanya murah, tetapi karena ada risiko ingatan lain ikut terdampak, hanya penduduk Backstreets yang berada dalam keputusasaanlah yang menggunakan metode ini."
+    },
+    {
+      "id": 44,
+      "model": "가시춘",
+      "content": "Dan... kini kita mengetahui metode terakhir tersebut, yang sebelumnya tidak diketahui, dan bahkan hingga saat ini tetap tidak dapat diakses."
+    },
+    {
+      "id": 45,
+      "model": "가시춘",
+      "content": "Sungai Kelupaan... yang juga dikenal sebagai Lethe."
+    },
+    {
+      "id": 46,
+      "model": "가시춘",
+      "content": "Meminum air dari sungai ini memungkinkan seseorang untuk mengubur ingatan mereka di balik tabir kesadaran—hingga ingatan tersebut menjadi samar, kabur, dan redup, persis seperti kenangan dari sebuah mimpi."
+    },
+    {
+      "id": 47,
+      "model": "홍루",
+      "content": "Jadi, itulah yang selama ini kamu cari... Xichun."
+    },
+    {
+      "id": 48,
+      "model": "가시춘",
+      "content": "Tidak persis begitu. Itu aliran yang berbeda, letaknya di suatu tempat di dekat Sungai Kelupaan."
+    },
+    {
+      "id": 49,
+      "model": "가시춘",
+      "content": "Saya curiga bahwa Sungai yang sedang saya cari ini ada kaitannya dengan keabadian pikiran yang selama ini dicari-cari dengan begitu gigih oleh para tetua kita."
+    },
+    {
+      "id": 50,
+      "model": "홍루",
+      "content": "Ah. Terbebas dari penuaan dan kematian, ya?"
+    },
+    {
+      "id": 51,
+      "model": "가시춘",
+      "content": "Ya, hal lama yang membosankan itu."
+    },
+    {
+      "id": 52,
+      "content": "Mungkin... begitulah cara ingatanku dihapus."
+    },
+    {
+      "id": 53,
+      "content": "Saya bahkan tidak memiliki ingatan yang samar atau seperti mimpi; rasanya seolah-olah kenangan-kenangan itu dicabut paksa begitu saja dari kepala saya."
+    },
+    {
+      "id": 54,
+      "content": "Jadi, itu telah dipindahkan ke orang lain atau ke suatu objek..."
+    },
+    {
+      "id": 55,
+      "content": "... atau sudah hancur total, tidak mungkin bisa diselamatkan lagi selamanya."
+    },
+    {
+      "id": 56,
+      "content": "Meski begitu, saya sama sekali tidak tahu siapa yang melakukan hal semacam itu, bagaimana caranya, ataupun mengapa mereka melakukannya."
+    },
+    {
+      "id": 57,
+      "model": "가시춘",
+      "content": "……."
+    },
+    {
+      "id": 58,
+      "content": "Jia Xichun melirikku sekilas—sementara jamku terus berdetak—lalu mengalihkan perhatiannya kembali kepada Hong Lu."
+    },
+    {
+      "id": 59,
+      "model": "가시춘",
+      "content": "Itulah sebabnya jejak-jejak yang minim mengenai 'Bari' ini begitu penting bagiku."
+    },
+    {
+      "id": 60,
+      "model": "가시춘",
+      "content": "Saya tidak bisa menjelaskannya secara lebih rinci, tetapi saya melihat mereka. Saya bisa melihat jejak-jejak kunonya di sini."
+    },
+    {
+      "id": 61,
+      "model": "가시춘",
+      "content": "Ayolah, ini juga penting bagimu. Jika kita ingin bertahan sebagai pewaris, kita harus menemukan hal yang dicari para pendahulu kita, keabadian itu—"
+    },
+    {
+      "id": 62,
+      "content": "Jia Xichun menghentikan ucapannya di tengah kalimat."
+    },
+    {
+      "id": 63,
+      "model": "홍루",
+      "content": "Begitu ya. Jadi, di sinilah kita harus berpisah jalan."
+    },
+    {
+      "id": 64,
+      "model": "가시춘",
+      "content": "Ya."
+    },
+    {
+      "id": 65,
+      "model": "로쟈",
+      "content": "Sudah mau pergi?"
+    },
+    {
+      "id": 66,
+      "model": "홍루",
+      "content": "Jalan pun bercabang, dan kita masing-masing harus menempuh jalur yang berbeda. Kini saatnya untuk berpisah."
+    },
+    {
+      "id": 67,
+      "model": "가시춘",
+      "content": "... Jika temanmu benar-benar telah kehilangan ingatannya karena meminum air dari Sungai Kelupaan..."
+    },
+    {
+      "id": 68,
+      "model": "가시춘",
+      "content": "... kalau begitu, dia pasti merasa sangat bingung dan kehilangan arah. Menyadari bahwa bayangan-bayangan samar yang menyerupai mimpi buruk itu sebenarnya adalah ingatannya sendiri—bahwa itu bukan sekadar mimpi—pasti merupakan sesuatu yang..."
+    },
+    {
+      "id": 69,
+      "model": "홍루",
+      "content": "... Ya. Itu akan menyedihkan. Dan rumit."
+    },
+    {
+      "id": 70,
+      "model": "홍루",
+      "content": "Lagipula, siapakah sang pemimpi itu? Apakah diriku sebagaimana aku ada di dalam mimpi tersebut, ataukah diriku yang telah terbangun darinya?"
+    },
+    {
+      "id": 71,
+      "model": "홍루",
+      "content": "Yah. Apa pun itu, entah itu kupu-kupu atau bukan, kurasa ia akan kembali mengepakkan sayap dan terbang menjauh."
+    },
+    {
+      "id": 72,
+      "model": "홍루",
+      "content": "Terima kasih telah memberi tahu saya, Xichun."
+    },
+    {
+      "id": 73,
+      "model": "가시춘",
+      "content": "... Ya. Sepertinya kau tidak menghabiskan waktumu untuk mengejar awan di sini, Saudaraku."
+    },
+    {
+      "id": 74,
+      "model": "가시춘",
+      "content": "Sampai jumpa lagi. Firasat saya mengatakan kita akan segera bertemu kembali."
+    },
+    {
+      "id": 75,
+      "model": "단테",
+      "content": "<......>"
+    },
+    {
+      "id": 76,
+      "model": "홍루",
+      "content": "Jika kau berkata begitu, Xichun, maka begitulah jadinya."
+    },
+    {
+      "id": 77,
+      "model": "가시춘",
+      "content": "Tidak usah repot-repot mengucapkan selamat tinggal. Itu hanya akan membuang-buang waktu."
+    }
+  ]
+}
